@@ -1,0 +1,1900 @@
+{
+  "schemaVersion": 1,
+  "id": "009",
+  "number": 9,
+  "date": "2026-11-30",
+  "title": "让 AI 帮忙，不替人做判断",
+  "window": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "cutoff": "2026-11-30T09:00:00+08:00",
+  "revisionNote": "公开版。按本期发布安排保留 10 张头像缺项，人物内容与资料来源照常刊载。",
+  "education": {
+    "items": [
+      {
+        "id": "e009-01",
+        "title": "会在 AI 帮助下讲好，不等于能独立讲好",
+        "frontierCategory": "技术与研究",
+        "category": "技术与研究",
+        "date": "2026-08",
+        "eventDate": "",
+        "region": "中国北方",
+        "educationLevels": [
+          "小学教育"
+        ],
+        "scopeTags": [],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "stages": [
+          "小学教育"
+        ],
+        "summary": "180 名儿童平均约 6.6 岁，随机进入三种有 AI 支持的条件；迭代练习组在辅助任务上表现较好。撤掉辅助、改讲新故事后，三组间未见显著差异。",
+        "limits": "三组都有 AI，无纯人工组；不能得出没有迁移或与无 AI 等效的结论。仅核论文摘要。",
+        "sources": [
+          {
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S0959475226000307",
+            "label": "原始来源"
+          }
+        ],
+        "evidenceType": "机构原文／原始研究或当事人文章",
+        "freshness": "历史补证",
+        "firstSeen": "2026-11-30",
+        "lastVerified": "2026-11-30"
+      },
+      {
+        "id": "e009-02",
+        "title": "教师先带一个真实问题来，不从工具菜单开始",
+        "frontierCategory": "教学实践",
+        "category": "教学实践",
+        "date": "2026-11-23",
+        "eventDate": "2026-11-23",
+        "region": "全球",
+        "educationLevels": [],
+        "scopeTags": [],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "stages": [],
+        "summary": "UNESCO 和教师工作组发布终身专业成长报告：教师从日常课堂难点出发，与同伴试做和交流，学校提供时间。",
+        "limits": "是教师发展政策建议，覆盖不同阶段；不是一项 AI 实验，也不是深圳试点。",
+        "sources": [
+          {
+            "url": "https://www.unesco.org/en/articles/new-unesco-global-report-lifelong-teacher-professional-development-must-be-right",
+            "label": "原始来源"
+          }
+        ],
+        "evidenceType": "机构原文／原始研究或当事人文章",
+        "freshness": "窗口内材料",
+        "firstSeen": "2026-11-30",
+        "lastVerified": "2026-11-30"
+      },
+      {
+        "id": "e009-03",
+        "title": "让学生讨论 AI 给出的理由，而不只评输出漂亮",
+        "frontierCategory": "教学实践",
+        "category": "教学实践",
+        "date": "2026-11-25",
+        "eventDate": "",
+        "region": "英国",
+        "educationLevels": [
+          "小学教育",
+          "初中教育"
+        ],
+        "scopeTags": [
+          "跨学段"
+        ],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "stages": [
+          "小学教育",
+          "初中教育"
+        ],
+        "summary": "STEM Learning 的 Tim Bradbury 回顾与 Voice 21 等合作的 Talking About AI 手册，建议训练倾听、解释证据和修正观点。",
+        "limits": "11 月 25 日是教师博客回顾，不是手册首发。原发布页可以查找入口，下载访问条件不一。",
+        "sources": [
+          {
+            "url": "https://community.stem.org.uk/blogs/tim-bradbury1/2026/11/25/talking-about-ai-why-oracy-matters-more-than-ever",
+            "label": "原始来源"
+          },
+          {
+            "url": "https://voice21.org/introducing-talking-about-ai-with-stem-learning/",
+            "label": "原始来源"
+          }
+        ],
+        "evidenceType": "机构原文／原始研究或当事人文章",
+        "freshness": "窗口内材料",
+        "firstSeen": "2026-11-30",
+        "lastVerified": "2026-11-30"
+      },
+      {
+        "id": "e009-04",
+        "title": "AI 给完反馈，高中生回头查纸本时间线",
+        "frontierCategory": "教学实践",
+        "category": "教学实践",
+        "date": "2026-11-27",
+        "eventDate": "",
+        "region": "越南",
+        "educationLevels": [
+          "高中阶段教育"
+        ],
+        "scopeTags": [],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "stages": [
+          "高中阶段教育"
+        ],
+        "summary": "Pearson 作者 Lê Đình Bảo Quốc 记录一组学生根据提示重新打开印刷材料，先订正时间线，再回到 AI。",
+        "limits": "一则作者观察，不能证明 AI 提高了历史成绩；也不是自动反馈可以代替核查。",
+        "sources": [
+          {
+            "url": "https://www.pearson.com/languages/en-us/community/blogs/ai-human-classroom-11-26.html",
+            "label": "原始来源"
+          }
+        ],
+        "evidenceType": "机构原文／原始研究或当事人文章",
+        "freshness": "窗口内材料",
+        "firstSeen": "2026-11-30",
+        "lastVerified": "2026-11-30"
+      },
+      {
+        "id": "e009-05",
+        "title": "监测到抬头，不能代替看学生是否在思考",
+        "frontierCategory": "政策与评价",
+        "category": "政策与评价",
+        "date": "2026-11-26",
+        "eventDate": "2026-11-22",
+        "region": "广州／西安",
+        "educationLevels": [],
+        "scopeTags": [],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "stages": [],
+        "summary": "CCF YOCSEF 的公开回顾把课堂数据采集目的与评价责任分开。李春英指出，学生评教只是线索，还要核查原因并给出针对性反馈。",
+        "limits": "本周发布的是 11 月 22 日论坛回顾。不是新规，也没有将抬头率作为有效评价。",
+        "sources": [
+          {
+            "url": "https://www.ccf.org.cn/YOCSEF/News/2026-11-26/952262.shtml",
+            "label": "原始来源"
+          }
+        ],
+        "evidenceType": "机构原文／原始研究或当事人文章",
+        "freshness": "窗口内材料",
+        "firstSeen": "2026-11-30",
+        "lastVerified": "2026-11-30"
+      },
+      {
+        "id": "e009-06",
+        "title": "课堂教研先分清：AI 在助思，还是替学生作答",
+        "frontierCategory": "教学实践",
+        "category": "教学实践",
+        "date": "2026-11-24",
+        "eventDate": "2026-11-02",
+        "region": "美国",
+        "educationLevels": [
+          "小学教育",
+          "初中教育",
+          "高中阶段教育"
+        ],
+        "scopeTags": [
+          "跨学段"
+        ],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "stages": [
+          "小学教育",
+          "初中教育",
+          "高中阶段教育"
+        ],
+        "summary": "Purdue 会议回顾记录 Bill Walker 与 Paul Asunda 带参会者自己写判断条件，并讨论如何让学生明白哪些步骤可以用 AI。",
+        "limits": "这是 11 月 2 日的工作坊，不是 11 月 24 日举行；未报告学生学习增益。",
+        "sources": [
+          {
+            "url": "https://education.purdue.edu/news/2026/11/24/ai-in-p-12-education-conference-educators-come-together-to-discuss-disruptive-ai/",
+            "label": "原始来源"
+          }
+        ],
+        "evidenceType": "机构原文／原始研究或当事人文章",
+        "freshness": "窗口内材料",
+        "firstSeen": "2026-11-30",
+        "lastVerified": "2026-11-30"
+      },
+      {
+        "id": "e009-07",
+        "title": "无屏 AI：从传感器能看到什么开始",
+        "frontierCategory": "教学实践",
+        "category": "教学实践",
+        "date": "2026-11-25",
+        "eventDate": "2026-12-02",
+        "region": "美国课程资源",
+        "educationLevels": [
+          "学前教育",
+          "小学教育"
+        ],
+        "scopeTags": [
+          "跨学段"
+        ],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "stages": [
+          "学前教育",
+          "小学教育"
+        ],
+        "summary": "Day of AI 公开大纲列出给物品分类、用摄像头或麦克风类比感知，以及画机器人并解释用途。AFT 本周三北京时间上午有教师讲座。",
+        "limits": "大纲开放；完整资源可能需登录。讲座面向老师，回放及境外报名未核。11 月 25 日为本刊核验，活动预告不是已发生。",
+        "sources": [
+          {
+            "url": "https://dayofai.org/units/ai-foundations-grades-k-2-ages-5-7",
+            "label": "原始来源"
+          },
+          {
+            "url": "https://sharemylesson.com/webinars/hour-ai-unplugged-teaching-ai-literacy-k-5-without-screens",
+            "label": "原始来源"
+          }
+        ],
+        "evidenceType": "机构原文／原始研究或当事人文章",
+        "freshness": "近期教师资源／活动预告",
+        "firstSeen": "2026-11-30",
+        "lastVerified": "2026-11-30"
+      },
+      {
+        "id": "e009-08",
+        "title": "测朗读准确率，不等于测故事表达",
+        "frontierCategory": "技术与研究",
+        "category": "技术与研究",
+        "date": "2026-11",
+        "eventDate": "",
+        "region": "美国",
+        "educationLevels": [
+          "小学教育"
+        ],
+        "scopeTags": [],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "stages": [
+          "小学教育"
+        ],
+        "summary": "LitLab 工作论文做非随机匹配：410 名学生、41 个班、9 所小学；在指定英语阅读任务上，报告自动准确率与人工评分 ICC .953。",
+        "limits": "该数字是特定任务的评分一致性，不等于中文口语计量或教学收益；非随机，且为工作论文。",
+        "sources": [
+          {
+            "url": "https://edworkingpapers.com/ai26-1655",
+            "label": "原始来源"
+          }
+        ],
+        "evidenceType": "机构原文／原始研究或当事人文章",
+        "freshness": "历史补证",
+        "firstSeen": "2026-11-30",
+        "lastVerified": "2026-11-30"
+      }
+    ],
+    "summaries": [
+      {
+        "title": "AI 辅助表现实验：撤掉工具后，再听一个新故事",
+        "summary": "测会了什么，不能只看熟悉有提示的作品；课上留一句孩子自己的解释。",
+        "target": "e009-01"
+      },
+      {
+        "title": "深圳课堂与现场：从试点验收到看鸟说理由",
+        "summary": "学校服务要看师训、报告和数据交接；低龄自然观察少讲一步，让孩子自己说。",
+        "target": "sz009-university",
+        "page": "shenzhen"
+      },
+      {
+        "title": "创作者怎么收费：买断、订阅和按场付费",
+        "summary": "对比 5 个国内外案例。先看退款、维护与复购，不把初期销量当稳定被动收入。",
+        "target": "business-cases",
+        "page": "industry"
+      }
+    ]
+  },
+  "publicFigures": [
+    {
+      "id": "p009-simon",
+      "name": "Simon Willison",
+      "role": "独立开发者；Datasette 创建者",
+      "platform": "个人博客",
+      "title": "判断模型是否进步，也看作品是不是好玩",
+      "date": "2026-11-24",
+      "event_date": "",
+      "summary": "他写到模型的能力拐点，并把能生成一个演示与让游戏持续有趣分开看。",
+      "why": "可拿它作 Vibe Coding 验收：第一次看见会动不等于还愿意多玩一轮。",
+      "fact_vs_opinion": "把机构报道中的可核事实与发言者观点分开。",
+      "caveat": "无独立学习效果结论。",
+      "freshness": "本期窗口内公开材料",
+      "relatedLinks": [],
+      "verification": "当事人或机构公开材料",
+      "source_url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+          "label": "原始来源"
+        }
+      ]
+    },
+    {
+      "id": "p009-andreas",
+      "name": "Andreas Schleicher",
+      "role": "OECD 教育与技能司负责人",
+      "platform": "Cambridge 官方访谈",
+      "title": "访谈把数字阅读、AI 与评价放在一起",
+      "date": "2026-11-23",
+      "event_date": "",
+      "summary": "他与 Jane Mann 在官方节目中讨论阅读习惯、AI 与评价的未来。",
+      "why": "这张卡只概述公开议程，不转述未逐字听核的立场。",
+      "fact_vs_opinion": "把机构报道中的可核事实与发言者观点分开。",
+      "caveat": "无独立学习效果结论。",
+      "freshness": "本期窗口内公开材料",
+      "relatedLinks": [],
+      "verification": "当事人或机构公开材料",
+      "source_url": "https://www.cambridge.org/news-and-insights/jane-mann-in-conversation-with-andreas-schleicher",
+      "sources": [
+        {
+          "url": "https://www.cambridge.org/news-and-insights/jane-mann-in-conversation-with-andreas-schleicher",
+          "label": "原始来源"
+        }
+      ]
+    },
+    {
+      "id": "p009-tim",
+      "name": "Tim Bradbury",
+      "role": "STEM Learning 教研作者",
+      "platform": "社区文章",
+      "title": "课堂口语活动可以训练怎样质疑 AI",
+      "date": "2026-11-25",
+      "event_date": "",
+      "summary": "他建议把倾听、解释、提出理由和修正观点融入现成 STEM 课堂。",
+      "why": "先看孩子说出什么依据，不用 AI 猜测孩子是否理解。",
+      "fact_vs_opinion": "把机构报道中的可核事实与发言者观点分开。",
+      "caveat": "无独立学习效果结论。",
+      "freshness": "本期窗口内公开材料",
+      "relatedLinks": [],
+      "verification": "当事人或机构公开材料",
+      "source_url": "https://community.stem.org.uk/blogs/tim-bradbury1/2026/11/25/talking-about-ai-why-oracy-matters-more-than-ever",
+      "sources": [
+        {
+          "url": "https://community.stem.org.uk/blogs/tim-bradbury1/2026/11/25/talking-about-ai-why-oracy-matters-more-than-ever",
+          "label": "原始来源"
+        }
+      ]
+    },
+    {
+      "id": "p009-vargas",
+      "name": "Carlos Vargas",
+      "role": "UNESCO 教师事务负责人",
+      "platform": "机构发布稿",
+      "title": "教师能选真问题、和同伴共同试",
+      "date": "2026-11-23",
+      "event_date": "2026-11-23",
+      "summary": "在报告发布稿中，他强调持续专业成长需要贴近教师实际并获制度支持。",
+      "why": "跟进教师时间是否给到、试做结论是否能在校内共享。",
+      "fact_vs_opinion": "把机构报道中的可核事实与发言者观点分开。",
+      "caveat": "无独立学习效果结论。",
+      "freshness": "本期窗口内公开材料",
+      "relatedLinks": [],
+      "verification": "当事人或机构公开材料",
+      "source_url": "https://www.unesco.org/en/articles/new-unesco-global-report-lifelong-teacher-professional-development-must-be-right",
+      "sources": [
+        {
+          "url": "https://www.unesco.org/en/articles/new-unesco-global-report-lifelong-teacher-professional-development-must-be-right",
+          "label": "原始来源"
+        }
+      ]
+    },
+    {
+      "id": "p009-kui",
+      "name": "Kui Xie",
+      "role": "密苏里大学教育与人类发展学院院长",
+      "platform": "Purdue 官方会议回顾",
+      "title": "教师和学生的关系不能被软件代替",
+      "date": "2026-11-24",
+      "event_date": "2026-11-02",
+      "summary": "主题演讲讨论人类能动性、学习动机与 AI，提出应从师生关系和学习出发。",
+      "why": "关注怎么衡量学生自主解释，而非把一次工具演示当学习成绩。",
+      "fact_vs_opinion": "把机构报道中的可核事实与发言者观点分开。",
+      "caveat": "无独立学习效果结论。",
+      "freshness": "本期窗口内公开材料",
+      "relatedLinks": [],
+      "verification": "当事人或机构公开材料",
+      "source_url": "https://education.purdue.edu/news/2026/11/24/ai-in-p-12-education-conference-educators-come-together-to-discuss-disruptive-ai/",
+      "sources": [
+        {
+          "url": "https://education.purdue.edu/news/2026/11/24/ai-in-p-12-education-conference-educators-come-together-to-discuss-disruptive-ai/",
+          "label": "原始来源"
+        }
+      ]
+    },
+    {
+      "id": "p009-walker",
+      "name": "Bill Walker",
+      "role": "Purdue CATALYST 教师发展合作者",
+      "platform": "Purdue 官方会议回顾",
+      "title": "让参会者为「助思」和「代答」写判别条件",
+      "date": "2026-11-24",
+      "event_date": "2026-11-02",
+      "summary": "与 Paul Asunda 主持实践工作坊，参会教师写判断标准，讨论怎样向学生说明 AI 的使用边界。",
+      "why": "这是共同工作坊，未将方法独创或研究效果归给个人。",
+      "fact_vs_opinion": "把机构报道中的可核事实与发言者观点分开。",
+      "caveat": "无独立学习效果结论。",
+      "freshness": "本期窗口内公开材料",
+      "relatedLinks": [],
+      "verification": "当事人或机构公开材料",
+      "source_url": "https://education.purdue.edu/news/2026/11/24/ai-in-p-12-education-conference-educators-come-together-to-discuss-disruptive-ai/",
+      "sources": [
+        {
+          "url": "https://education.purdue.edu/news/2026/11/24/ai-in-p-12-education-conference-educators-come-together-to-discuss-disruptive-ai/",
+          "label": "原始来源"
+        }
+      ]
+    },
+    {
+      "id": "p009-asunda",
+      "name": "Paul Asunda",
+      "role": "Purdue CATALYST 教师发展合作者",
+      "platform": "Purdue 官方会议回顾",
+      "title": "把 AI 使用级别写成学生看得懂的任务要求",
+      "date": "2026-11-24",
+      "event_date": "2026-11-02",
+      "summary": "同场与 Bill Walker 组织案例讨论，活动使用 AI Assessment Scale 来探讨清楚的 K–12 预期。",
+      "why": "这是共同工作坊的另一关注点，不算一场独立活动，也不宣称自创量表。",
+      "fact_vs_opinion": "把机构报道中的可核事实与发言者观点分开。",
+      "caveat": "无独立学习效果结论。",
+      "freshness": "本期窗口内公开材料",
+      "relatedLinks": [],
+      "verification": "当事人或机构公开材料",
+      "source_url": "https://education.purdue.edu/news/2026/11/24/ai-in-p-12-education-conference-educators-come-together-to-discuss-disruptive-ai/",
+      "sources": [
+        {
+          "url": "https://education.purdue.edu/news/2026/11/24/ai-in-p-12-education-conference-educators-come-together-to-discuss-disruptive-ai/",
+          "label": "原始来源"
+        }
+      ]
+    },
+    {
+      "id": "p009-quoc",
+      "name": "Lê Đình Bảo Quốc",
+      "role": "Pearson 授权刊发的教育作者",
+      "platform": "Pearson 第一人称文章",
+      "title": "学生用纸本先修正时间线",
+      "date": "2026-11-27",
+      "event_date": "",
+      "summary": "作者回忆一组高中生看过 AI 反馈后重新查资料，核对史实，再继续提问。",
+      "why": "可观察的习惯是先用自己找到的依据修正，不把一组案例当因果研究。",
+      "fact_vs_opinion": "把机构报道中的可核事实与发言者观点分开。",
+      "caveat": "无独立学习效果结论。",
+      "freshness": "本期窗口内公开材料",
+      "relatedLinks": [],
+      "verification": "当事人或机构公开材料",
+      "source_url": "https://www.pearson.com/languages/en-us/community/blogs/ai-human-classroom-11-26.html",
+      "sources": [
+        {
+          "url": "https://www.pearson.com/languages/en-us/community/blogs/ai-human-classroom-11-26.html",
+          "label": "原始来源"
+        }
+      ]
+    },
+    {
+      "id": "p009-lichunying",
+      "name": "李春英",
+      "role": "广东技术师范大学教师（活动署名）",
+      "platform": "中国计算机学会论坛回顾",
+      "title": "学生评教的分数之后，还有核查与改进",
+      "date": "2026-11-26",
+      "event_date": "2026-11-22",
+      "summary": "她提出评价不是唯一判定，读数后还应核原因、查实情况并给教师建议。",
+      "why": "观察可方便，但容易收集的视觉信号不是学生思考本身。",
+      "fact_vs_opinion": "把机构报道中的可核事实与发言者观点分开。",
+      "caveat": "无独立学习效果结论。",
+      "freshness": "本期窗口内公开材料",
+      "relatedLinks": [],
+      "verification": "当事人或机构公开材料",
+      "source_url": "https://www.ccf.org.cn/YOCSEF/News/2026-11-26/952262.shtml",
+      "sources": [
+        {
+          "url": "https://www.ccf.org.cn/YOCSEF/News/2026-11-26/952262.shtml",
+          "label": "原始来源"
+        }
+      ]
+    },
+    {
+      "id": "p009-vanfossen",
+      "name": "Phillip J. VanFossen",
+      "role": "Purdue 教育学院院长",
+      "platform": "Purdue 官方会议回顾",
+      "title": "同一项 AI 技术，会带来教学机会和难题",
+      "date": "2026-11-24",
+      "event_date": "2026-11-02",
+      "summary": "他在会议开场将教师对机会和使用边界的顾虑并列，邀请参会者从现实教学问题讨论。",
+      "why": "原文是开场表述，不把观点描述成该学院的统一政策。",
+      "fact_vs_opinion": "把机构报道中的可核事实与发言者观点分开。",
+      "caveat": "无独立学习效果结论。",
+      "freshness": "本期窗口内公开材料",
+      "relatedLinks": [],
+      "verification": "当事人或机构公开材料",
+      "source_url": "https://education.purdue.edu/news/2026/11/24/ai-in-p-12-education-conference-educators-come-together-to-discuss-disruptive-ai/",
+      "sources": [
+        {
+          "url": "https://education.purdue.edu/news/2026/11/24/ai-in-p-12-education-conference-educators-come-together-to-discuss-disruptive-ai/",
+          "label": "原始来源"
+        }
+      ]
+    }
+  ],
+  "newIdeaIds": [
+    "creative-009-lion",
+    "creative-009-sensor",
+    "creative-009-talk",
+    "creative-009-tall",
+    "creative-009-stove",
+    "creative-009-oceans",
+    "creative-009-word-popup",
+    "creative-009-szcamellia",
+    "creative-009-gemini-draw",
+    "creative-009-speaking",
+    "vibe-009-glimmer",
+    "vibe-009-cold-smoke",
+    "vibe-009-narbe",
+    "vibe-009-plotlines",
+    "vibe-009-renumi",
+    "vibe-009-ferment",
+    "vibe-009-picslicer",
+    "vibe-009-wupp",
+    "vibe-009-starwright",
+    "vibe-009-jiangshan"
+  ],
+  "creativeSnapshots": [
+    {
+      "id": "creative-009-lion",
+      "title": "《小舞狮》：环衬就是复述路线",
+      "author": "董昕昱",
+      "firstIssue": "009",
+      "relatedIssues": [
+        "009"
+      ],
+      "date": "原访谈所示作品",
+      "originalDate": "原访谈所示作品",
+      "dateNote": "原作／记录日期与本期收录日分开。",
+      "firstSeen": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "lastVerified": "2026-11-30",
+      "category": "故事视频",
+      "categories": [
+        "故事视频"
+      ],
+      "summary": "环衬就是复述路线。下面是依真实资源整理的迁移方向。",
+      "play": "环衬就是复述路线",
+      "reproduce": "用原创四格纸卡，让孩子指角色在哪遇到帮助，而不是重讲整本书。",
+      "education": "同伴只问一句下一幕发生了什么；听是否出现一个画面细节。",
+      "tools": [
+        "纸笔；教师可用 AI 草拟追问，不复制绘本。"
+      ],
+      "uses": [
+        "教学参考",
+        "内容创作"
+      ],
+      "educationLevels": [
+        "学前教育"
+      ],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [],
+      "stageBasis": "教学用途为编辑建议，不等于产品建议年龄。",
+      "difficulty": "入门：只移植一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://www.bibf-illustration.com/zh/news/iyfdqjksieywrojxegu0nk83",
+          "label": "成品／可查原例"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue009/creative-009-lion.svg",
+        "sourceUrl": "https://www.bibf-illustration.com/zh/news/iyfdqjksieywrojxegu0nk83",
+        "sourcePage": "https://www.bibf-illustration.com/zh/news/iyfdqjksieywrojxegu0nk83",
+        "credit": "第 009 期原创机制卡 · 非原作实图",
+        "alt": "环衬就是复述路线（机制卡）",
+        "rightsStatus": "原创排版和图形；作品真实图见来源页。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未做完整复现、验收或设备兼容测试。实际作品图看作者页；公开许可未核不转载。",
+      "tags": [
+        "常规创意"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期追踪",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实教研案例／可查案例或资源",
+      "tested": false
+    },
+    {
+      "id": "creative-009-sensor",
+      "title": "看一张照片，分清传感器看到的与人推断的",
+      "author": "Day of AI",
+      "firstIssue": "009",
+      "relatedIssues": [
+        "009"
+      ],
+      "date": "公开纲要；首发日未核",
+      "originalDate": "公开纲要；首发日未核",
+      "dateNote": "原作／记录日期与本期收录日分开。",
+      "firstSeen": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "lastVerified": "2026-11-30",
+      "category": "教学应用",
+      "categories": [
+        "教学应用"
+      ],
+      "summary": "看一张照片，分清传感器看到的与人推断的。下面是依真实资源整理的迁移方向。",
+      "play": "看一张照片，分清传感器看到的与人推断的",
+      "reproduce": "准备鸟、鸟巢、相机三张原创图，按自然长成、动物搭成、人做成分组。",
+      "education": "学前只说一个理由；小学可讨论相机为何不能判断是谁搭的。",
+      "tools": [
+        "纸卡；可只用教师电脑。"
+      ],
+      "uses": [
+        "教学参考",
+        "内容创作"
+      ],
+      "educationLevels": [
+        "学前教育"
+      ],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [],
+      "stageBasis": "教学用途为编辑建议，不等于产品建议年龄。",
+      "difficulty": "入门：只移植一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://dayofai.org/units/ai-foundations-grades-k-2-ages-5-7",
+          "label": "成品／可查原例"
+        },
+        {
+          "url": "https://sharemylesson.com/webinars/hour-ai-unplugged-teaching-ai-literacy-k-5-without-screens",
+          "label": "作者证据／项目说明"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue009/creative-009-sensor.svg",
+        "sourceUrl": "https://dayofai.org/units/ai-foundations-grades-k-2-ages-5-7",
+        "sourcePage": "https://dayofai.org/units/ai-foundations-grades-k-2-ages-5-7",
+        "credit": "第 009 期原创机制卡 · 非原作实图",
+        "alt": "看一张照片，分清传感器看到的与人推断的（机制卡）",
+        "rightsStatus": "原创排版和图形；作品真实图见来源页。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未做完整复现、验收或设备兼容测试。实际作品图看作者页；公开许可未核不转载。",
+      "tags": [
+        "常规创意"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期追踪",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实教研案例／可查案例或资源",
+      "tested": false
+    },
+    {
+      "id": "creative-009-talk",
+      "title": "Talking About AI：给反方留一次改口机会",
+      "author": "Voice 21／STEM Learning 等",
+      "firstIssue": "009",
+      "relatedIssues": [
+        "009"
+      ],
+      "date": "2026-11-25（教师回顾）",
+      "originalDate": "2026-11-25（教师回顾）",
+      "dateNote": "原作／记录日期与本期收录日分开。",
+      "firstSeen": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "lastVerified": "2026-11-30",
+      "category": "教学应用",
+      "categories": [
+        "教学应用"
+      ],
+      "summary": "给反方留一次改口机会。下面是依真实资源整理的迁移方向。",
+      "play": "给反方留一次改口机会",
+      "reproduce": "两组各提出一个证据，交换后只准改一句判断。",
+      "education": "练习说明是什么证据促使改变，而不是谁先猜中。",
+      "tools": [
+        "开放手册及提示卡；不用学生登录。"
+      ],
+      "uses": [
+        "教学参考",
+        "内容创作"
+      ],
+      "educationLevels": [
+        "初中教育"
+      ],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [],
+      "stageBasis": "教学用途为编辑建议，不等于产品建议年龄。",
+      "difficulty": "入门：只移植一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://voice21.org/introducing-talking-about-ai-with-stem-learning/",
+          "label": "成品／可查原例"
+        },
+        {
+          "url": "https://community.stem.org.uk/blogs/tim-bradbury1/2026/11/25/talking-about-ai-why-oracy-matters-more-than-ever",
+          "label": "作者证据／项目说明"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue009/creative-009-talk.svg",
+        "sourceUrl": "https://voice21.org/introducing-talking-about-ai-with-stem-learning/",
+        "sourcePage": "https://voice21.org/introducing-talking-about-ai-with-stem-learning/",
+        "credit": "第 009 期原创机制卡 · 非原作实图",
+        "alt": "给反方留一次改口机会（机制卡）",
+        "rightsStatus": "原创排版和图形；作品真实图见来源页。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未做完整复现、验收或设备兼容测试。实际作品图看作者页；公开许可未核不转载。",
+      "tags": [
+        "常规创意"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期追踪",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实教研案例／可查案例或资源",
+      "tested": false
+    },
+    {
+      "id": "creative-009-tall",
+      "title": "把 AI 说错的一步留进时间线",
+      "author": "Lê Đình Bảo Quốc",
+      "firstIssue": "009",
+      "relatedIssues": [
+        "009"
+      ],
+      "date": "2026-11-27（作者记录）",
+      "originalDate": "2026-11-27（作者记录）",
+      "dateNote": "原作／记录日期与本期收录日分开。",
+      "firstSeen": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "lastVerified": "2026-11-30",
+      "category": "教学应用",
+      "categories": [
+        "教学应用"
+      ],
+      "summary": "把 AI 说错的一步留进时间线。下面是依真实资源整理的迁移方向。",
+      "play": "把 AI 说错的一步留进时间线",
+      "reproduce": "先用两张提供出处的纸本资料，学生把改动前后并排写。",
+      "education": "先说明修正依据，再让工具复核；教师不用收集个人资料。",
+      "tools": [
+        "纸本资料；教师端可选 AI。"
+      ],
+      "uses": [
+        "教学参考",
+        "内容创作"
+      ],
+      "educationLevels": [
+        "高中阶段教育"
+      ],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [],
+      "stageBasis": "教学用途为编辑建议，不等于产品建议年龄。",
+      "difficulty": "入门：只移植一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://www.pearson.com/languages/en-us/community/blogs/ai-human-classroom-11-26.html",
+          "label": "成品／可查原例"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue009/creative-009-tall.svg",
+        "sourceUrl": "https://www.pearson.com/languages/en-us/community/blogs/ai-human-classroom-11-26.html",
+        "sourcePage": "https://www.pearson.com/languages/en-us/community/blogs/ai-human-classroom-11-26.html",
+        "credit": "第 009 期原创机制卡 · 非原作实图",
+        "alt": "把 AI 说错的一步留进时间线（机制卡）",
+        "rightsStatus": "原创排版和图形；作品真实图见来源页。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未做完整复现、验收或设备兼容测试。实际作品图看作者页；公开许可未核不转载。",
+      "tags": [
+        "常规创意"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期追踪",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实教研案例／可查案例或资源",
+      "tested": false
+    },
+    {
+      "id": "creative-009-stove",
+      "title": "用勺状嘴的动作解释黑脸琵鹭怎样觅食",
+      "author": "香港中文大学（深圳）",
+      "firstIssue": "009",
+      "relatedIssues": [
+        "009"
+      ],
+      "date": "2026-11-24（活动回顾）",
+      "originalDate": "2026-11-24（活动回顾）",
+      "dateNote": "原作／记录日期与本期收录日分开。",
+      "firstSeen": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "lastVerified": "2026-11-30",
+      "category": "教学应用",
+      "categories": [
+        "教学应用"
+      ],
+      "summary": "用勺状嘴的动作解释黑脸琵鹭怎样觅食。下面是依真实资源整理的迁移方向。",
+      "play": "用勺状嘴的动作解释黑脸琵鹭怎样觅食",
+      "reproduce": "看真实示范，拿软纸片做两个不同形状的嘴，道具仅类比。",
+      "education": "儿童先说自己看到了哪个动作，教师再解释物种行为。",
+      "tools": [
+        "纸片、教师选用的来源图；非 AI 课堂实证。"
+      ],
+      "uses": [
+        "教学参考",
+        "内容创作"
+      ],
+      "educationLevels": [
+        "学前教育"
+      ],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [],
+      "stageBasis": "教学用途为编辑建议，不等于产品建议年龄。",
+      "difficulty": "入门：只移植一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://hss.cuhk.edu.cn/article/1896",
+          "label": "成品／可查原例"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue009/creative-009-stove.svg",
+        "sourceUrl": "https://hss.cuhk.edu.cn/article/1896",
+        "sourcePage": "https://hss.cuhk.edu.cn/article/1896",
+        "credit": "第 009 期原创机制卡 · 非原作实图",
+        "alt": "用勺状嘴的动作解释黑脸琵鹭怎样觅食（机制卡）",
+        "rightsStatus": "原创排版和图形；作品真实图见来源页。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未做完整复现、验收或设备兼容测试。实际作品图看作者页；公开许可未核不转载。",
+      "tags": [
+        "常规创意"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期追踪",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实教研案例／可查案例或资源",
+      "tested": false
+    },
+    {
+      "id": "creative-009-oceans",
+      "title": "AI for Oceans：查训练样本会把什么错分",
+      "author": "Code.org",
+      "firstIssue": "009",
+      "relatedIssues": [
+        "009"
+      ],
+      "date": "现有教程；首发日未核",
+      "originalDate": "现有教程；首发日未核",
+      "dateNote": "原作／记录日期与本期收录日分开。",
+      "firstSeen": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "lastVerified": "2026-11-30",
+      "category": "教学应用",
+      "categories": [
+        "教学应用"
+      ],
+      "summary": "查训练样本会把什么错分。下面是依真实资源整理的迁移方向。",
+      "play": "查训练样本会把什么错分",
+      "reproduce": "选一组含生物和垃圾的平面卡，在两个组分别放进不同样本。",
+      "education": "比较模型的错误标签，让学生指出哪类图最少。",
+      "tools": [
+        "Code.org 线上教程；教室可改为纸卡。"
+      ],
+      "uses": [
+        "教学参考",
+        "内容创作"
+      ],
+      "educationLevels": [
+        "小学教育"
+      ],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [],
+      "stageBasis": "教学用途为编辑建议，不等于产品建议年龄。",
+      "difficulty": "入门：只移植一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://studio.code.org/s/oceans/lessons/1/",
+          "label": "成品／可查原例"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue009/creative-009-oceans.svg",
+        "sourceUrl": "https://studio.code.org/s/oceans/lessons/1/",
+        "sourcePage": "https://studio.code.org/s/oceans/lessons/1/",
+        "credit": "第 009 期原创机制卡 · 非原作实图",
+        "alt": "查训练样本会把什么错分（机制卡）",
+        "rightsStatus": "原创排版和图形；作品真实图见来源页。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未做完整复现、验收或设备兼容测试。实际作品图看作者页；公开许可未核不转载。",
+      "tags": [
+        "常规创意"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期追踪",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实教研案例／可查案例或资源",
+      "tested": false
+    },
+    {
+      "id": "creative-009-word-popup",
+      "title": "Longyan：同一个「卷」如何随上下文变义",
+      "author": "Longyan 开发者",
+      "firstIssue": "009",
+      "relatedIssues": [
+        "009"
+      ],
+      "date": "2026-11-25（介绍）",
+      "originalDate": "2026-11-25（介绍）",
+      "dateNote": "原作／记录日期与本期收录日分开。",
+      "firstSeen": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "lastVerified": "2026-11-30",
+      "category": "个性化体验",
+      "categories": [
+        "个性化体验"
+      ],
+      "summary": "同一个「卷」如何随上下文变义。下面是依真实资源整理的迁移方向。",
+      "play": "同一个「卷」如何随上下文变义",
+      "reproduce": "准备几个自己写的句子，从上下文猜义，再对照词典条目。",
+      "education": "词典输出只是参考；学生解释为什么另一种意思在这里不通。",
+      "tools": [
+        "Longyan 官方示例、词典与教师选句。"
+      ],
+      "uses": [
+        "教学参考",
+        "内容创作"
+      ],
+      "educationLevels": [
+        "初中教育"
+      ],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [],
+      "stageBasis": "教学用途为编辑建议，不等于产品建议年龄。",
+      "difficulty": "入门：只移植一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://longyan.app/",
+          "label": "成品／可查原例"
+        },
+        {
+          "url": "https://github.com/mapuchuu/longyan-reader",
+          "label": "作者证据／项目说明"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue009/creative-009-word-popup.svg",
+        "sourceUrl": "https://longyan.app/",
+        "sourcePage": "https://longyan.app/",
+        "credit": "第 009 期原创机制卡 · 非原作实图",
+        "alt": "同一个「卷」如何随上下文变义（机制卡）",
+        "rightsStatus": "原创排版和图形；作品真实图见来源页。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未做完整复现、验收或设备兼容测试。实际作品图看作者页；公开许可未核不转载。",
+      "tags": [
+        "常规创意"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期追踪",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实教研案例／可查案例或资源",
+      "tested": false
+    },
+    {
+      "id": "creative-009-szcamellia",
+      "title": "机器认错山茶花苞，课堂用另张实照核对",
+      "author": "Xinyun Hu／Boris Wai Yan Choy",
+      "firstIssue": "009",
+      "relatedIssues": [
+        "009"
+      ],
+      "date": "2026-11-11",
+      "originalDate": "2026-11-11",
+      "dateNote": "原作／记录日期与本期收录日分开。",
+      "firstSeen": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "lastVerified": "2026-11-30",
+      "category": "教学应用",
+      "categories": [
+        "教学应用"
+      ],
+      "summary": "机器认错山茶花苞，课堂用另张实照核对。下面是依真实资源整理的迁移方向。",
+      "play": "机器认错山茶花苞，课堂用另张实照核对",
+      "reproduce": "拿两张许可清楚的同植物不同生长状态照片，请孩子找共同特征。",
+      "education": "把模型名称写成待核，不把截图中的识物错误推广为准确率。",
+      "tools": [
+        "教师手机相机、纸图或教师端视觉模型。"
+      ],
+      "uses": [
+        "教学参考",
+        "内容创作"
+      ],
+      "educationLevels": [
+        "学前教育"
+      ],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [],
+      "stageBasis": "教学用途为编辑建议，不等于产品建议年龄。",
+      "difficulty": "入门：只移植一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://link.springer.com/article/10.1007/s44436-026-00046-2",
+          "label": "成品／可查原例"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue009/creative-009-szcamellia.svg",
+        "sourceUrl": "https://link.springer.com/article/10.1007/s44436-026-00046-2",
+        "sourcePage": "https://link.springer.com/article/10.1007/s44436-026-00046-2",
+        "credit": "第 009 期原创机制卡 · 非原作实图",
+        "alt": "机器认错山茶花苞，课堂用另张实照核对（机制卡）",
+        "rightsStatus": "原创排版和图形；作品真实图见来源页。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未做完整复现、验收或设备兼容测试。实际作品图看作者页；公开许可未核不转载。",
+      "tags": [
+        "常规创意"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "历史灵感",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实教研案例／可查案例或资源",
+      "tested": false
+    },
+    {
+      "id": "creative-009-gemini-draw",
+      "title": "先画自己的角色，再挑 AI 图中必须保留的东西",
+      "author": "Sümer／Cetken-Aktas",
+      "firstIssue": "009",
+      "relatedIssues": [
+        "009"
+      ],
+      "date": "2026-11（会议文献）",
+      "originalDate": "2026-11（会议文献）",
+      "dateNote": "原作／记录日期与本期收录日分开。",
+      "firstSeen": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "lastVerified": "2026-11-30",
+      "category": "图像设计",
+      "categories": [
+        "图像设计"
+      ],
+      "summary": "先画自己的角色，再挑 AI 图中必须保留的东西。下面是依真实资源整理的迁移方向。",
+      "play": "先画自己的角色，再挑 AI 图中必须保留的东西",
+      "reproduce": "儿童先画角色，老师示范一次图像请求，两个画面并置让孩子指出改动处。",
+      "education": "记录孩子是否独立说出一个想保留的特征。",
+      "tools": [
+        "纸笔、教师端 Gemini。小样本，无对照。"
+      ],
+      "uses": [
+        "教学参考",
+        "内容创作"
+      ],
+      "educationLevels": [
+        "学前教育"
+      ],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [],
+      "stageBasis": "教学用途为编辑建议，不等于产品建议年龄。",
+      "difficulty": "入门：只移植一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://open-publishing.org/publications/index.php/APUB/article/view/3113",
+          "label": "成品／可查原例"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue009/creative-009-gemini-draw.svg",
+        "sourceUrl": "https://open-publishing.org/publications/index.php/APUB/article/view/3113",
+        "sourcePage": "https://open-publishing.org/publications/index.php/APUB/article/view/3113",
+        "credit": "第 009 期原创机制卡 · 非原作实图",
+        "alt": "先画自己的角色，再挑 AI 图中必须保留的东西（机制卡）",
+        "rightsStatus": "原创排版和图形；作品真实图见来源页。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未做完整复现、验收或设备兼容测试。实际作品图看作者页；公开许可未核不转载。",
+      "tags": [
+        "常规创意"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期追踪",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实教研案例／可查案例或资源",
+      "tested": false
+    },
+    {
+      "id": "creative-009-speaking",
+      "title": "重听同一段朗读，只核对一个明确指标",
+      "author": "LitLab 研究团队",
+      "firstIssue": "009",
+      "relatedIssues": [
+        "009"
+      ],
+      "date": "2026-11（月度工作论文）",
+      "originalDate": "2026-11（月度工作论文）",
+      "dateNote": "原作／记录日期与本期收录日分开。",
+      "firstSeen": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "lastVerified": "2026-11-30",
+      "category": "音乐声音",
+      "categories": [
+        "音乐声音"
+      ],
+      "summary": "重听同一段朗读，只核对一个明确指标。下面是依真实资源整理的迁移方向。",
+      "play": "重听同一段朗读，只核对一个明确指标",
+      "reproduce": "选教师自行录制或公开示例，第一遍仅核字词，第二遍再讨论表达。",
+      "education": "自动准确率与独立解释分开；不制作学生语音档案。",
+      "tools": [
+        "授权成人音频、纸本；原研究参考 LitLab。"
+      ],
+      "uses": [
+        "教学参考",
+        "内容创作"
+      ],
+      "educationLevels": [
+        "小学教育"
+      ],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [],
+      "stageBasis": "教学用途为编辑建议，不等于产品建议年龄。",
+      "difficulty": "入门：只移植一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://edworkingpapers.com/ai26-1655",
+          "label": "成品／可查原例"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue009/creative-009-speaking.svg",
+        "sourceUrl": "https://edworkingpapers.com/ai26-1655",
+        "sourcePage": "https://edworkingpapers.com/ai26-1655",
+        "credit": "第 009 期原创机制卡 · 非原作实图",
+        "alt": "重听同一段朗读，只核对一个明确指标（机制卡）",
+        "rightsStatus": "原创排版和图形；作品真实图见来源页。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未做完整复现、验收或设备兼容测试。实际作品图看作者页；公开许可未核不转载。",
+      "tags": [
+        "常规创意"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期追踪",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实教研案例／可查案例或资源",
+      "tested": false
+    },
+    {
+      "id": "vibe-009-glimmer",
+      "title": "Glimmerpine：挂一枚饰品，响一个音",
+      "author": "Kafana Studio",
+      "firstIssue": "009",
+      "relatedIssues": [
+        "009"
+      ],
+      "date": "2026-11-24",
+      "originalDate": "2026-11-24",
+      "dateNote": "原作／记录日期与本期收录日分开。",
+      "firstSeen": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "lastVerified": "2026-11-30",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "音乐声音"
+      ],
+      "summary": "挂一枚饰品，响一个音。有成品、原作者演示或项目仓库；下方见出口与制作证据。",
+      "play": "挂一枚饰品，响一个音",
+      "reproduce": "选三枚自己画的装饰，让一棵树的摆放顺序决定短旋律。",
+      "education": "同一组音符交换次序比较氛围。",
+      "tools": [
+        "作者注明 Claude Code 写了大部分代码；运行时无须大模型。"
+      ],
+      "uses": [
+        "创作灵感",
+        "复刻机制"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "成人与继续教育",
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学用途为编辑建议，不等于产品建议年龄。",
+      "difficulty": "入门：只移植一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://kafana-studio.itch.io/glimmerpine",
+          "label": "成品／可查原例"
+        },
+        {
+          "url": "https://www.reddit.com/r/aigamedev/comments/1y4l1e0/glimmerpine_a_cozy_christmas_game_ive_been_making/",
+          "label": "作者证据／项目说明"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue009/vibe-009-glimmer.svg",
+        "sourceUrl": "https://kafana-studio.itch.io/glimmerpine",
+        "sourcePage": "https://kafana-studio.itch.io/glimmerpine",
+        "credit": "第 009 期原创机制卡 · 非原作实图",
+        "alt": "挂一枚饰品，响一个音（机制卡）",
+        "rightsStatus": "原创排版和图形；作品真实图见来源页。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未做完整复现、验收或设备兼容测试。实际作品图看作者页；公开许可未核不转载。",
+      "tags": [
+        "Vibe Coding 小作品"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期追踪",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者原作／制作记录",
+      "tested": false
+    },
+    {
+      "id": "vibe-009-cold-smoke",
+      "title": "《雪迹》Cold Smoke：用代码做雪景声画",
+      "author": "HuisKy Labs",
+      "firstIssue": "009",
+      "relatedIssues": [
+        "009"
+      ],
+      "date": "2026-11-14（UTC）",
+      "originalDate": "2026-11-14（UTC）",
+      "dateNote": "原作／记录日期与本期收录日分开。",
+      "firstSeen": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "lastVerified": "2026-11-30",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "用代码做雪景声画。有成品、原作者演示或项目仓库；下方见出口与制作证据。",
+      "play": "用代码做雪景声画",
+      "reproduce": "先做一屏：一层风雪、一个交互和一个回声，不做完整移植。",
+      "education": "讨论环境提示怎样让玩家判断自己走过哪一处。",
+      "tools": [
+        "仓库写明 Claude 辅助迭代；浏览器版与小红书离线包不同。"
+      ],
+      "uses": [
+        "创作灵感",
+        "复刻机制"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "成人与继续教育",
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学用途为编辑建议，不等于产品建议年龄。",
+      "difficulty": "入门：只移植一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://huiskylabs.itch.io/cold-smoke",
+          "label": "成品／可查原例"
+        },
+        {
+          "url": "https://github.com/huiskylabs/cold-smoke",
+          "label": "作者证据／项目说明"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue009/cold-smoke-original.jpg",
+        "sourceUrl": "https://github.com/huiskylabs/cold-smoke/blob/main/docs/media/snowfall.jpg",
+        "sourcePage": "https://github.com/huiskylabs/cold-smoke/blob/main/docs/media/snowfall.jpg",
+        "credit": "Huisky · 原仓游戏画面",
+        "alt": "《雪迹》树林与飞雪实机截图，来源 Huisky 项目仓库",
+        "rightsStatus": "仓库 MIT；保留原仓署名和许可",
+        "licenseName": "MIT",
+        "licenseUrl": "https://github.com/huiskylabs/cold-smoke/blob/main/LICENSE",
+        "imageKind": "original"
+      },
+      "limits": "未做完整复现、验收或设备兼容测试。实际作品图看作者页；公开许可未核不转载。",
+      "tags": [
+        "Vibe Coding 小作品"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "历史灵感",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者原作／制作记录",
+      "tested": false
+    },
+    {
+      "id": "vibe-009-narbe",
+      "title": "NARBE Mini Golf：压缩成两个按键",
+      "author": "NARBE House",
+      "firstIssue": "009",
+      "relatedIssues": [
+        "009"
+      ],
+      "date": "2026-11-26（作者公开复盘）",
+      "originalDate": "2026-11-26（作者公开复盘）",
+      "dateNote": "原作／记录日期与本期收录日分开。",
+      "firstSeen": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "lastVerified": "2026-11-30",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "压缩成两个按键。有成品、原作者演示或项目仓库；下方见出口与制作证据。",
+      "play": "压缩成两个按键",
+      "reproduce": "只做一个球洞和三项菜单；用短按、长按、确认完成一次选择。",
+      "education": "邀请体验者先不看说明操作，记哪里最容易误触。",
+      "tools": [
+        "VS Code 与 Claude，作者称长期迭代；未测试完整无障碍体验。"
+      ],
+      "uses": [
+        "创作灵感",
+        "复刻机制"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "成人与继续教育",
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学用途为编辑建议，不等于产品建议年龄。",
+      "difficulty": "入门：只移植一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://narbehouse.github.io/bennyshub/apps/games/NARBEMINIGOLF/index.html",
+          "label": "成品／可查原例"
+        },
+        {
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1y61dgi/over_two_years_and_with_no_programming_background/",
+          "label": "作者证据／项目说明"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue009/vibe-009-narbe.svg",
+        "sourceUrl": "https://narbehouse.github.io/bennyshub/apps/games/NARBEMINIGOLF/index.html",
+        "sourcePage": "https://narbehouse.github.io/bennyshub/apps/games/NARBEMINIGOLF/index.html",
+        "credit": "第 009 期原创机制卡 · 非原作实图",
+        "alt": "压缩成两个按键（机制卡）",
+        "rightsStatus": "原创排版和图形；作品真实图见来源页。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未做完整复现、验收或设备兼容测试。实际作品图看作者页；公开许可未核不转载。",
+      "tags": [
+        "Vibe Coding 小作品"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期追踪",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者原作／制作记录",
+      "tested": false
+    },
+    {
+      "id": "vibe-009-plotlines",
+      "title": "PlotLines：在故事地图上画出不确定",
+      "author": "PlotLines 项目作者",
+      "firstIssue": "009",
+      "relatedIssues": [
+        "009"
+      ],
+      "date": "2026-07-10（该章日志）",
+      "originalDate": "2026-07-10（该章日志）",
+      "dateNote": "原作／记录日期与本期收录日分开。",
+      "firstSeen": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "lastVerified": "2026-11-30",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "故事视频"
+      ],
+      "summary": "在故事地图上画出不确定。有成品、原作者演示或项目仓库；下方见出口与制作证据。",
+      "play": "在故事地图上画出不确定",
+      "reproduce": "做一个有 2 个事实点和 1 个假设点的原创图例。",
+      "education": "请学生指哪条是记录、哪条只是推断，再说明依据。",
+      "tools": [
+        "站方说明编辑端用 Agent 与自动检查，前台是静态站。"
+      ],
+      "uses": [
+        "创作灵感",
+        "复刻机制"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "成人与继续教育",
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学用途为编辑建议，不等于产品建议年龄。",
+      "difficulty": "入门：只移植一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://peter-guillam123.github.io/plotlines/about.html",
+          "label": "成品／可查原例"
+        },
+        {
+          "url": "https://peter-guillam123.github.io/plotlines/workshop.html",
+          "label": "作者证据／项目说明"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue009/vibe-009-plotlines.svg",
+        "sourceUrl": "https://peter-guillam123.github.io/plotlines/about.html",
+        "sourcePage": "https://peter-guillam123.github.io/plotlines/about.html",
+        "credit": "第 009 期原创机制卡 · 非原作实图",
+        "alt": "在故事地图上画出不确定（机制卡）",
+        "rightsStatus": "原创排版和图形；作品真实图见来源页。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未做完整复现、验收或设备兼容测试。实际作品图看作者页；公开许可未核不转载。",
+      "tags": [
+        "Vibe Coding 小作品"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "历史灵感",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者原作／制作记录",
+      "tested": false
+    },
+    {
+      "id": "vibe-009-renumi",
+      "title": "扣费哨兵：让未来 30 天的支出提前可见",
+      "author": "ttkit",
+      "firstIssue": "009",
+      "relatedIssues": [
+        "009"
+      ],
+      "date": "2026-11-26（开发复盘）",
+      "originalDate": "2026-11-26（开发复盘）",
+      "dateNote": "原作／记录日期与本期收录日分开。",
+      "firstSeen": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "lastVerified": "2026-11-30",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "个性化体验"
+      ],
+      "summary": "让未来 30 天的支出提前可见。有成品、原作者演示或项目仓库；下方见出口与制作证据。",
+      "play": "让未来 30 天的支出提前可见",
+      "reproduce": "仅用虚构账目，标开订阅扣款、退款、还款，避免重复合计。",
+      "education": "用示例讨论「预期会扣」和「实际花了」的区别。",
+      "tools": [
+        "作者自述 DeepSeek Harness；未测小程序提醒、不处理实际账单。"
+      ],
+      "uses": [
+        "创作灵感",
+        "复刻机制"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "成人与继续教育",
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学用途为编辑建议，不等于产品建议年龄。",
+      "difficulty": "入门：只移植一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://ttkit.cn/mini-program/renumi",
+          "label": "成品／可查原例"
+        },
+        {
+          "url": "https://www.v2ex.com/amp/t/1260074",
+          "label": "作者证据／项目说明"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue009/vibe-009-renumi.svg",
+        "sourceUrl": "https://ttkit.cn/mini-program/renumi",
+        "sourcePage": "https://ttkit.cn/mini-program/renumi",
+        "credit": "第 009 期原创机制卡 · 非原作实图",
+        "alt": "让未来 30 天的支出提前可见（机制卡）",
+        "rightsStatus": "原创排版和图形；作品真实图见来源页。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未做完整复现、验收或设备兼容测试。实际作品图看作者页；公开许可未核不转载。",
+      "tags": [
+        "Vibe Coding 小作品"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期追踪",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者原作／制作记录",
+      "tested": false
+    },
+    {
+      "id": "vibe-009-ferment",
+      "title": "FermenTracking：把发酵日志做成能带走的记录",
+      "author": "FermenTracking 作者",
+      "firstIssue": "009",
+      "relatedIssues": [
+        "009"
+      ],
+      "date": "2026-11-24（导出更新）",
+      "originalDate": "2026-11-24（导出更新）",
+      "dateNote": "原作／记录日期与本期收录日分开。",
+      "firstSeen": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "lastVerified": "2026-11-30",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "个性化体验"
+      ],
+      "summary": "把发酵日志做成能带走的记录。有成品、原作者演示或项目仓库；下方见出口与制作证据。",
+      "play": "把发酵日志做成能带走的记录",
+      "reproduce": "做三条假日志和一张静态导出卡，关闭页面再确认卡片仍有效。",
+      "education": "比较记录、总结与证据图，讨论日期为什么必须保留。",
+      "tools": [
+        "作者描述先用 Windsurf、后用 Claude Code；未登录和试导出。"
+      ],
+      "uses": [
+        "创作灵感",
+        "复刻机制"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "成人与继续教育",
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学用途为编辑建议，不等于产品建议年龄。",
+      "difficulty": "入门：只移植一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://fermentracking.com/en/",
+          "label": "成品／可查原例"
+        },
+        {
+          "url": "https://www.reddit.com/r/vibecoding/comments/1y61x0y/comment/19t80znefn8o2/",
+          "label": "作者证据／项目说明"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue009/vibe-009-ferment.svg",
+        "sourceUrl": "https://fermentracking.com/en/",
+        "sourcePage": "https://fermentracking.com/en/",
+        "credit": "第 009 期原创机制卡 · 非原作实图",
+        "alt": "把发酵日志做成能带走的记录（机制卡）",
+        "rightsStatus": "原创排版和图形；作品真实图见来源页。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未做完整复现、验收或设备兼容测试。实际作品图看作者页；公开许可未核不转载。",
+      "tags": [
+        "Vibe Coding 小作品"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期追踪",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者原作／制作记录",
+      "tested": false
+    },
+    {
+      "id": "vibe-009-picslicer",
+      "title": "PicSlicer：普通照片变成一张旅行票根",
+      "author": "PicSlicer 作者",
+      "firstIssue": "009",
+      "relatedIssues": [
+        "009"
+      ],
+      "date": "2026-07（作者复盘）",
+      "originalDate": "2026-07（作者复盘）",
+      "dateNote": "原作／记录日期与本期收录日分开。",
+      "firstSeen": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "lastVerified": "2026-11-30",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "图像设计"
+      ],
+      "summary": "普通照片变成一张旅行票根。有成品、原作者演示或项目仓库；下方见出口与制作证据。",
+      "play": "普通照片变成一张旅行票根",
+      "reproduce": "原创单图票根，录一段先亮成品、再点三下的手机演示。",
+      "education": "用同一张照片分别写观察和一个纪念标题。",
+      "tools": [
+        "作者自述 Cursor 到 Codex；官方展示 iOS/鸿蒙，未作实机对照。"
+      ],
+      "uses": [
+        "创作灵感",
+        "复刻机制"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "成人与继续教育",
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学用途为编辑建议，不等于产品建议年龄。",
+      "difficulty": "入门：只移植一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://picslicer.com/",
+          "label": "成品／可查原例"
+        },
+        {
+          "url": "https://global.v2ex.com/t/1226094",
+          "label": "作者证据／项目说明"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue009/vibe-009-picslicer.svg",
+        "sourceUrl": "https://picslicer.com/",
+        "sourcePage": "https://picslicer.com/",
+        "credit": "第 009 期原创机制卡 · 非原作实图",
+        "alt": "普通照片变成一张旅行票根（机制卡）",
+        "rightsStatus": "原创排版和图形；作品真实图见来源页。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未做完整复现、验收或设备兼容测试。实际作品图看作者页；公开许可未核不转载。",
+      "tags": [
+        "Vibe Coding 小作品"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "历史灵感",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者原作／制作记录",
+      "tested": false
+    },
+    {
+      "id": "vibe-009-wupp",
+      "title": "Wupp Wupp：和自己的影子比跑酷",
+      "author": "Viktor / beackbua",
+      "firstIssue": "009",
+      "relatedIssues": [
+        "009"
+      ],
+      "date": "2026-11-24（作者发布）",
+      "originalDate": "2026-11-24（作者发布）",
+      "dateNote": "原作／记录日期与本期收录日分开。",
+      "firstSeen": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "lastVerified": "2026-11-30",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "和自己的影子比跑酷。有成品、原作者演示或项目仓库；下方见出口与制作证据。",
+      "play": "和自己的影子比跑酷",
+      "reproduce": "两条短路线，每次保存最快一次的位置点供重放。",
+      "education": "让体验者指出一次改走捷径实际节省了哪一段。",
+      "tools": [
+        "作者注明 Godot 与 Claude Code；关卡、测试、配乐另有人工工作。"
+      ],
+      "uses": [
+        "创作灵感",
+        "复刻机制"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "成人与继续教育",
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学用途为编辑建议，不等于产品建议年龄。",
+      "difficulty": "入门：只移植一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://beackbua.itch.io/wupp-wupp",
+          "label": "成品／可查原例"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue009/vibe-009-wupp.svg",
+        "sourceUrl": "https://beackbua.itch.io/wupp-wupp",
+        "sourcePage": "https://beackbua.itch.io/wupp-wupp",
+        "credit": "第 009 期原创机制卡 · 非原作实图",
+        "alt": "和自己的影子比跑酷（机制卡）",
+        "rightsStatus": "原创排版和图形；作品真实图见来源页。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未做完整复现、验收或设备兼容测试。实际作品图看作者页；公开许可未核不转载。",
+      "tags": [
+        "Vibe Coding 小作品"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期追踪",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者原作／制作记录",
+      "tested": false
+    },
+    {
+      "id": "vibe-009-starwright",
+      "title": "Starwright：先搭零件，再观看飞行结果",
+      "author": "Jerry Smith",
+      "firstIssue": "009",
+      "relatedIssues": [
+        "009"
+      ],
+      "date": "2026-11-20 或更早有公开记录",
+      "originalDate": "2026-11-20 或更早有公开记录",
+      "dateNote": "原作／记录日期与本期收录日分开。",
+      "firstSeen": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "lastVerified": "2026-11-30",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "先搭零件，再观看飞行结果。有成品、原作者演示或项目仓库；下方见出口与制作证据。",
+      "play": "先搭零件，再观看飞行结果",
+      "reproduce": "用纯虚构二维零件做三种配搭，不用真实物理参数。",
+      "education": "让学生先预测再比较结果，不作真实工程指导。",
+      "tools": [
+        "作者称 Claude 参与代码和测试、Grok 复核；仓库有演示，非独立审计。"
+      ],
+      "uses": [
+        "创作灵感",
+        "复刻机制"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "成人与继续教育",
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学用途为编辑建议，不等于产品建议年龄。",
+      "difficulty": "入门：只移植一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://github.com/jsmith0475/Starwright",
+          "label": "成品／可查原例"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue009/vibe-009-starwright.svg",
+        "sourceUrl": "https://github.com/jsmith0475/Starwright",
+        "sourcePage": "https://github.com/jsmith0475/Starwright",
+        "credit": "第 009 期原创机制卡 · 非原作实图",
+        "alt": "先搭零件，再观看飞行结果（机制卡）",
+        "rightsStatus": "原创排版和图形；作品真实图见来源页。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未做完整复现、验收或设备兼容测试。实际作品图看作者页；公开许可未核不转载。",
+      "tags": [
+        "Vibe Coding 小作品"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "历史灵感",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者原作／制作记录",
+      "tested": false
+    },
+    {
+      "id": "vibe-009-jiangshan",
+      "title": "《江山时序》：地图随时间轴换一层",
+      "author": "Dean Chen",
+      "firstIssue": "009",
+      "relatedIssues": [
+        "009"
+      ],
+      "date": "2026-10-25（创作笔记）",
+      "originalDate": "2026-10-25（创作笔记）",
+      "dateNote": "原作／记录日期与本期收录日分开。",
+      "firstSeen": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "lastVerified": "2026-11-30",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "个性化体验"
+      ],
+      "summary": "地图随时间轴换一层。有成品、原作者演示或项目仓库；下方见出口与制作证据。",
+      "play": "地图随时间轴换一层",
+      "reproduce": "做两张假地图，让来回拖动只改变一个标签并标注示意。",
+      "education": "加原始史料入口，避免把近似边界当史实。",
+      "tools": [
+        "作者写明用 AI 辅助实现；工具与证据见原文，未作全流程测试。"
+      ],
+      "uses": [
+        "创作灵感",
+        "复刻机制"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "成人与继续教育",
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学用途为编辑建议，不等于产品建议年龄。",
+      "difficulty": "入门：只移植一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://deanchen.me/jiangshan-map/",
+          "label": "成品／可查原例"
+        },
+        {
+          "url": "https://deanchen.me/history/atlas/2026/10/25/jiangshan-map-story.html",
+          "label": "作者证据／项目说明"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue009/vibe-009-jiangshan.svg",
+        "sourceUrl": "https://deanchen.me/jiangshan-map/",
+        "sourcePage": "https://deanchen.me/jiangshan-map/",
+        "credit": "第 009 期原创机制卡 · 非原作实图",
+        "alt": "地图随时间轴换一层（机制卡）",
+        "rightsStatus": "原创排版和图形；作品真实图见来源页。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未做完整复现、验收或设备兼容测试。实际作品图看作者页；公开许可未核不转载。",
+      "tags": [
+        "Vibe Coding 小作品"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "历史灵感",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者原作／制作记录",
+      "tested": false
+    }
+  ]
+}

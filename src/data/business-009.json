@@ -1,0 +1,96 @@
+[
+  {
+    "title": "《无为修仙传》｜试玩、买断与扩展",
+    "kind": "中国 · 个人开发者 · 历史自报",
+    "customer": "想玩修仙放置游戏的玩家；替代品是同类单机和免费挂机。",
+    "mechanism": "Steam 免费试玩，本体买断，可加购 DLC。作者自述 Codex 参与策划与代码，商店披露部分美术和内容为 AI 辅助。",
+    "evidence": "作者 2026-10-05 公布约首月 Steam 净营收 US$5,179；本体净销量 3,191（扣除 491 退款），DLC 914 份。平台净营收不是利润或银行到账。",
+    "cost": "首两作反响小，已有受众帮助冷启动；作者报告上线时每天群里收反馈、反复测试并迭代 2–3 版。¥884 是上架前一个月工具及平台费的示例、不含工时；未知净利润、流量归因与持续收入。",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/5070160/Wuwei_Cultivation/?l=schinese",
+        "label": "原始来源"
+      },
+      {
+        "url": "https://www.sohu.com/a/1084170991_120089814",
+        "label": "原始来源"
+      },
+      {
+        "url": "https://www.sohu.com/a/1066168543_120089814",
+        "label": "原始来源"
+      }
+    ]
+  },
+  {
+    "title": "Comnyang｜会跟着敲键盘揉爪子的桌面猫",
+    "kind": "韩国 · 独立产品 · 历史自报",
+    "customer": "喜欢桌面小玩具的 macOS/Windows 用户；替代是免费宠物或静态装饰。",
+    "mechanism": "一次买断。网站近次核验公示 US$3.90；Claude Code / Codex 协助开发，最终 SVG 动画由设计师绘制。Threads 短片和邮件是作者公开的获客路径。",
+    "evidence": "创办人 9 月回看，称上线前 186 个邮件订阅，首单来自发名单邮件；2026 年 6 月自报销售额 US$4,551.99，有公开后台图，未独立审计。",
+    "cost": "并非现在月收入；没有订阅，也无成本、退款或利润数字。短片传播不能照搬。",
+    "sources": [
+      {
+        "url": "https://www.comnyang.com/en",
+        "label": "原始来源"
+      },
+      {
+        "url": "https://www.showcaseme.today/post/comnyang-simon-interview",
+        "label": "原始来源"
+      }
+    ]
+  },
+  {
+    "title": "Stencil AI｜纹身师付费减少描线准备",
+    "kind": "斯洛文尼亚 · 小团队 · 订阅",
+    "customer": "需要在预约前准备线稿的纹身师／工作室；替代是手工描线和现有制图软件。",
+    "mechanism": "AI 将参考图整理为可修订的线稿；真尺寸打印是交付点。官网网站套餐最近核到 US$14、29、69/月；实际成交价和获客费用未知。",
+    "evidence": "11 月 27 日观察的 RevenueCat 连接快照：过去 30 天 US$55,430，MRR US$48,878，活跃订阅 1,761。三者不同，非利润或到账。",
+    "cost": "具名两位联合创始人和顾问，不采目录的「1 人」字段。推理、支付、打印排错和客服成本未知；不把快照当可复制收入。",
+    "sources": [
+      {
+        "url": "https://www.stencilai.app/",
+        "label": "原始来源"
+      },
+      {
+        "url": "https://trustmrr.com/startup/stencil-ai",
+        "label": "原始来源"
+      }
+    ]
+  },
+  {
+    "title": "Dial Moments｜主办方按一场活动买",
+    "kind": "海外 · 按场付费 · 对照案例",
+    "customer": "婚礼或聚会主办方；可替代为留言簿或电话录音设备。",
+    "mechanism": "主办方付费，宾客扫码提交音频；美国商店公示 25 人 US$9.99、100 人 US$24.99。未核实 AI 是付费核心，用作活动收费结构对照。",
+    "evidence": "11 月 26 日观察的处理商连接快照约 US$464／过去 30 天；当时无可见活跃订阅。不是每月都赚同一金额，也不证明活动复购。",
+    "cost": "未验证获客、履约时间及成本。对自己的报价只借鉴一次买清交付范围，不照搬外国标价。",
+    "sources": [
+      {
+        "url": "https://trustmrr.com/startup/dial-moments-audio-guestbook",
+        "label": "原始来源"
+      },
+      {
+        "url": "https://apps.apple.com/us/app/dial-moments-audio-guestbook/id6760517005",
+        "label": "原始来源"
+      }
+    ]
+  },
+  {
+    "title": "BiliNote Pro｜开源自部署之外卖省事",
+    "kind": "中国 · 独立工具 · 历史自报",
+    "customer": "想将较长视频整理为可读笔记、又不想自己部署的人；替代有手写、多工具拼接与开源自部署。",
+    "mechanism": "AI 辅助转录及摘要，付费买托管便利；开源链接与作者销售复盘分别是产品和财务来源。具体当前价格和获客成本本期未核。",
+    "evidence": "作者 8 月 26 日自报 5 月 12 日至 8 月 26 日实收 ¥24,264.30；6 月 ¥7,732.10、7 月 ¥6,909.20。602 人中 48 人重复购买，并非续费率。",
+    "cost": "托管、转录、推理、客服与版权核查不等于零成本；未确认当前收入、利润或获客归因。",
+    "sources": [
+      {
+        "url": "https://github.com/JefferyHcool/BiliNote",
+        "label": "原始来源"
+      },
+      {
+        "url": "https://global.v2ex.com/t/1237312",
+        "label": "原始来源"
+      }
+    ]
+  }
+]

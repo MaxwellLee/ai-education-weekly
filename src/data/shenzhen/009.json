@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "issueId": "009",
+  "verifiedAt": "2026-11-30",
+  "coverageNote": "覆盖已找到公开证据的若干区与机构。现场活动与课堂研究不混写。",
+  "items": [
+    {
+      "id": "sz009-university",
+      "title": "一次大学野外课，如何让人看明白琵鹭觅食",
+      "publishedDate": "2026-11-24",
+      "eventDate": "2026-11-14",
+      "districts": [
+        "南山区／深圳湾"
+      ],
+      "stage": "高等教育 · 现场课",
+      "type": "学校与本地实践",
+      "organizations": "香港中文大学（深圳）",
+      "peopleCompanies": "邹婧",
+      "summary": "校方回顾教师示范黑脸琵鹭左右扫食，不把过往配图当本次新观察。",
+      "relevance": "可为低龄课堂做一张原创观察卡，用纸片类比，再问孩子先看到了哪个动作。",
+      "limits": "这是大学现场课，不是低龄课或 AI 学习效果验证。",
+      "sources": [
+        {
+          "url": "https://hss.cuhk.edu.cn/article/1896",
+          "label": "原始来源"
+        }
+      ],
+      "freshness": "current",
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "lastVerified": "2026-11-30"
+    },
+    {
+      "id": "sz009-longhua",
+      "title": "龙华深外高一：服务采购把借用终端、师训和数据交接一起写",
+      "publishedDate": "2026-11-23",
+      "eventDate": "公告列原截止 2026-11-30 11:00 北京",
+      "districts": [
+        "龙华区"
+      ],
+      "stage": "高中 · 采购公告",
+      "type": "学校与本地实践",
+      "organizations": "深圳外国语学校（集团）龙华高中部",
+      "peopleCompanies": "校方公告 SWZ2026047",
+      "summary": "预算 19.6 万元，两个实验班与教师约百人；包括账号、借用终端、师训、现场支持、月报告及到期数据导出。",
+      "relevance": "拆解试点验收：课堂用得上、老师会用、故障换机、能拿回数据。",
+      "limits": "预算不是成交额；未确认结果或补遗，校方索引有该项目。",
+      "sources": [
+        {
+          "url": "https://www.sfls.net.cn/article/3559860961123794944.html",
+          "label": "原始来源"
+        },
+        {
+          "url": "https://www.sfls.net.cn/news/112_1.html",
+          "label": "原始来源"
+        }
+      ],
+      "freshness": "current",
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "lastVerified": "2026-11-30"
+    },
+    {
+      "id": "sz009-garden",
+      "title": "深圳幼儿园研究：花苞被模型认错，教师拿照片让孩子再对照",
+      "publishedDate": "2026-11-11",
+      "eventDate": "定性研究成文日",
+      "districts": [
+        "深圳市（校名未披露）"
+      ],
+      "stage": "学前教育 · 历史补证",
+      "type": "学校与本地实践",
+      "organizations": "公开论文样本中的深圳公办园",
+      "peopleCompanies": "Xinyun Hu／Boris Wai Yan Choy",
+      "summary": "研究选段为一名老师与四名 5–6 岁儿童的互动，模型把山茶花苞叫错，老师拿已开的花照片交叉核对。",
+      "relevance": "让孩子指出具体的颜色或形状线索，而不是以 AI 输出为答案。",
+      "limits": "样本是课堂片段；不能推出增益或技术正确率。",
+      "sources": [
+        {
+          "url": "https://link.springer.com/article/10.1007/s44436-026-00046-2",
+          "label": "原始来源"
+        }
+      ],
+      "freshness": "baseline",
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "lastVerified": "2026-11-30"
+    }
+  ]
+}

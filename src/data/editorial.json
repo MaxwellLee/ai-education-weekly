@@ -590,6 +590,68 @@
       ],
       "factCorrections": [],
       "evidenceUpdates": []
+    },
+    "009": {
+      "experiments": [
+        {
+          "id": "t9-1",
+          "title": "放下 AI，换张新图说一句理由",
+          "audience": "学前大班与小学低段教师",
+          "estimatedMinutes": "8–10 分钟（编辑估计）",
+          "steps": "老师拿原创候鸟明信片示范一次，再换没见过的图。孩子先指一个细节，再给同桌说为什么。",
+          "verificationGoal": "能否不靠提示说出一个新图细节；不上传儿童音视频。",
+          "sourceIds": [
+            "e009-01"
+          ],
+          "status": "编辑建议，未实测"
+        },
+        {
+          "id": "t9-2",
+          "title": "先用纸本，才请 AI 复核",
+          "audience": "高小、初中到高中",
+          "estimatedMinutes": "15 分钟（编辑估计）",
+          "steps": "给两张有出处的事实卡和一条待核时间线。学生用笔改一处，说清从哪条来源看到，再听教师端AI复核。",
+          "verificationGoal": "核查不是照抄：能说出改了哪一行和为什么。",
+          "sourceIds": [
+            "e009-04"
+          ],
+          "status": "编辑建议，未实测"
+        },
+        {
+          "id": "t9-3",
+          "title": "把 AI 可用的步骤写在任务前面",
+          "audience": "一线教师、课程设计者",
+          "estimatedMinutes": "15–20 分钟（编辑估计）",
+          "steps": "在一张现成作业纸上标出必须独立完成、可以核对、可以生成三个步骤。让同事只看纸面，用自己的话复述。",
+          "verificationGoal": "他能否说清先做什么，AI 有没有替代要练的技能。",
+          "sourceIds": [
+            "e009-06"
+          ],
+          "status": "编辑建议，未实测"
+        }
+      ],
+      "changes": {
+        "baselineIssue": "008",
+        "baselineDate": "2026-11-23",
+        "status": "no-verified-change",
+        "items": [],
+        "note": "本期有新材料，但未核实同一项目相较第 008 期的明确变化；不把独立新项目包装成续报。"
+      },
+      "revisionLog": [
+        {
+          "date": "2026-11-30",
+          "version": "009-private-1",
+          "type": "新增期刊与库",
+          "summary": "新增第009期，累积库追加20条，创收栏目5案对照；保留第001–008期内容。"
+        },
+        {
+          "date": "2026-11-30",
+          "version": "009-public-1",
+          "type": "正式发布",
+          "summary": "第009期发布到 GitHub Pages；10 位人物卡保留已标注的头像缺项，不使用外链作为照片。"
+        }
+      ],
+      "factCorrections": []
     }
   }
 }

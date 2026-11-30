@@ -1,0 +1,367 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-11-30",
+  "publicationStatus": "public-edition",
+  "items": [
+    {
+      "id": "p009-simon",
+      "name": "Simon Willison",
+      "identity": "独立开发者；Datasette 创建者",
+      "bio": [
+        "独立开发者；Datasette 创建者；具体贡献及资料来源见下。"
+      ],
+      "contributions": [
+        {
+          "title": "Datasette",
+          "text": "以 Datasette 帮助探索与发布结构化数据。",
+          "source": {
+            "title": "公开人物资料／相关贡献",
+            "url": "https://datasette.io/"
+          }
+        }
+      ],
+      "followReason": "可拿它作 Vibe Coding 验收：第一次看见会动不等于还愿意多玩一轮。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-11-30",
+      "profileSources": [
+        {
+          "title": "公开人物资料／相关贡献",
+          "url": "https://datasette.io/"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Simon_Willison_(2929211382)_(cropped).jpg",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Simon Willison 的人物照片",
+        "rightsStatus": "肖像暂未取得可核验并可嵌入的本地文件；公开复用视单图许可。",
+        "missingReason": "暂缺头像。资料入口只作为身份来源，不当头像。"
+      }
+    },
+    {
+      "id": "p009-andreas",
+      "name": "Andreas Schleicher",
+      "identity": "OECD 教育与技能司负责人",
+      "bio": [
+        "OECD 教育与技能司负责人；具体贡献及资料来源见下。"
+      ],
+      "contributions": [
+        {
+          "title": "PISA",
+          "text": "OECD 履历记录了对 PISA 的发起和管理工作。",
+          "source": {
+            "title": "公开人物资料／相关贡献",
+            "url": "https://www.oecd.org/en/about/directorates/directorate-for-education-and-skills/andreas-schleicher.html"
+          }
+        }
+      ],
+      "followReason": "这张卡只概述公开议程，不转述未逐字听核的立场。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-11-30",
+      "profileSources": [
+        {
+          "title": "公开人物资料／相关贡献",
+          "url": "https://www.oecd.org/en/about/directorates/directorate-for-education-and-skills/andreas-schleicher.html"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Andreas_Schleicher,_2013_(cropped).jpg",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Andreas Schleicher 的人物照片",
+        "rightsStatus": "肖像暂未取得可核验并可嵌入的本地文件；公开复用视单图许可。",
+        "missingReason": "暂缺头像。资料入口只作为身份来源，不当头像。"
+      }
+    },
+    {
+      "id": "p009-tim",
+      "name": "Tim Bradbury",
+      "identity": "STEM Learning 教研作者",
+      "bio": [
+        "STEM Learning 教研作者；具体贡献及资料来源见下。"
+      ],
+      "contributions": [
+        {
+          "title": "Talking About AI 教师资源回顾",
+          "text": "通过教研博客介绍 STEM Learning 与 Voice 21 等合作资源；不把机构手册归作个人独著。",
+          "source": {
+            "title": "公开人物资料／相关贡献",
+            "url": "https://voice21.org/introducing-talking-about-ai-with-stem-learning/"
+          }
+        }
+      ],
+      "followReason": "先看孩子说出什么依据，不用 AI 猜测孩子是否理解。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-11-30",
+      "profileSources": [
+        {
+          "title": "公开人物资料／相关贡献",
+          "url": "https://voice21.org/introducing-talking-about-ai-with-stem-learning/"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://community.stem.org.uk/blogs/tim-bradbury1/2026/11/25/talking-about-ai-why-oracy-matters-more-than-ever",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Tim Bradbury 的人物照片",
+        "rightsStatus": "肖像暂未取得可核验并可嵌入的本地文件；公开复用视单图许可。",
+        "missingReason": "暂缺头像。资料入口只作为身份来源，不当头像。"
+      }
+    },
+    {
+      "id": "p009-vargas",
+      "name": "Carlos Vargas",
+      "identity": "UNESCO 教师事务负责人",
+      "bio": [
+        "UNESCO 教师事务负责人；具体贡献及资料来源见下。"
+      ],
+      "contributions": [
+        {
+          "title": "终身专业发展报告的发布和解读",
+          "text": "以 UNESCO 教师发展职务公开解读政策建议；报告为机构合作成果。",
+          "source": {
+            "title": "公开人物资料／相关贡献",
+            "url": "https://www.unesco.org/en/articles/new-unesco-global-report-lifelong-teacher-professional-development-must-be-right"
+          }
+        }
+      ],
+      "followReason": "跟进教师时间是否给到、试做结论是否能在校内共享。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-11-30",
+      "profileSources": [
+        {
+          "title": "公开人物资料／相关贡献",
+          "url": "https://www.unesco.org/en/articles/new-unesco-global-report-lifelong-teacher-professional-development-must-be-right"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://www.unesco.org/en/articles/new-unesco-global-report-lifelong-teacher-professional-development-must-be-right",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Carlos Vargas 的人物照片",
+        "rightsStatus": "肖像暂未取得可核验并可嵌入的本地文件；公开复用视单图许可。",
+        "missingReason": "暂缺头像。资料入口只作为身份来源，不当头像。"
+      }
+    },
+    {
+      "id": "p009-kui",
+      "name": "Kui Xie",
+      "identity": "密苏里大学教育与人类发展学院院长",
+      "bio": [
+        "密苏里大学教育与人类发展学院院长；具体贡献及资料来源见下。"
+      ],
+      "contributions": [
+        {
+          "title": "数字学习动机与技术整合研究",
+          "text": "Purdue 对他的工作概述包括数字学习动机、K–12 技术整合与学习分析。",
+          "source": {
+            "title": "公开人物资料／相关贡献",
+            "url": "https://cehd.missouri.edu/person/kui-xie/"
+          }
+        }
+      ],
+      "followReason": "关注怎么衡量学生自主解释，而非把一次工具演示当学习成绩。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-11-30",
+      "profileSources": [
+        {
+          "title": "公开人物资料／相关贡献",
+          "url": "https://cehd.missouri.edu/person/kui-xie/"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://cehd.missouri.edu/person/kui-xie/",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Kui Xie 的人物照片",
+        "rightsStatus": "肖像暂未取得可核验并可嵌入的本地文件；公开复用视单图许可。",
+        "missingReason": "暂缺头像。资料入口只作为身份来源，不当头像。"
+      }
+    },
+    {
+      "id": "p009-walker",
+      "name": "Bill Walker",
+      "identity": "Purdue CATALYST 教师发展合作者",
+      "bio": [
+        "Purdue CATALYST 教师发展合作者；具体贡献及资料来源见下。"
+      ],
+      "contributions": [
+        {
+          "title": "AI 使用边界工作坊",
+          "text": "组织教师把可接受的辅助转成可以讨论的课堂标准。",
+          "source": {
+            "title": "公开人物资料／相关贡献",
+            "url": "https://education.purdue.edu/news/2026/11/24/ai-in-p-12-education-conference-educators-come-together-to-discuss-disruptive-ai/"
+          }
+        }
+      ],
+      "followReason": "这是共同工作坊，未将方法独创或研究效果归给个人。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-11-30",
+      "profileSources": [
+        {
+          "title": "公开人物资料／相关贡献",
+          "url": "https://education.purdue.edu/news/2026/11/24/ai-in-p-12-education-conference-educators-come-together-to-discuss-disruptive-ai/"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://education.purdue.edu/news/2026/11/24/ai-in-p-12-education-conference-educators-come-together-to-discuss-disruptive-ai/",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Bill Walker 的人物照片",
+        "rightsStatus": "肖像暂未取得可核验并可嵌入的本地文件；公开复用视单图许可。",
+        "missingReason": "暂缺头像。资料入口只作为身份来源，不当头像。"
+      }
+    },
+    {
+      "id": "p009-asunda",
+      "name": "Paul Asunda",
+      "identity": "Purdue CATALYST 教师发展合作者",
+      "bio": [
+        "Purdue CATALYST 教师发展合作者；具体贡献及资料来源见下。"
+      ],
+      "contributions": [
+        {
+          "title": "Purdue P–12 教师实践工作坊",
+          "text": "与同事共同带教师形成任务判断条件及可讨论的量规。",
+          "source": {
+            "title": "公开人物资料／相关贡献",
+            "url": "https://education.purdue.edu/news/2026/11/24/ai-in-p-12-education-conference-educators-come-together-to-discuss-disruptive-ai/"
+          }
+        }
+      ],
+      "followReason": "这是共同工作坊的另一关注点，不算一场独立活动，也不宣称自创量表。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-11-30",
+      "profileSources": [
+        {
+          "title": "公开人物资料／相关贡献",
+          "url": "https://education.purdue.edu/news/2026/11/24/ai-in-p-12-education-conference-educators-come-together-to-discuss-disruptive-ai/"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://education.purdue.edu/news/2026/11/24/ai-in-p-12-education-conference-educators-come-together-to-discuss-disruptive-ai/",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Paul Asunda 的人物照片",
+        "rightsStatus": "肖像暂未取得可核验并可嵌入的本地文件；公开复用视单图许可。",
+        "missingReason": "暂缺头像。资料入口只作为身份来源，不当头像。"
+      }
+    },
+    {
+      "id": "p009-quoc",
+      "name": "Lê Đình Bảo Quốc",
+      "identity": "Pearson 授权刊发的教育作者",
+      "bio": [
+        "Pearson 授权刊发的教育作者；具体贡献及资料来源见下。"
+      ],
+      "contributions": [
+        {
+          "title": "用高中项目说明人如何判断",
+          "text": "以第一人称记录史实查证与课堂协作；任职与文章外履历未作推断。",
+          "source": {
+            "title": "公开人物资料／相关贡献",
+            "url": "https://www.pearson.com/languages/en-us/community/blogs/ai-human-classroom-11-26.html"
+          }
+        }
+      ],
+      "followReason": "可观察的习惯是先用自己找到的依据修正，不把一组案例当因果研究。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-11-30",
+      "profileSources": [
+        {
+          "title": "公开人物资料／相关贡献",
+          "url": "https://www.pearson.com/languages/en-us/community/blogs/ai-human-classroom-11-26.html"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://www.pearson.com/languages/en-us/community/blogs/ai-human-classroom-11-26.html",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Lê Đình Bảo Quốc 的人物照片",
+        "rightsStatus": "肖像暂未取得可核验并可嵌入的本地文件；公开复用视单图许可。",
+        "missingReason": "暂缺头像。资料入口只作为身份来源，不当头像。"
+      }
+    },
+    {
+      "id": "p009-lichunying",
+      "name": "李春英",
+      "identity": "广东技术师范大学教师（活动署名）",
+      "bio": [
+        "广东技术师范大学教师（活动署名）；具体贡献及资料来源见下。"
+      ],
+      "contributions": [
+        {
+          "title": "交流报告：技术作为教学支持",
+          "text": "论坛报告从教育价值讨论数据采集与评估的边界；不等于学校正式规则。",
+          "source": {
+            "title": "公开人物资料／相关贡献",
+            "url": "https://www.ccf.org.cn/YOCSEF/Branches/Guangzhou/News/lt/2026-11-26/952261.shtml"
+          }
+        }
+      ],
+      "followReason": "观察可方便，但容易收集的视觉信号不是学生思考本身。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-11-30",
+      "profileSources": [
+        {
+          "title": "公开人物资料／相关贡献",
+          "url": "https://www.ccf.org.cn/YOCSEF/Branches/Guangzhou/News/lt/2026-11-26/952261.shtml"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://www.ccf.org.cn/YOCSEF/News/2026-11-26/952262.shtml",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "李春英 的人物照片",
+        "rightsStatus": "肖像暂未取得可核验并可嵌入的本地文件；公开复用视单图许可。",
+        "missingReason": "暂缺头像。资料入口只作为身份来源，不当头像。"
+      }
+    },
+    {
+      "id": "p009-vanfossen",
+      "name": "Phillip J. VanFossen",
+      "identity": "Purdue 教育学院院长",
+      "bio": [
+        "Purdue 教育学院院长；具体贡献及资料来源见下。"
+      ],
+      "contributions": [
+        {
+          "title": "Purdue K–12 AI 会议开场讨论",
+          "text": "在第三届 Coherence 会议从学校实际使用出发框定讨论，学院举办及研究成果不归给个人。",
+          "source": {
+            "title": "公开人物资料／相关贡献",
+            "url": "https://education.purdue.edu/news/2026/11/24/ai-in-p-12-education-conference-educators-come-together-to-discuss-disruptive-ai/"
+          }
+        }
+      ],
+      "followReason": "原文是开场表述，不把观点描述成该学院的统一政策。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-11-30",
+      "profileSources": [
+        {
+          "title": "公开人物资料／相关贡献",
+          "url": "https://education.purdue.edu/news/2026/11/24/ai-in-p-12-education-conference-educators-come-together-to-discuss-disruptive-ai/"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://education.purdue.edu/news/2026/11/24/ai-in-p-12-education-conference-educators-come-together-to-discuss-disruptive-ai/",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Phillip J. VanFossen 的人物照片",
+        "rightsStatus": "肖像暂未取得可核验并可嵌入的本地文件；公开复用视单图许可。",
+        "missingReason": "暂缺头像。资料入口只作为身份来源，不当头像。"
+      }
+    }
+  ]
+}

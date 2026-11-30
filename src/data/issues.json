@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "latestIssueId": "008",
-  "libraryAsOf": "2026-11-25",
+  "latestIssueId": "009",
+  "libraryAsOf": "2026-11-30",
   "issues": [
     {
       "id": "001",
@@ -58,6 +58,13 @@
       "date": "2026-11-23",
       "title": "谁操作 AI，谁保留学习判断",
       "file": "issues/008.json"
+    },
+    {
+      "id": "009",
+      "number": 9,
+      "date": "2026-11-30",
+      "title": "让 AI 帮忙，不替人做判断",
+      "file": "issues/009.json"
     }
   ]
 }
