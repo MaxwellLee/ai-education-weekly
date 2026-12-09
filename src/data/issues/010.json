@@ -1,0 +1,1867 @@
+{
+  "schemaVersion": 1,
+  "id": "010",
+  "number": 10,
+  "date": "2026-12-07",
+  "title": "先让人说理由，再让 AI 帮忙",
+  "window": {
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+  },
+  "cutoff": "2026-12-07T09:00:00+08:00",
+  "revisionNote": "第 010 期公开版；人物照片未补齐，资料保留原始出处。",
+  "education": {
+    "items": [
+      {
+        "id": "e010-moe",
+        "title": "中国发布中小学生 AI 素养框架：小学先体验和辨别",
+        "frontierCategory": "政策与评价",
+        "category": "政策与评价",
+        "date": "2026-11-30",
+        "eventDate": "",
+        "region": "中国",
+        "educationLevels": [
+          "小学教育",
+          "初中教育",
+          "高中阶段教育"
+        ],
+        "stages": [
+          "小学教育",
+          "初中教育",
+          "高中阶段教育"
+        ],
+        "scopeTags": [
+          "跨学段"
+        ],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "教育部公布四个维度、12项指标；小学偏引导体验，初中偏理解应用，高中重综合创新。小学可以让学生找出 AI 输出的明显问题，并用常识或比较说出理由。",
+        "limits": "不是考试目标，不包含学前。学前的纸面看图是本刊迁移建议。",
+        "sources": [
+          {
+            "url": "https://hudong.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202611/t20261130_1460032.html",
+            "label": "原作／原始证据"
+          }
+        ],
+        "evidenceType": "公开原始研究、机构或作者资料",
+        "freshness": "本期窗口",
+        "firstSeen": "2026-12-07",
+        "lastVerified": "2026-12-07"
+      },
+      {
+        "id": "e010-review",
+        "title": "214 篇文章回顾：不同学段的 AI 素养不能用同一把尺",
+        "frontierCategory": "技术与研究",
+        "category": "技术与研究",
+        "date": "2026-12-01",
+        "eventDate": "",
+        "region": "国际",
+        "educationLevels": [],
+        "stages": [],
+        "scopeTags": [],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "系统综述按教育阶段与教师发展等主题梳理 AI 素养研究，用同一分析框架区分促成条件、行动和结果。",
+        "limits": "本刊核论文摘要与方法说明；不是汇总所有课堂的因果效果，也不是一个课程的验收报告。",
+        "sources": [
+          {
+            "url": "https://onlinelibrary.wiley.com/doi/10.1002/jcal.70378",
+            "label": "原作／原始证据"
+          }
+        ],
+        "evidenceType": "公开原始研究、机构或作者资料",
+        "freshness": "本期窗口",
+        "firstSeen": "2026-12-07",
+        "lastVerified": "2026-12-07"
+      },
+      {
+        "id": "e010-ms",
+        "title": "微软发布学校账号 AI 安全标准说明",
+        "frontierCategory": "政策与评价",
+        "category": "政策与评价",
+        "date": "2026-12-02",
+        "eventDate": "",
+        "region": "全球学校产品",
+        "educationLevels": [],
+        "stages": [],
+        "scopeTags": [],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "微软把 Study and Learn Agent、Reading Coach、Learning Activities 和 Copilot 中的 Teach 放入学校账号指南，并公开教师学习资源。",
+        "limits": "企业自述，具体配置、地区、账号年龄与数据处理要核学校合同；不是独立安全审计。",
+        "sources": [
+          {
+            "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/",
+            "label": "原作／原始证据"
+          }
+        ],
+        "evidenceType": "公开原始研究、机构或作者资料",
+        "freshness": "本期窗口",
+        "firstSeen": "2026-12-07",
+        "lastVerified": "2026-12-07"
+      },
+      {
+        "id": "e010-cards",
+        "title": "给虚构的语音转写模型做一张证据卡",
+        "frontierCategory": "教学实践",
+        "category": "教学实践",
+        "date": "资源首发日未核",
+        "eventDate": "",
+        "region": "美国",
+        "educationLevels": [
+          "初中教育"
+        ],
+        "stages": [
+          "初中教育"
+        ],
+        "scopeTags": [],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "CS Offline 设计 6–8 年级的纸上任务：学生翻看虚构工具的测试日志，区分广告语、适用条件和失效案例，再写自己的模型卡。",
+        "limits": "英语教师包；60–90 分钟为原指南建议，未本地试教。数值是虚构教学样例。",
+        "sources": [
+          {
+            "url": "https://www.csoffline.org/educators/activities/ai-model-trading-cards/",
+            "label": "原作／原始证据"
+          }
+        ],
+        "evidenceType": "公开原始研究、机构或作者资料",
+        "freshness": "资源或历史背景",
+        "firstSeen": "2026-12-07",
+        "lastVerified": "2026-12-07"
+      },
+      {
+        "id": "e010-gr",
+        "title": "一台共享屏幕，班级一起核对六条模拟回答",
+        "frontierCategory": "教学实践",
+        "category": "教学实践",
+        "date": "2026-10-30",
+        "eventDate": "",
+        "region": "国际教学资源",
+        "educationLevels": [
+          "小学教育"
+        ],
+        "stages": [
+          "小学教育"
+        ],
+        "scopeTags": [],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "GR4AI 公开教师包面向 9–11 岁，两节各 45 分钟；7–8 岁可用第一节缩短方案。学生不用开账号，第二节比对模拟回答。",
+        "limits": "英文资源，中文版本及本地实际效果未核。旧资源补录。",
+        "sources": [
+          {
+            "url": "https://gr4ai.org/teachers",
+            "label": "原作／原始证据"
+          }
+        ],
+        "evidenceType": "公开原始研究、机构或作者资料",
+        "freshness": "资源或历史背景",
+        "firstSeen": "2026-12-07",
+        "lastVerified": "2026-12-07"
+      },
+      {
+        "id": "e010-lee",
+        "title": "幼儿先讲自己的故事结尾，再听 AI 的结尾",
+        "frontierCategory": "技术与研究",
+        "category": "技术与研究",
+        "date": "2026-03-06",
+        "eventDate": "",
+        "region": "美国",
+        "educationLevels": [
+          "学前教育"
+        ],
+        "stages": [
+          "学前教育"
+        ],
+        "scopeTags": [],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "Joohi Lee 的设计研究由两名学前班与两名幼儿园教师共同试行。一个环节让孩子比较自己和社交机器人的结尾。",
+        "limits": "研究是课堂观察与迭代，不是可推广的口才增益试验。可改成教师读一条预写建议，无须机器人。",
+        "sources": [
+          {
+            "url": "https://www.sciencedirect.com/science/article/pii/S2666920X26000317",
+            "label": "原作／原始证据"
+          }
+        ],
+        "evidenceType": "公开原始研究、机构或作者资料",
+        "freshness": "资源或历史背景",
+        "firstSeen": "2026-12-07",
+        "lastVerified": "2026-12-07"
+      },
+      {
+        "id": "e010-aft",
+        "title": "上期更正：AFT 无屏 AI 教师场改为北京时间 12 月 9 日",
+        "frontierCategory": "教学实践",
+        "category": "教学实践",
+        "date": "已公布活动时间",
+        "eventDate": "2026-12-09 07:00–08:00 北京时间",
+        "region": "美国教师资源",
+        "educationLevels": [
+          "学前教育",
+          "小学教育"
+        ],
+        "stages": [
+          "学前教育",
+          "小学教育"
+        ],
+        "scopeTags": [
+          "跨学段"
+        ],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "单场页面列美国东部 12 月 8 日 18:00–19:00，北京时间为次日 07:00–08:00。原第 009 期写成 12 月 2 日，已另行更正通知。",
+        "limits": "本场回看、字幕和境外访问仍未核；保留旧期快照，不把通用平台说明当单场承诺。",
+        "sources": [
+          {
+            "url": "https://sharemylesson.com/webinars/hour-ai-unplugged-teaching-ai-literacy-k-5-without-screens",
+            "label": "原作／原始证据"
+          }
+        ],
+        "evidenceType": "公开原始研究、机构或作者资料",
+        "freshness": "资源或历史背景",
+        "firstSeen": "2026-12-07",
+        "lastVerified": "2026-12-07"
+      }
+    ],
+    "summaries": [
+      {
+        "title": "独立说得出理由，才知道孩子在判断",
+        "summary": "把中小学生 AI 素养框架落成一个课堂动作：先指出一条证据，再告诉同伴怎么判断。",
+        "target": "e010-moe"
+      },
+      {
+        "title": "福田亲子阅读：操作留给大人，找线索留给孩子",
+        "summary": "深圳专题看蜗牛对话、定格动画，以及学校教研怎么把 AI 放在真正需要的环节。",
+        "target": "sz010-ft",
+        "page": "shenzhen"
+      },
+      {
+        "title": "有收入也会亏钱：把边际成本单独记",
+        "summary": "四个中国和海外案例，比对买断、订阅与追加动作的不同收费方式。",
+        "target": "business-cases",
+        "page": "industry"
+      }
+    ]
+  },
+  "publicFigures": [
+    {
+      "id": "p010-qin",
+      "name": "秦华",
+      "role": "深圳龙岗区教师发展中心副主任",
+      "platform": "论坛主办方报道",
+      "title": "先收集英语老师的问题，再让技术团队做练习",
+      "date": "2026-12-04",
+      "event_date": "2026-12-01 至 12-02",
+      "summary": "介绍从教师需求到练习功能的区级 AI 教育流程。",
+      "why": "从实际工作量找切入口，不把功能发布当效果。",
+      "fact_vs_opinion": "活动报告、讲者观点和独立证据分开。",
+      "caveat": "本刊未推断学习增益或商业表现。",
+      "freshness": "本期窗口",
+      "relatedLinks": [],
+      "verification": "有署名的机构发布、论文或主办方纪要",
+      "source_url": "https://www.dnjky.cn/4042.html",
+      "sources": [
+        {
+          "url": "https://www.dnjky.cn/4042.html",
+          "label": "原作／原始证据"
+        }
+      ]
+    },
+    {
+      "id": "p010-yu",
+      "name": "于鸿燕",
+      "role": "深圳木棉湾学校校长",
+      "platform": "论坛主办方报道",
+      "title": "从小组试用向整校培训扩展",
+      "date": "2026-12-04",
+      "event_date": "2026-12-01 至 12-02",
+      "summary": "报告称学校从 11 名先行人员、30 名核心骨干推进到 246 名教师常态化应用 AI。",
+      "why": "关注教师怎样学和用，不把校方人数当学生学习增益。",
+      "fact_vs_opinion": "活动报告、讲者观点和独立证据分开。",
+      "caveat": "本刊未推断学习增益或商业表现。",
+      "freshness": "本期窗口",
+      "relatedLinks": [],
+      "verification": "有署名的机构发布、论文或主办方纪要",
+      "source_url": "https://www.dnjky.cn/4042.html",
+      "sources": [
+        {
+          "url": "https://www.dnjky.cn/4042.html",
+          "label": "原作／原始证据"
+        }
+      ]
+    },
+    {
+      "id": "p010-zhong",
+      "name": "钟映霞",
+      "role": "深圳坪山区中山中学校长",
+      "platform": "论坛主办方报道",
+      "title": "从课程与体育看学校数智化",
+      "date": "2026-12-04",
+      "event_date": "2026-12-01 至 12-02",
+      "summary": "介绍课程建设、智慧体育和成长评价的校内探索。",
+      "why": "有助区分可见的使用记录、评价做法和学习结果。",
+      "fact_vs_opinion": "活动报告、讲者观点和独立证据分开。",
+      "caveat": "本刊未推断学习增益或商业表现。",
+      "freshness": "本期窗口",
+      "relatedLinks": [],
+      "verification": "有署名的机构发布、论文或主办方纪要",
+      "source_url": "https://www.dnjky.cn/4042.html",
+      "sources": [
+        {
+          "url": "https://www.dnjky.cn/4042.html",
+          "label": "原作／原始证据"
+        }
+      ]
+    },
+    {
+      "id": "p010-xue",
+      "name": "薛太瑞",
+      "role": "河南灵宝市实验小学校长",
+      "platform": "论坛主办方报道",
+      "title": "用课堂数据提出问题，不拿数据代替教研",
+      "date": "2026-12-04",
+      "event_date": "2026-12-01 至 12-02",
+      "summary": "分享以 AI 辅助了解课堂变化及支持教师专业发展的三门峡案例。",
+      "why": "观察老师得到反馈后是否做了具体改变。",
+      "fact_vs_opinion": "活动报告、讲者观点和独立证据分开。",
+      "caveat": "本刊未推断学习增益或商业表现。",
+      "freshness": "本期窗口",
+      "relatedLinks": [],
+      "verification": "有署名的机构发布、论文或主办方纪要",
+      "source_url": "https://www.dnjky.cn/4042.html",
+      "sources": [
+        {
+          "url": "https://www.dnjky.cn/4042.html",
+          "label": "原作／原始证据"
+        }
+      ]
+    },
+    {
+      "id": "p010-liu",
+      "name": "刘静波",
+      "role": "AI 创生学校共同体秘书长（论坛署名）",
+      "platform": "论坛主办方报道",
+      "title": "教师和学生使用 AI 应有不同要求",
+      "date": "2026-12-04",
+      "event_date": "2026-12-01 至 12-02",
+      "summary": "在主旨报告中区分教师、学生和家长的责任，强调保障真实学习。",
+      "why": "可转成任务说明：哪些步骤一定要由学生完成。",
+      "fact_vs_opinion": "活动报告、讲者观点和独立证据分开。",
+      "caveat": "本刊未推断学习增益或商业表现。",
+      "freshness": "本期窗口",
+      "relatedLinks": [],
+      "verification": "有署名的机构发布、论文或主办方纪要",
+      "source_url": "https://www.dnjky.cn/4042.html",
+      "sources": [
+        {
+          "url": "https://www.dnjky.cn/4042.html",
+          "label": "原作／原始证据"
+        }
+      ]
+    },
+    {
+      "id": "p010-xia",
+      "name": "夏越金",
+      "role": "深圳木棉湾学校教师",
+      "platform": "论坛主办方报道",
+      "title": "让 AI 模拟玩家，学生回原著核线索",
+      "date": "2026-12-04",
+      "event_date": "2026-12-01 至 12-02",
+      "summary": "分享原创推理桌游，学生检查 AI 推理并回到原著自行判断。",
+      "why": "适合借一个机制练证据说明，不把 AI 当裁判。",
+      "fact_vs_opinion": "活动报告、讲者观点和独立证据分开。",
+      "caveat": "本刊未推断学习增益或商业表现。",
+      "freshness": "本期窗口",
+      "relatedLinks": [],
+      "verification": "有署名的机构发布、论文或主办方纪要",
+      "source_url": "https://www.dnjky.cn/4042.html",
+      "sources": [
+        {
+          "url": "https://www.dnjky.cn/4042.html",
+          "label": "原作／原始证据"
+        }
+      ]
+    },
+    {
+      "id": "p010-justin",
+      "name": "Justin Spelhaug",
+      "role": "Microsoft Elevate 总裁",
+      "platform": "作者／机构公开资料",
+      "title": "给学校和家长一张教育 AI 的使用说明",
+      "date": "2026-12-02",
+      "event_date": "",
+      "summary": "发布与学校账号相关的产品安全标准解释和教育工作者培训入口。",
+      "why": "学校如何设置数据和权限比产品口号更值得核。",
+      "fact_vs_opinion": "活动报告、讲者观点和独立证据分开。",
+      "caveat": "本刊未推断学习增益或商业表现。",
+      "freshness": "本期窗口",
+      "relatedLinks": [],
+      "verification": "有署名的机构发布、论文或主办方纪要",
+      "source_url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/",
+      "sources": [
+        {
+          "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/",
+          "label": "原作／原始证据"
+        }
+      ]
+    },
+    {
+      "id": "p010-lan",
+      "name": "lanbing510",
+      "role": "V2EX 独立创作者（账号名）",
+      "platform": "作者／机构公开资料",
+      "title": "让书与书的关系变成可逛的星图",
+      "date": "2026-12-05",
+      "event_date": "",
+      "summary": "作者记录用 Claude Code 把多年材料做成三个网站，并展示书海星空。",
+      "why": "可以借其节点表示关联，不直接借数据或图片。",
+      "fact_vs_opinion": "活动报告、讲者观点和独立证据分开。",
+      "caveat": "本刊未推断学习增益或商业表现。",
+      "freshness": "本期窗口",
+      "relatedLinks": [],
+      "verification": "有署名的机构发布、论文或主办方纪要",
+      "source_url": "https://v2ex.com/t/1262430",
+      "sources": [
+        {
+          "url": "https://v2ex.com/t/1262430",
+          "label": "原作／原始证据"
+        }
+      ]
+    },
+    {
+      "id": "p010-ianis",
+      "name": "Ianis Tutunaru",
+      "role": "游戏作者",
+      "platform": "作者／机构公开资料",
+      "title": "公开几版构建，也公开估算口径",
+      "date": "2026-12-03",
+      "event_date": "",
+      "summary": "Frogxel 开发档案记录 Claude Code 参与，并保留早期构建和折算数据。",
+      "why": "对照构建能看出改了什么；API 价折算不等于账单。",
+      "fact_vs_opinion": "活动报告、讲者观点和独立证据分开。",
+      "caveat": "本刊未推断学习增益或商业表现。",
+      "freshness": "本期窗口",
+      "relatedLinks": [],
+      "verification": "有署名的机构发布、论文或主办方纪要",
+      "source_url": "https://github.com/iantutunaru/Frogxel3D_HTML",
+      "sources": [
+        {
+          "url": "https://github.com/iantutunaru/Frogxel3D_HTML",
+          "label": "原作／原始证据"
+        }
+      ]
+    },
+    {
+      "id": "p010-daapo",
+      "name": "Daapo",
+      "role": "独立游戏作者（发行署名）",
+      "platform": "作者／机构公开资料",
+      "title": "划清 AI 实现与作者设计的各自工作",
+      "date": "2026-12-02",
+      "event_date": "",
+      "summary": "作者说明 Claude 参与实现、Codex 做地雾和浏览器版测试，也分别披露美术工具。",
+      "why": "对一项互动功能写清谁实现、谁检查，比列一串工具名有用。",
+      "fact_vs_opinion": "活动报告、讲者观点和独立证据分开。",
+      "caveat": "本刊未推断学习增益或商业表现。",
+      "freshness": "本期窗口",
+      "relatedLinks": [],
+      "verification": "有署名的机构发布、论文或主办方纪要",
+      "source_url": "https://daapo.itch.io/my-dear",
+      "sources": [
+        {
+          "url": "https://daapo.itch.io/my-dear",
+          "label": "原作／原始证据"
+        }
+      ]
+    }
+  ],
+  "newIdeaIds": [
+    "creative-010-modelcard",
+    "creative-010-shared",
+    "creative-010-ending",
+    "creative-010-snail",
+    "creative-010-clay",
+    "creative-010-postcard",
+    "creative-010-role",
+    "creative-010-aid",
+    "creative-010-park",
+    "creative-010-board",
+    "vibe-010-squiggle",
+    "vibe-010-frogxel",
+    "vibe-010-industry8",
+    "vibe-010-my-dear",
+    "vibe-010-ant",
+    "vibe-010-market",
+    "vibe-010-reject",
+    "vibe-010-books",
+    "vibe-010-planes",
+    "vibe-010-wood"
+  ],
+  "creativeSnapshots": [
+    {
+      "id": "creative-010-modelcard",
+      "title": "AI Model Trading Cards：从测试日志挑一项缺陷",
+      "author": "Mike Renne／CS Offline",
+      "firstIssue": "010",
+      "relatedIssues": [
+        "010"
+      ],
+      "date": "日期未核",
+      "originalDate": "日期未核",
+      "dateNote": "原作日期／活动日期与本期收录分开。",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "category": "教学应用",
+      "categories": [
+        "教学应用"
+      ],
+      "summary": "裁一张纸做模型名片，卡背写两个失败例子。",
+      "play": "裁一张纸做模型名片，卡背写两个失败例子。",
+      "reproduce": "先挑哪条数据不足，再决定什么时候不用它，6–8 年级。",
+      "education": "先挑哪条数据不足，再决定什么时候不用它，6–8 年级。",
+      "tools": [
+        "打印卡片及模拟日志；不调用模型。"
+      ],
+      "uses": [
+        "教学参考",
+        "设计迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "本刊玩法迁移不是产品年龄、兼容性或课程效果认证。",
+      "difficulty": "入门：缩为一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://www.csoffline.org/educators/activities/ai-model-trading-cards/",
+          "label": "原作／原始证据"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue010/creative-010-modelcard.svg",
+        "sourceUrl": "https://www.csoffline.org/educators/activities/ai-model-trading-cards/",
+        "sourcePage": "https://www.csoffline.org/educators/activities/ai-model-trading-cards/",
+        "credit": "本刊原创机制图；原作图请看来源",
+        "alt": "从测试日志挑一项缺陷",
+        "rightsStatus": "本刊原创机制示意，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立完成试玩、手机兼容或课堂验证；原作图及作者说明在来源页。",
+      "tags": [
+        "常规创意"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实公开资源／教学实践",
+      "tested": false
+    },
+    {
+      "id": "creative-010-shared",
+      "title": "GR4AI：同看一屏，逐条核对回答",
+      "author": "GR4AI 项目团队",
+      "firstIssue": "010",
+      "relatedIssues": [
+        "010"
+      ],
+      "date": "2026-10-30",
+      "originalDate": "2026-10-30",
+      "dateNote": "原作日期／活动日期与本期收录分开。",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "category": "教学应用",
+      "categories": [
+        "教学应用"
+      ],
+      "summary": "学生不用设备，对着班级共同看到的模拟回答找证据。",
+      "play": "学生不用设备，对着班级共同看到的模拟回答找证据。",
+      "reproduce": "换一张没见过的图，观察能否独立给理由。",
+      "education": "换一张没见过的图，观察能否独立给理由。",
+      "tools": [
+        "共享屏、原教师包；以原文 9–11 岁为主。"
+      ],
+      "uses": [
+        "教学参考",
+        "设计迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "本刊玩法迁移不是产品年龄、兼容性或课程效果认证。",
+      "difficulty": "入门：缩为一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://gr4ai.org/teachers",
+          "label": "原作／原始证据"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue010/creative-010-shared.svg",
+        "sourceUrl": "https://gr4ai.org/teachers",
+        "sourcePage": "https://gr4ai.org/teachers",
+        "credit": "本刊原创机制图；原作图请看来源",
+        "alt": "同看一屏，逐条核对回答",
+        "rightsStatus": "本刊原创机制示意，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立完成试玩、手机兼容或课堂验证；原作图及作者说明在来源页。",
+      "tags": [
+        "常规创意"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实公开资源／教学实践",
+      "tested": false
+    },
+    {
+      "id": "creative-010-ending",
+      "title": "AI Stories and Me：先有人自己的结尾",
+      "author": "Joohi Lee 等课堂参与者",
+      "firstIssue": "010",
+      "relatedIssues": [
+        "010"
+      ],
+      "date": "2026-03-06",
+      "originalDate": "2026-03-06",
+      "dateNote": "原作日期／活动日期与本期收录分开。",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "category": "故事视频",
+      "categories": [
+        "故事视频"
+      ],
+      "summary": "先讲自己的结尾，然后比较 AI 角色提供的版本。",
+      "play": "先讲自己的结尾，然后比较 AI 角色提供的版本。",
+      "reproduce": "老师读预备句，让孩子说保留、修改和理由。",
+      "education": "老师读预备句，让孩子说保留、修改和理由。",
+      "tools": [
+        "纸图及教师口述，源研究为幼儿，改编未试教。"
+      ],
+      "uses": [
+        "教学参考",
+        "设计迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "本刊玩法迁移不是产品年龄、兼容性或课程效果认证。",
+      "difficulty": "入门：缩为一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S2666920X26000317",
+          "label": "原作／原始证据"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue010/creative-010-ending.svg",
+        "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S2666920X26000317",
+        "sourcePage": "https://www.sciencedirect.com/science/article/pii/S2666920X26000317",
+        "credit": "本刊原创机制图；原作图请看来源",
+        "alt": "先有人自己的结尾",
+        "rightsStatus": "本刊原创机制示意，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立完成试玩、手机兼容或课堂验证；原作图及作者说明在来源页。",
+      "tags": [
+        "常规创意"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实公开资源／教学实践",
+      "tested": false
+    },
+    {
+      "id": "creative-010-snail",
+      "title": "蜗牛的路线缺了一段：成人操作，孩子补线索",
+      "author": "福田区公共文化体育发展中心",
+      "firstIssue": "010",
+      "relatedIssues": [
+        "010"
+      ],
+      "date": "2026-11-27",
+      "originalDate": "2026-11-27",
+      "dateNote": "原作日期／活动日期与本期收录分开。",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "category": "教学应用",
+      "categories": [
+        "教学应用"
+      ],
+      "summary": "家长操作手机，孩子和蜗牛对话、在阅读中找线索。",
+      "play": "家长操作手机，孩子和蜗牛对话、在阅读中找线索。",
+      "reproduce": "换成老师扮累了的鸟，让孩子指歇脚处并说明。",
+      "education": "换成老师扮累了的鸟，让孩子指歇脚处并说明。",
+      "tools": [
+        "主办方活动预告，场次与余位分开。"
+      ],
+      "uses": [
+        "教学参考",
+        "设计迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "本刊玩法迁移不是产品年龄、兼容性或课程效果认证。",
+      "difficulty": "入门：缩为一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://www.szft.gov.cn/ftxx/xwdt/bmgzdt/content/post_13083850.html",
+          "label": "原作／原始证据"
+        },
+        {
+          "url": "https://www.szft.gov.cn/img/4/4503/4503294/13083850.png",
+          "label": "补充出处"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue010/creative-010-snail.svg",
+        "sourceUrl": "https://www.szft.gov.cn/ftxx/xwdt/bmgzdt/content/post_13083850.html",
+        "sourcePage": "https://www.szft.gov.cn/ftxx/xwdt/bmgzdt/content/post_13083850.html",
+        "credit": "本刊原创机制图；原作图请看来源",
+        "alt": "成人操作，孩子补线索",
+        "rightsStatus": "本刊原创机制示意，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立完成试玩、手机兼容或课堂验证；原作图及作者说明在来源页。",
+      "tags": [
+        "常规创意"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实公开资源／教学实践",
+      "tested": false
+    },
+    {
+      "id": "creative-010-clay",
+      "title": "定格动画：把一句描述做成有动作的泥偶",
+      "author": "福田区公共文化体育发展中心",
+      "firstIssue": "010",
+      "relatedIssues": [
+        "010"
+      ],
+      "date": "2026-11-27",
+      "originalDate": "2026-11-27",
+      "dateNote": "原作日期／活动日期与本期收录分开。",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "category": "故事视频",
+      "categories": [
+        "故事视频"
+      ],
+      "summary": "一句描述到 AI 造型、手捏黏土、逐帧拍摄和放映。",
+      "play": "一句描述到 AI 造型、手捏黏土、逐帧拍摄和放映。",
+      "reproduce": "只拍三帧，让同伴说哪一帧最能看懂动作。",
+      "education": "只拍三帧，让同伴说哪一帧最能看懂动作。",
+      "tools": [
+        "黏土、教师设备、定格应用；未验证活动效果。"
+      ],
+      "uses": [
+        "教学参考",
+        "设计迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "本刊玩法迁移不是产品年龄、兼容性或课程效果认证。",
+      "difficulty": "入门：缩为一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://www.szft.gov.cn/ftxx/xwdt/bmgzdt/content/post_13083850.html",
+          "label": "原作／原始证据"
+        },
+        {
+          "url": "https://www.szft.gov.cn/img/4/4503/4503294/13083850.png",
+          "label": "补充出处"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue010/creative-010-clay.svg",
+        "sourceUrl": "https://www.szft.gov.cn/ftxx/xwdt/bmgzdt/content/post_13083850.html",
+        "sourcePage": "https://www.szft.gov.cn/ftxx/xwdt/bmgzdt/content/post_13083850.html",
+        "credit": "本刊原创机制图；原作图请看来源",
+        "alt": "把一句描述做成有动作的泥偶",
+        "rightsStatus": "本刊原创机制示意，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立完成试玩、手机兼容或课堂验证；原作图及作者说明在来源页。",
+      "tags": [
+        "常规创意"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实公开资源／教学实践",
+      "tested": false
+    },
+    {
+      "id": "creative-010-postcard",
+      "title": "互换一张明信片再讲：给作品一个真实听者",
+      "author": "深港青少年科创交流活动",
+      "firstIssue": "010",
+      "relatedIssues": [
+        "010"
+      ],
+      "date": "2026-12-04（活动回顾）",
+      "originalDate": "2026-12-04（活动回顾）",
+      "dateNote": "原作日期／活动日期与本期收录分开。",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "category": "故事视频",
+      "categories": [
+        "故事视频"
+      ],
+      "summary": "参与者先制卡、跨校结对互换，再由代表分享。",
+      "play": "参与者先制卡、跨校结对互换，再由代表分享。",
+      "reproduce": "在班内用现有图，让听者先说看到什么，作者说改过哪里。",
+      "education": "在班内用现有图，让听者先说看到什么，作者说改过哪里。",
+      "tools": [
+        "纸卡或已有成品；原活动不是 AI 课。"
+      ],
+      "uses": [
+        "教学参考",
+        "设计迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "本刊玩法迁移不是产品年龄、兼容性或课程效果认证。",
+      "difficulty": "入门：缩为一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://www.szvup.com/Html/xydt/2026/22655.html",
+          "label": "原作／原始证据"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue010/creative-010-postcard.svg",
+        "sourceUrl": "https://www.szvup.com/Html/xydt/2026/22655.html",
+        "sourcePage": "https://www.szvup.com/Html/xydt/2026/22655.html",
+        "credit": "本刊原创机制图；原作图请看来源",
+        "alt": "给作品一个真实听者",
+        "rightsStatus": "本刊原创机制示意，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立完成试玩、手机兼容或课堂验证；原作图及作者说明在来源页。",
+      "tags": [
+        "常规创意"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实公开资源／教学实践",
+      "tested": false
+    },
+    {
+      "id": "creative-010-role",
+      "title": "Prioritize Your Flight：乘客和工程师排序不同",
+      "author": "NASA",
+      "firstIssue": "010",
+      "relatedIssues": [
+        "010"
+      ],
+      "date": "原教案日期未核",
+      "originalDate": "原教案日期未核",
+      "dateNote": "原作日期／活动日期与本期收录分开。",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "category": "教学应用",
+      "categories": [
+        "教学应用"
+      ],
+      "summary": "同一组客舱选项分别按乘客体验和工程约束排序。",
+      "play": "同一组客舱选项分别按乘客体验和工程约束排序。",
+      "reproduce": "只讲一个改动、一个代价和一个待测量项。",
+      "education": "只讲一个改动、一个代价和一个待测量项。",
+      "tools": [
+        "纸笔，NASA 原资源适用 5–8 年级。"
+      ],
+      "uses": [
+        "教学参考",
+        "设计迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "本刊玩法迁移不是产品年龄、兼容性或课程效果认证。",
+      "difficulty": "入门：缩为一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2023/08/prioritize-your-flight-5-8.pdf",
+          "label": "原作／原始证据"
+        },
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2023/08/ax_pre_activity_pros_cons.pdf",
+          "label": "补充出处"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue010/creative-010-role.svg",
+        "sourceUrl": "https://www.nasa.gov/wp-content/uploads/2023/08/prioritize-your-flight-5-8.pdf",
+        "sourcePage": "https://www.nasa.gov/wp-content/uploads/2023/08/prioritize-your-flight-5-8.pdf",
+        "credit": "本刊原创机制图；原作图请看来源",
+        "alt": "乘客和工程师排序不同",
+        "rightsStatus": "本刊原创机制示意，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立完成试玩、手机兼容或课堂验证；原作图及作者说明在来源页。",
+      "tags": [
+        "常规创意"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实公开资源／教学实践",
+      "tested": false
+    },
+    {
+      "id": "creative-010-aid",
+      "title": "《白鹤爱爱》：把帮忙拆成三步接力",
+      "author": "江西省教育厅书单／新华社",
+      "firstIssue": "010",
+      "relatedIssues": [
+        "010"
+      ],
+      "date": "2021（书单）",
+      "originalDate": "2021（书单）",
+      "dateNote": "原作日期／活动日期与本期收录分开。",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "category": "故事视频",
+      "categories": [
+        "故事视频"
+      ],
+      "summary": "幼儿园书单列该绘本；报道证实白鹤被救并归队。",
+      "play": "幼儿园书单列该绘本；报道证实白鹤被救并归队。",
+      "reproduce": "自画三张卡讲发现、请专业人员照料、送它归队。",
+      "education": "自画三张卡讲发现、请专业人员照料、送它归队。",
+      "tools": [
+        "纸卡；新闻事实不作绘本正文，不与 E02 混同。"
+      ],
+      "uses": [
+        "教学参考",
+        "设计迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "本刊玩法迁移不是产品年龄、兼容性或课程效果认证。",
+      "difficulty": "入门：缩为一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://edu.nc.gov.cn/ncjyj/szc/202106/c403e3a942a445e4aa0b590d13b56a8b/files/9fa385ea3f384cc6813b4696a6983f57.pdf#page=5",
+          "label": "原作／原始证据"
+        },
+        {
+          "url": "https://www.xinhuanet.com/politics/2020-12/31/c_1126934727.htm",
+          "label": "补充出处"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue010/creative-010-aid.svg",
+        "sourceUrl": "https://edu.nc.gov.cn/ncjyj/szc/202106/c403e3a942a445e4aa0b590d13b56a8b/files/9fa385ea3f384cc6813b4696a6983f57.pdf#page=5",
+        "sourcePage": "https://edu.nc.gov.cn/ncjyj/szc/202106/c403e3a942a445e4aa0b590d13b56a8b/files/9fa385ea3f384cc6813b4696a6983f57.pdf#page=5",
+        "credit": "本刊原创机制图；原作图请看来源",
+        "alt": "把帮忙拆成三步接力",
+        "rightsStatus": "本刊原创机制示意，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立完成试玩、手机兼容或课堂验证；原作图及作者说明在来源页。",
+      "tags": [
+        "常规创意"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实公开资源／教学实践",
+      "tested": false
+    },
+    {
+      "id": "creative-010-park",
+      "title": "深圳湾迁徙步道：事实、问答、保护行动",
+      "author": "深圳市城管局",
+      "firstIssue": "010",
+      "relatedIssues": [
+        "010"
+      ],
+      "date": "2026-11-16",
+      "originalDate": "2026-11-16",
+      "dateNote": "原作日期／活动日期与本期收录分开。",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "category": "图像设计",
+      "categories": [
+        "图像设计"
+      ],
+      "summary": "长廊共设科普解说、趣味问答、艺术理念三类牌。",
+      "play": "长廊共设科普解说、趣味问答、艺术理念三类牌。",
+      "reproduce": "做一张原创候鸟卡，一条事实、一个问题、一句保护提示。",
+      "education": "做一张原创候鸟卡，一条事实、一个问题、一句保护提示。",
+      "tools": [
+        "纸笔或排版软件；与市政项目无合作关系。"
+      ],
+      "uses": [
+        "教学参考",
+        "设计迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "本刊玩法迁移不是产品年龄、兼容性或课程效果认证。",
+      "difficulty": "入门：缩为一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://www.sz.gov.cn/szzt2010/gysz/gydt/content/post_13068080.html",
+          "label": "原作／原始证据"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue010/creative-010-park.svg",
+        "sourceUrl": "https://www.sz.gov.cn/szzt2010/gysz/gydt/content/post_13068080.html",
+        "sourcePage": "https://www.sz.gov.cn/szzt2010/gysz/gydt/content/post_13068080.html",
+        "credit": "本刊原创机制图；原作图请看来源",
+        "alt": "事实、问答、保护行动",
+        "rightsStatus": "本刊原创机制示意，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立完成试玩、手机兼容或课堂验证；原作图及作者说明在来源页。",
+      "tags": [
+        "常规创意"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实公开资源／教学实践",
+      "tested": false
+    },
+    {
+      "id": "creative-010-board",
+      "title": "把一本书改成探案桌游：回到原文找依据",
+      "author": "夏越金／木棉湾学校",
+      "firstIssue": "010",
+      "relatedIssues": [
+        "010"
+      ],
+      "date": "2026-12-01 至 12-02（分享）",
+      "originalDate": "2026-12-01 至 12-02（分享）",
+      "dateNote": "原作日期／活动日期与本期收录分开。",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "category": "教学应用",
+      "categories": [
+        "教学应用"
+      ],
+      "summary": "学生将读物改成推理桌游，用 AI 模拟玩家再核证据。",
+      "play": "学生将读物改成推理桌游，用 AI 模拟玩家再核证据。",
+      "reproduce": "只做一张线索卡，给验证者看原文对照。",
+      "education": "只做一张线索卡，给验证者看原文对照。",
+      "tools": [
+        "教师端 AI 可选、书籍和纸卡；论坛课堂案例，不声称增益。"
+      ],
+      "uses": [
+        "教学参考",
+        "设计迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "本刊玩法迁移不是产品年龄、兼容性或课程效果认证。",
+      "difficulty": "入门：缩为一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://www.dnjky.cn/4042.html",
+          "label": "原作／原始证据"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue010/creative-010-board.svg",
+        "sourceUrl": "https://www.dnjky.cn/4042.html",
+        "sourcePage": "https://www.dnjky.cn/4042.html",
+        "credit": "本刊原创机制图；原作图请看来源",
+        "alt": "回到原文找依据",
+        "rightsStatus": "本刊原创机制示意，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立完成试玩、手机兼容或课堂验证；原作图及作者说明在来源页。",
+      "tags": [
+        "常规创意"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实公开资源／教学实践",
+      "tested": false
+    },
+    {
+      "id": "vibe-010-squiggle",
+      "title": "Squiggle：画一条线填满格子",
+      "author": "Beeblebuzz",
+      "firstIssue": "010",
+      "relatedIssues": [
+        "010"
+      ],
+      "date": "2026-12-05",
+      "originalDate": "2026-12-05",
+      "dateNote": "原作日期／活动日期与本期收录分开。",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "画一条路线填满棋盘；关卡编辑器可生成分享编码。",
+      "play": "画一条路线填满棋盘；关卡编辑器可生成分享编码。",
+      "reproduce": "先试一关，再自制 4×4 并让新会话读取编码。",
+      "education": "先试一关，再自制 4×4 并让新会话读取编码。",
+      "tools": [
+        "作者明确用 Claude Code；HTML5；触屏为作者标注。"
+      ],
+      "uses": [
+        "创作灵感",
+        "课堂观察"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "本刊玩法迁移不是产品年龄、兼容性或课程效果认证。",
+      "difficulty": "入门：缩为一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://beeblebuzz.itch.io/squiggle",
+          "label": "原作／原始证据"
+        },
+        {
+          "url": "https://beeblebuzz.itch.io/squiggle/devlog/1833226/new-game-squiggle",
+          "label": "补充出处"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue010/vibe-010-squiggle.svg",
+        "sourceUrl": "https://beeblebuzz.itch.io/squiggle",
+        "sourcePage": "https://beeblebuzz.itch.io/squiggle",
+        "credit": "本刊原创机制图；原作图请看来源",
+        "alt": "画一条线填满格子",
+        "rightsStatus": "本刊原创机制示意，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立完成试玩、手机兼容或课堂验证；原作图及作者说明在来源页。",
+      "tags": [
+        "Vibe Coding 小作品"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者作品及 AI 编程披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-010-frogxel",
+      "title": "Frogxel：把改版过程一起公开",
+      "author": "Ianis Tutunaru",
+      "firstIssue": "010",
+      "relatedIssues": [
+        "010"
+      ],
+      "date": "2026-12-03",
+      "originalDate": "2026-12-03",
+      "dateNote": "原作日期／活动日期与本期收录分开。",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "可回看从地牢竞速到 3D 派对玩法的中间版本；仅作成人制作流程。",
+      "play": "可回看从地牢竞速到 3D 派对玩法的中间版本；仅作成人制作流程。",
+      "reproduce": "保留两次构建，录 15 秒只讲一处变化。",
+      "education": "保留两次构建，录 15 秒只讲一处变化。",
+      "tools": [
+        "Claude Code；作者统计 119 段会话折算 US$1,094，非实付。含卡通血腥及消音粗口。"
+      ],
+      "uses": [
+        "创作灵感",
+        "课堂观察"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "本刊玩法迁移不是产品年龄、兼容性或课程效果认证。",
+      "difficulty": "入门：缩为一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://iantutunaru.itch.io/frogxel",
+          "label": "原作／原始证据"
+        },
+        {
+          "url": "https://github.com/iantutunaru/Frogxel3D_HTML",
+          "label": "补充出处"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue010/vibe-010-frogxel.svg",
+        "sourceUrl": "https://iantutunaru.itch.io/frogxel",
+        "sourcePage": "https://iantutunaru.itch.io/frogxel",
+        "credit": "本刊原创机制图；原作图请看来源",
+        "alt": "把改版过程一起公开",
+        "rightsStatus": "本刊原创机制示意，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立完成试玩、手机兼容或课堂验证；原作图及作者说明在来源页。",
+      "tags": [
+        "Vibe Coding 小作品"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者作品及 AI 编程披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-010-industry8",
+      "title": "8-Bit Industry：把生产线变成可读的图",
+      "author": "SalvationBacon",
+      "firstIssue": "010",
+      "relatedIssues": [
+        "010"
+      ],
+      "date": "2026-12-05",
+      "originalDate": "2026-12-05",
+      "dateNote": "原作日期／活动日期与本期收录分开。",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "组织资源、产能和电力，观察生产图与报告。",
+      "play": "组织资源、产能和电力，观察生产图与报告。",
+      "reproduce": "只做一个原料、一个工位和一个会堵的中间环节。",
+      "education": "只做一个原料、一个工位和一个会堵的中间环节。",
+      "tools": [
+        "作者用 Claude Code；声画由代码绘制和合成，发布页列离线 HTML。"
+      ],
+      "uses": [
+        "创作灵感",
+        "课堂观察"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "本刊玩法迁移不是产品年龄、兼容性或课程效果认证。",
+      "difficulty": "入门：缩为一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://salvationbacon.itch.io/8-bit-industry",
+          "label": "原作／原始证据"
+        },
+        {
+          "url": "https://salvationbacon.itch.io/8-bit-industry/devlog/1833337/8-bit-industry-is-out-on-itch",
+          "label": "补充出处"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue010/vibe-010-industry8.svg",
+        "sourceUrl": "https://salvationbacon.itch.io/8-bit-industry",
+        "sourcePage": "https://salvationbacon.itch.io/8-bit-industry",
+        "credit": "本刊原创机制图；原作图请看来源",
+        "alt": "把生产线变成可读的图",
+        "rightsStatus": "本刊原创机制示意，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立完成试玩、手机兼容或课堂验证；原作图及作者说明在来源页。",
+      "tags": [
+        "Vibe Coding 小作品"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者作品及 AI 编程披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-010-my-dear",
+      "title": "MY DEAR：分数只显示了一部分",
+      "author": "Daapo",
+      "firstIssue": "010",
+      "relatedIssues": [
+        "010"
+      ],
+      "date": "2026-12-02",
+      "originalDate": "2026-12-02",
+      "dateNote": "原作日期／活动日期与本期收录分开。",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "花园系统用分数奖励扩张，但同行伙伴的变化值得留意。",
+      "play": "花园系统用分数奖励扩张，但同行伙伴的变化值得留意。",
+      "reproduce": "把候鸟故事做成两个虚构选项，再让观众指出分数漏掉了什么。",
+      "education": "把候鸟故事做成两个虚构选项，再让观众指出分数漏掉了什么。",
+      "tools": [
+        "Claude 协助实现，Codex 做地雾和浏览器测试；HTML5。"
+      ],
+      "uses": [
+        "创作灵感",
+        "课堂观察"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "本刊玩法迁移不是产品年龄、兼容性或课程效果认证。",
+      "difficulty": "入门：缩为一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://daapo.itch.io/my-dear",
+          "label": "原作／原始证据"
+        },
+        {
+          "url": "https://itch.io/jam/jamference-ai-game-jam-hack-5/rate/5490415",
+          "label": "补充出处"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue010/vibe-010-my-dear.svg",
+        "sourceUrl": "https://daapo.itch.io/my-dear",
+        "sourcePage": "https://daapo.itch.io/my-dear",
+        "credit": "本刊原创机制图；原作图请看来源",
+        "alt": "分数只显示了一部分",
+        "rightsStatus": "本刊原创机制示意，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立完成试玩、手机兼容或课堂验证；原作图及作者说明在来源页。",
+      "tags": [
+        "Vibe Coding 小作品"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者作品及 AI 编程披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-010-ant",
+      "title": "Ant Trail：侦察蚁走出一条队伍的路",
+      "author": "BlomInc",
+      "firstIssue": "010",
+      "relatedIssues": [
+        "010"
+      ],
+      "date": "2026-12-01",
+      "originalDate": "2026-12-01",
+      "dateNote": "原作日期／活动日期与本期收录分开。",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "控制侦察蚁带出路线，工蚁跟随气味去取食；是游戏规则。",
+      "play": "控制侦察蚁带出路线，工蚁跟随气味去取食；是游戏规则。",
+      "reproduce": "画两条纸上路线，问一旦出现障碍队伍如何处理。",
+      "education": "画两条纸上路线，问一旦出现障碍队伍如何处理。",
+      "tools": [
+        "Godot HTML5，作者披露代码使用 AI；键鼠，原型。"
+      ],
+      "uses": [
+        "创作灵感",
+        "课堂观察"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "本刊玩法迁移不是产品年龄、兼容性或课程效果认证。",
+      "difficulty": "入门：缩为一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://blominc.itch.io/ant-trail",
+          "label": "原作／原始证据"
+        },
+        {
+          "url": "https://itch.io/jam/honest-ai-jam/rate/5493750",
+          "label": "补充出处"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue010/vibe-010-ant.svg",
+        "sourceUrl": "https://blominc.itch.io/ant-trail",
+        "sourcePage": "https://blominc.itch.io/ant-trail",
+        "credit": "本刊原创机制图；原作图请看来源",
+        "alt": "侦察蚁走出一条队伍的路",
+        "rightsStatus": "本刊原创机制示意，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立完成试玩、手机兼容或课堂验证；原作图及作者说明在来源页。",
+      "tags": [
+        "Vibe Coding 小作品"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者作品及 AI 编程披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-010-market",
+      "title": "《我一买，它就跌》：玩家与固定规则对手",
+      "author": "cswude",
+      "firstIssue": "010",
+      "relatedIssues": [
+        "010"
+      ],
+      "date": "2026-12-02",
+      "originalDate": "2026-12-02",
+      "dateNote": "原作日期／活动日期与本期收录分开。",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "中英双语虚构游戏，三只虚构股票受规则型对手干预。",
+      "play": "中英双语虚构游戏，三只虚构股票受规则型对手干预。",
+      "reproduce": "做一张选择—反馈表，辨别固定规则和实时大模型。",
+      "education": "做一张选择—反馈表，辨别固定规则和实时大模型。",
+      "tools": [
+        "作者披露 Codex 辅助 TypeScript、图形、声效、测试；不是投资模拟或建议。"
+      ],
+      "uses": [
+        "创作灵感",
+        "课堂观察"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "本刊玩法迁移不是产品年龄、兼容性或课程效果认证。",
+      "difficulty": "入门：缩为一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://cswude.itch.io/the-market-is-watching",
+          "label": "原作／原始证据"
+        },
+        {
+          "url": "https://itch.io/jam/jamference-ai-game-jam-hack-5/rate/5498544",
+          "label": "补充出处"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue010/vibe-010-market.svg",
+        "sourceUrl": "https://cswude.itch.io/the-market-is-watching",
+        "sourcePage": "https://cswude.itch.io/the-market-is-watching",
+        "credit": "本刊原创机制图；原作图请看来源",
+        "alt": "玩家与固定规则对手",
+        "rightsStatus": "本刊原创机制示意，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立完成试玩、手机兼容或课堂验证；原作图及作者说明在来源页。",
+      "tags": [
+        "Vibe Coding 小作品"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者作品及 AI 编程披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-010-reject",
+      "title": "The Reject Line：看回执改包裹路线",
+      "author": "ye_ying",
+      "firstIssue": "010",
+      "relatedIssues": [
+        "010"
+      ],
+      "date": "2026-12-01",
+      "originalDate": "2026-12-01",
+      "dateNote": "原作日期／活动日期与本期收录分开。",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "3D 轨道先布线路再看投递回执，作者列 24 班次。",
+      "play": "3D 轨道先布线路再看投递回执，作者列 24 班次。",
+      "reproduce": "对照「求解器说可达」与「真人第一次看得懂」的两种验收。",
+      "education": "对照「求解器说可达」与「真人第一次看得懂」的两种验收。",
+      "tools": [
+        "作者参赛披露 Codex 协助 Godot 轨道模拟和测试；未独立玩。"
+      ],
+      "uses": [
+        "创作灵感",
+        "课堂观察"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "本刊玩法迁移不是产品年龄、兼容性或课程效果认证。",
+      "difficulty": "入门：缩为一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://ye-ying.itch.io/the-reject-line",
+          "label": "原作／原始证据"
+        },
+        {
+          "url": "https://itch.io/jam/jamference-ai-game-jam-hack-5/rate/5492442",
+          "label": "补充出处"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue010/vibe-010-reject.svg",
+        "sourceUrl": "https://ye-ying.itch.io/the-reject-line",
+        "sourcePage": "https://ye-ying.itch.io/the-reject-line",
+        "credit": "本刊原创机制图；原作图请看来源",
+        "alt": "看回执改包裹路线",
+        "rightsStatus": "本刊原创机制示意，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立完成试玩、手机兼容或课堂验证；原作图及作者说明在来源页。",
+      "tags": [
+        "Vibe Coding 小作品"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者作品及 AI 编程披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-010-books",
+      "title": "万书挑一·书海星空：看见书与书的邻近关系",
+      "author": "lanbing510",
+      "firstIssue": "010",
+      "relatedIssues": [
+        "010"
+      ],
+      "date": "2026-12-05（作者复盘）",
+      "originalDate": "2026-12-05（作者复盘）",
+      "dateNote": "原作日期／活动日期与本期收录分开。",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "个性化体验"
+      ],
+      "summary": "以共读关系编排星图，邻近不等于书更好。",
+      "play": "以共读关系编排星图，邻近不等于书更好。",
+      "reproduce": "做 6 个虚构节点，请新读者解释连接是什么意思。",
+      "education": "做 6 个虚构节点，请新读者解释连接是什么意思。",
+      "tools": [
+        "作者在 V2EX 披露 Claude Code 参与开发；本刊未验证交互。"
+      ],
+      "uses": [
+        "创作灵感",
+        "课堂观察"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "本刊玩法迁移不是产品年龄、兼容性或课程效果认证。",
+      "difficulty": "入门：缩为一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://wanshutiaoyi.com/galaxy",
+          "label": "原作／原始证据"
+        },
+        {
+          "url": "https://v2ex.com/t/1262430",
+          "label": "补充出处"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue010/vibe-010-books.svg",
+        "sourceUrl": "https://wanshutiaoyi.com/galaxy",
+        "sourcePage": "https://wanshutiaoyi.com/galaxy",
+        "credit": "本刊原创机制图；原作图请看来源",
+        "alt": "看见书与书的邻近关系",
+        "rightsStatus": "本刊原创机制示意，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立完成试玩、手机兼容或课堂验证；原作图及作者说明在来源页。",
+      "tags": [
+        "Vibe Coding 小作品"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者作品及 AI 编程披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-010-planes",
+      "title": "How Planes Fly：蓝图里嵌入互动模型",
+      "author": "Techartist",
+      "firstIssue": "010",
+      "relatedIssues": [
+        "010"
+      ],
+      "date": "2026-11-15（作者公开）",
+      "originalDate": "2026-11-15（作者公开）",
+      "dateNote": "原作日期／活动日期与本期收录分开。",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "教学应用"
+      ],
+      "summary": "以十节 3D 互动讲固定翼原理，提供模型观察入口。",
+      "play": "以十节 3D 互动讲固定翼原理，提供模型观察入口。",
+      "reproduce": "先预测机翼迎角改变的表现，再说模拟省略了什么；不外推实际机型。",
+      "education": "先预测机翼迎角改变的表现，再说模拟省略了什么；不外推实际机型。",
+      "tools": [
+        "作者披露 Opus 5.5、Blender 与 Three.js。"
+      ],
+      "uses": [
+        "创作灵感",
+        "课堂观察"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "本刊玩法迁移不是产品年龄、兼容性或课程效果认证。",
+      "difficulty": "入门：缩为一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://iamtechartist.com/Apps/how-planes-fly/",
+          "label": "原作／原始证据"
+        },
+        {
+          "url": "https://www.teapaw.org/techartist_/status/2122020634322723038",
+          "label": "补充出处"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue010/vibe-010-planes.svg",
+        "sourceUrl": "https://iamtechartist.com/Apps/how-planes-fly/",
+        "sourcePage": "https://iamtechartist.com/Apps/how-planes-fly/",
+        "credit": "本刊原创机制图；原作图请看来源",
+        "alt": "蓝图里嵌入互动模型",
+        "rightsStatus": "本刊原创机制示意，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立完成试玩、手机兼容或课堂验证；原作图及作者说明在来源页。",
+      "tags": [
+        "Vibe Coding 小作品"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者作品及 AI 编程披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-010-wood",
+      "title": "woodworm：自己录旁白和吉他，AI 协助做代码",
+      "author": "QuantumWhisker",
+      "firstIssue": "010",
+      "relatedIssues": [
+        "010"
+      ],
+      "date": "2026-12-03",
+      "originalDate": "2026-12-03",
+      "dateNote": "原作日期／活动日期与本期收录分开。",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "以小虫视角爬过木工台，作者称参赛版有一个完整营救。",
+      "play": "以小虫视角爬过木工台，作者称参赛版有一个完整营救。",
+      "reproduce": "只做一次救援闭环；用自己录的声音给一个动作提示。",
+      "education": "只做一次救援闭环；用自己录的声音给一个动作提示。",
+      "tools": [
+        "作者披露 Claude Code 负责 Godot 代码和测试，创作者负责设计、调校与原声。"
+      ],
+      "uses": [
+        "创作灵感",
+        "课堂观察"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "本刊玩法迁移不是产品年龄、兼容性或课程效果认证。",
+      "difficulty": "入门：缩为一个机制",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://quantumwhisker.itch.io/woodworm",
+          "label": "原作／原始证据"
+        },
+        {
+          "url": "https://itch.io/jam/jamference-ai-game-jam-hack-5/rate/5459801",
+          "label": "补充出处"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue010/vibe-010-wood.svg",
+        "sourceUrl": "https://quantumwhisker.itch.io/woodworm",
+        "sourcePage": "https://quantumwhisker.itch.io/woodworm",
+        "credit": "本刊原创机制图；原作图请看来源",
+        "alt": "自己录旁白和吉他，AI 协助做代码",
+        "rightsStatus": "本刊原创机制示意，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立完成试玩、手机兼容或课堂验证；原作图及作者说明在来源页。",
+      "tags": [
+        "Vibe Coding 小作品"
+      ],
+      "timeLayer": "当期补录",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者作品及 AI 编程披露",
+      "tested": false
+    }
+  ]
+}

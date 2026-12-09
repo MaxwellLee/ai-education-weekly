@@ -144,6 +144,9 @@ def business_supplement(issue,root):
  for item in items:
   cards+=f'<article class="summary-card"><p class="section-kicker">{E(item["kind"])}</p><h3>{E(item["title"])}</h3>{H.detail("谁会付钱",item["customer"])}{H.detail("怎么收费、怎么交付",item["mechanism"])}{H.detail("证据与口径",item["evidence"])}{H.detail("成本与限制",item["cost"])}{H.sources(item)}</article>'
  trial="""<article class="summary-card supplement-trial"><p class="section-kicker">独立开发与接单 · 待验证，不是市场报价</p><h3>要较快验证回款，先卖一份交付，不先做订阅平台</h3><p><strong>首选：小活动内容包。</strong>用虚构素材做一个样张：同一主题的手机互动页＋一张海报＋一份可编辑活动文案。先找已有活动日程的小机构、独立教研团队或社群运营者。假设试报价 ¥399／套，约定两天内交付、一轮修改。直接成本上限 ¥50、工时上限 3 小时；报价用于验证，非市场均价。先用现有工具，不为样单买订阅或投广告。</p><p><strong>7 天验证：</strong>联系 5 位已认识、愿意聊的潜在买家，问最近一次做类似交付花多久、有无下次使用日期；只把愿意按明确范围付款算作有效信号。0 单就换人群或交付件，不先开发。做过 2 单后，若同一客户愿订下下一次活动，再试按月包。</p><p><strong>两个可比较的方向：</strong>有稳定内容来源的团队可试「一段原始录音→三条短片＋一段简介」，先确认素材授权；已有固定文档再试「定期材料→可编辑模板与填报清单」。服务短期可能更快收款，但需要主动获客；真正的复购，要用下一笔付款验证。</p></article>"""
+ if issue['id']=='010':
+  trial='<article class="summary-card supplement-trial"><p class="section-kicker">本周首单验证 · ¥399 仅是假设</p><h3>让主办方自己改一次模拟活动日期</h3><p>沿用他们现有的报名渠道，在他们自己的账号做一次模拟。让负责人用微信复扫原印码，对齐活动页、可编辑海报和群发文案；登记谁能改页面、谁验收、链接到哪天。只卖他们确实耗时的那部分，不做新报名后台。约定一轮修改、交付文件、付款日期。七天内找五位实际办活动的人，若无人愿为具体场次付款就改内容或对象，不继续开发。成本、工时、返工、实收分开记。</p></article>'
+  return section('BUSINESS CASE NOTES','AI 创业与创收案例','<div class="three-grid">'+cards+'</div>'+trial,'4 个中国与海外案例；收入口径、标价、团队自报和利润分开。','business-cases')
  if issue['id']=='009':
   trial="""<article class="summary-card supplement-trial"><p class="section-kicker">¥399 只是试报价 · 编辑假设</p><h3>先做一场交付，再考虑每月收费</h3><p>同一个候鸟作品当样张。用虚构活动改一次日期与地点，扫描同一二维码，检查手机页、可编辑海报和新版分享文案一致，主办方原有报名链接不变。旧图不会自动更新。首次人工同步，不搭新报名系统。</p><p>找已有活动频率且能说清谁付款的主办方，先问上次改期是哪份材料最难改。只试一场、一轮合并修改，约定验收人和验收后付款时限。直接成本暂以 ¥50、总工时以 3 小时为上限；记录沟通、制作、返工、工具费和真实到账。</p><p>如果 7 天内没有一个人愿意为这个范围付费，先调整对象或删掉不需要的交付物，别接着开发。只有同一客户再付款，或第二个买家买同一种组合，才考虑模板和月包。点赞、咨询、试价、收到钱是四件事。</p></article>"""
   return section('BUSINESS CASE NOTES','AI 创业与创收案例','<div class="three-grid">'+cards+'</div>'+trial,'五个国内外小产品或团队案例（含一个计费结构对照），不把历史数据、预期和利润混算。','business-cases')
@@ -151,6 +154,8 @@ def business_supplement(issue,root):
 
 
 def vibe_pick(current='008'):
+ if current=='010':
+  return '<div class="summary-card supplement-trial"><p class="section-kicker">本周可动手 · 尚未制作</p><h3>歇脚点：让真实记录和故事设想一眼分清</h3><p>一屏放现有原创候鸟示意图，改两点标签：有记录的地点／故事设想的歇脚点。可点一处读解释；不做登录、地图服务或新素材。预计 1–2 小时。手机微信和普通浏览器分别检查扫码、点击和文字清晰。录 15 秒对比两版，找两位首次体验者指出有记录的位置；接单信号是主办方愿意带着具体活动日期，确认验收并为可替换主题的交付付款。不展示敏感鸟类位置。</p></div>'
  if current=='009':
   return '''<div class="summary-card supplement-trial"><p class="section-kicker">本期动手精选 · 方案，未开发</p><h3>给候鸟画一条回家路</h3><p>黑脸琵鹭 E02 两个有记录的点：2010 年韩国仁川环志放飞、2026 年 11 月深圳湾拍到。三选一只提供想象停靠点，点一下得到原创卡片。页面和 PNG 同时标清：实心点＝有观测记录；空心点＝你选的想象停靠点；虚线＝想象路线，不是追踪记录。</p><p><strong>一晚原型，约 2–3 小时：</strong>一屏、三张静态 PNG、点选并保存；用 Work/Codex＋HTML，不接地图、后台或登录。实际手机测试从扫码开始，选点并保存，关闭后再找回成品，问首次体验者哪些点是真实的。鸿蒙与微信内保存另测，截图仅为后备。</p><p><strong>15 秒录屏：</strong>成品先出现，然后真实点选、揭晓、展示保存后的卡片。验证接单可沿用同一作品，给活动主办方看，详见行业动态的试单清单。<a href="https://www.forestry.gov.cn/c/www/dzbhdt/696957.jhtml">黑脸琵鹭 E02 原始记录 →</a></p></div>'''
  return """<div class="summary-card supplement-trial"><p class="section-kicker">本期动手精选 · 编辑方案，未实做</p><h3>给候鸟画一条回家路</h3><p>点三个原创示意停歇点，彩线依次连起来，存成一张手机明信片。</p><ul><li><strong>只做：</strong>三个点、撤销重来、保存 PNG。用 Work/Codex ＋ Canvas，不做 3D、地图 API、联机或账号。路线为虚构示意，不是候鸟数据。</li><li><strong>投入：</strong>先用 2–3 小时做原型，估计值；发布前用手机测点按、撤销、保存和图片文字大小。</li><li><strong>拍 15 秒：</strong>前 3 秒空白地图，中间点三站，最后展示保存后的明信片。先看有没有人玩完，或主动问能否换成自己的路线、主题、任务。</li></ul></div>"""
@@ -164,13 +169,15 @@ def snapshot(issue,requirements,profiles,editorial,root=ROOT):
   page=s.get("page","education")
   sums+=f'<article class="summary-card"><span class="summary-number">{i:02d}</span><h3>{E(H.v(s,"title","headline"))}</h3><p>{E(H.v(s,"summary","body","text"))}</p><a href="#issue={E(issue["id"])}&amp;page={E(page)}&amp;focus={E(target.lstrip("#"))}" data-page="{E(page)}" data-focus="{E(target.lstrip("#"))}">阅读全文 →</a></article>'
  preview=f'<section class="summary-section" id="digest"><div class="section-head"><div><p class="section-kicker">THE SHORT READ / 第 {E(issue["id"])} 期</p><h2>本期重点速览</h2></div><p class="section-note">{E(issue["date"])} · {len(education["items"])} 条教育观察 · {len(people)} 位公众人物</p></div><div class="three-grid">{sums}</div><p class="scope-note">观察窗口 {E(issue["window"]["start"])} 至 {E(issue["window"]["end"])}。窗口外的资料标为背景；收录时间不等于原作发布时间。</p></section>'+distribution_table(issue)+experiments_section(issue,editorial)+changes_section(issue,editorial)
- if issue['id']=='009':
+ if issue['id']=='010':
+  preview='<section class="summary-card supplement-trial"><p class="section-kicker">第 010 期 · 公开版</p><h2>10 个 Vibe Coding 小作品，10 个常规创意</h2><div class="sources"><a href="#issue=010&amp;page=preview&amp;view=library&amp;scope=issue&amp;categories=Vibe%20Coding%20%E5%B0%8F%E4%BD%9C%E5%93%81">本期 10 个 Vibe Coding 小作品 ↗</a><a href="#issue=010&amp;page=industry&amp;focus=business-cases" data-page="industry" data-focus="business-cases">AI 创业与创收案例 ↗</a></div></section>'+preview
+ elif issue['id']=='009':
   preview='<section class="summary-card supplement-trial" aria-label="第009期新内容"><p class="section-kicker">第 009 期 · 公开版</p><h2>20 个新案例，1 个动手项目</h2><div class="sources"><a href="#issue=009&amp;page=preview&amp;view=library&amp;scope=issue&amp;categories=Vibe%20Coding%20%E5%B0%8F%E4%BD%9C%E5%93%81">本期 10 个 Vibe Coding 小作品 ↗</a><a href="#issue=009&amp;page=industry&amp;focus=business-cases" data-page="industry" data-focus="business-cases">AI 创业与创收案例 ↗</a></div></section>'+preview
  elif issue['id']=='008' and (root/'data'/('business-'+issue['id']+'.json')).is_file():
   preview=('<section class="summary-card supplement-trial" aria-label="补充内容入口"><p class="section-kicker">11 月 25 日 · 第 008 期公开增补</p><h2>新增 10 个 Vibe Coding 作品与创收专题</h2><div class="sources"><a href="#issue=008&amp;page=preview&amp;view=library&amp;categories=Vibe%20Coding%20%E5%B0%8F%E4%BD%9C%E5%93%81">Vibe Coding 小作品 ↗</a><a href="#issue=008&amp;page=industry&amp;focus=business-cases" data-page="industry" data-focus="business-cases">AI 创业与创收案例 ↗</a></div></section>')+preview
  frontier=render_frontier(issue)
  figures=section('PEOPLE & SIGNALS','公众人物言论','<div class="x-grid">'+''.join(person(x,profiles[x['id']],editorial.get('evidenceUpdates',[])) for x in people)+'</div>',f'{len(people)} 位人物的背景、代表成果与具体公开动态。人物资料与本期动态分别标注日期；代表成果可展开查看，不把简介计作动态，不作无证据热度排名。','people')
- notes=section('HOW THIS WEEKLY WORKS','更新须知',requirements+('<p class="scope-note">Vibe Coding 小作品每期至少 10 个，和常规创意分别收录；AI 创业与创收覆盖国内外，不限行业，优先独立开发、个人或小团队。历史经营披露和待验证方案分开。</p>' if issue['id'] in ['008','009'] else ''),'内容范围、保存方式与每周更新标准','updates')
+ notes=section('HOW THIS WEEKLY WORKS','更新须知',requirements+('<p class="scope-note">Vibe Coding 小作品每期至少 10 个，和常规创意分别收录；AI 创业与创收覆盖国内外，不限行业，优先独立开发、个人或小团队。历史经营披露和待验证方案分开。</p>' if issue['id'] in ['008','009','010'] else ''),'内容范围、保存方式与每周更新标准','updates')
  notes+=editorial_record(issue,editorial)
  return ''.join(f'<div class="weekly-page" id="page-{key}" data-weekly-page="{key}"'+('' if key=='preview' else ' hidden')+f'>{body}</div>' for key,body in [('preview',preview),('education',frontier),('people',figures),('shenzhen',render_shenzhen(issue,root)),('industry',business_supplement(issue,root)+render_industry(issue,root)),('updates',notes)])
 

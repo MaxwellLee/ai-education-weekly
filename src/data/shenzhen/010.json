@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "issueId": "010",
+  "verifiedAt": "2026-12-07",
+  "coverageNote": "逐条标日期，预约与财政口径不混写。",
+  "items": [
+    {
+      "id": "sz010-forum",
+      "title": "龙岗论坛：从教师提需求到学生回原文找证据",
+      "publishedDate": "2026-12-04",
+      "eventDate": "2026-12-01 至 12-02",
+      "districts": [
+        "龙岗区／坪山区"
+      ],
+      "stage": "小学、初中及教师教研",
+      "type": "本地公开案例／公告",
+      "organizations": "广东省东南教育科学研究院、木棉湾学校",
+      "peopleCompanies": "秦华、于鸿燕、夏越金等",
+      "summary": "论坛报告公开了分层教师培养和阅读探案桌游；AI 扮演玩家，学生查原著。",
+      "relevance": "每个环节保留一个学生自己必须解释的决定。",
+      "limits": "主办方 12 月 4 日回顾 1–2 日活动。数据来自校方报告，非学习效果。",
+      "sources": [
+        {
+          "url": "https://www.dnjky.cn/4042.html",
+          "label": "原作／原始证据"
+        }
+      ],
+      "freshness": "current",
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "sz010-ft",
+      "title": "福田科技艺术周：大人操作，孩子给蜗牛补上路",
+      "publishedDate": "2026-11-27",
+      "eventDate": "2026-12-07 至 12-13",
+      "districts": [
+        "福田区"
+      ],
+      "stage": "亲子活动；具体年龄未披露",
+      "type": "本地公开案例／公告",
+      "organizations": "福田区公共文化体育发展中心",
+      "peopleCompanies": "阿尔法蛋智慧空间、思跃空间",
+      "summary": "官方排期图：阅读 7 日、9 日 19:30–20:30；定格动画 7 日、8 日 19:00–21:00，深圳当地时间。",
+      "relevance": "一台设备也能让孩子开口并指出细节；可用候鸟角色做纸面试讲。",
+      "limits": "名额、费用、年龄与旁听未核；须看场地预约。",
+      "sources": [
+        {
+          "url": "https://www.szft.gov.cn/ftxx/xwdt/bmgzdt/content/post_13083850.html",
+          "label": "原作／原始证据"
+        },
+        {
+          "url": "https://www.szft.gov.cn/img/4/4503/4503294/13083850.png",
+          "label": "补充出处"
+        }
+      ],
+      "freshness": "baseline",
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "sz010-bao",
+      "title": "宝安把候鸟守护编程和 AI＋3D 造物接进秋假",
+      "publishedDate": "2026-11-20",
+      "eventDate": "2026 年 11 月秋假",
+      "districts": [
+        "宝安区"
+      ],
+      "stage": "义务教育活动；单课年龄未披露",
+      "type": "本地公开案例／公告",
+      "organizations": "区文明办、宝安青少年宫",
+      "peopleCompanies": "一线工程师",
+      "summary": "11 个研学项目的一部分；两类课由工程师带教，学生作品可带回家。",
+      "relevance": "借鉴作品可以带走、可以解释的交付方式。",
+      "limits": "已结束案例，未核未来招生、采购或师资招募。",
+      "sources": [
+        {
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_13074658.html",
+          "label": "原作／原始证据"
+        },
+        {
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_13077953.html",
+          "label": "补充出处"
+        }
+      ],
+      "freshness": "baseline",
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "sz010-buyer",
+      "title": "深圳社区科普：看预算与机构交付，不当个人订单",
+      "publishedDate": "2026-11-27",
+      "eventDate": "公告开标 12 月 8 日 09:30 北京时间",
+      "districts": [
+        "市级"
+      ],
+      "stage": "社区科普，年龄未限定",
+      "type": "本地公开案例／公告",
+      "organizations": "深圳市科协",
+      "peopleCompanies": "中国远东国际招标",
+      "summary": "整项预算 ¥360,000，拟选两家；每家最高 ¥180,000，服务到 2027 年 10 月 31 日。",
+      "relevance": "观察谁持续组织社区活动；另找不属于本合同的独立小试单。",
+      "limits": "取件 12 月 4 日已截止，不得分包；未核成交和回款。",
+      "sources": [
+        {
+          "url": "https://www.szyd11.com/tender/detail?TenderId=1012041",
+          "label": "原作／原始证据"
+        }
+      ],
+      "freshness": "baseline",
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "sz010-rte",
+      "title": "南山 Mini 市集：看桌宠能不能把等待和完成分清",
+      "publishedDate": "2026-12-01",
+      "eventDate": "2026-12-11 18:00–21:00 深圳时间",
+      "districts": [
+        "南山区"
+      ],
+      "stage": "开发者与成人",
+      "type": "本地公开案例／公告",
+      "organizations": "RTE 开发者社区、深圳湾",
+      "peopleCompanies": "HachimoDock 等",
+      "summary": "西丽南山云科技大厦 6 楼模力营；20:30–21:00 Mini 市集。",
+      "relevance": "先用两种小表情测试状态，没必要先买硬件。",
+      "limits": "报名审核制；费用和余位待核，不保证兼容 ChatGPT Work。",
+      "sources": [
+        {
+          "url": "https://testerhome.com/topics/45200",
+          "label": "原作／原始证据"
+        },
+        {
+          "url": "https://github.com/ai-maker-lab/HachimoDock/releases/tag/v0.1.287",
+          "label": "补充出处"
+        }
+      ],
+      "freshness": "current",
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "lastVerified": "2026-12-07"
+    }
+  ]
+}

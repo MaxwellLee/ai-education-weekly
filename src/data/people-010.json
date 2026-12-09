@@ -1,0 +1,367 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-07",
+  "publicationStatus": "public-edition",
+  "items": [
+    {
+      "id": "p010-qin",
+      "name": "秦华",
+      "identity": "深圳龙岗区教师发展中心副主任",
+      "bio": [
+        "深圳龙岗区教师发展中心副主任；贡献及出处见下。"
+      ],
+      "contributions": [
+        {
+          "title": "《AI赋教 智育未来》区域实践",
+          "text": "本次报告展示英语口语练习等需求如何移交技术团队。",
+          "source": {
+            "title": "机构或作者公开资料",
+            "url": "https://www.dnjky.cn/4042.html"
+          }
+        }
+      ],
+      "followReason": "从实际工作量找切入口，不把功能发布当效果。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-07",
+      "profileSources": [
+        {
+          "title": "机构或作者公开资料",
+          "url": "https://www.dnjky.cn/4042.html"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://www.dnjky.cn/4042.html",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "秦华 的真实人物照片",
+        "rightsStatus": "尚未取得可可靠嵌入的真实人物照片；不以外链代替。",
+        "missingReason": "暂缺头像。"
+      }
+    },
+    {
+      "id": "p010-yu",
+      "name": "于鸿燕",
+      "identity": "深圳木棉湾学校校长",
+      "bio": [
+        "深圳木棉湾学校校长；贡献及出处见下。"
+      ],
+      "contributions": [
+        {
+          "title": "《从工具赋能到生态重构》",
+          "text": "以分层培养和教师发展切入的校级实践，由校方报告。",
+          "source": {
+            "title": "机构或作者公开资料",
+            "url": "https://www.dnjky.cn/4042.html"
+          }
+        }
+      ],
+      "followReason": "关注教师怎样学和用，不把校方人数当学生学习增益。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-07",
+      "profileSources": [
+        {
+          "title": "机构或作者公开资料",
+          "url": "https://www.dnjky.cn/4042.html"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://www.dnjky.cn/4042.html",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "于鸿燕 的真实人物照片",
+        "rightsStatus": "尚未取得可可靠嵌入的真实人物照片；不以外链代替。",
+        "missingReason": "暂缺头像。"
+      }
+    },
+    {
+      "id": "p010-zhong",
+      "name": "钟映霞",
+      "identity": "深圳坪山区中山中学校长",
+      "bio": [
+        "深圳坪山区中山中学校长；贡献及出处见下。"
+      ],
+      "contributions": [
+        {
+          "title": "“马峦示范”校级报告",
+          "text": "分享中山中学数智化应用的不同场景。",
+          "source": {
+            "title": "机构或作者公开资料",
+            "url": "https://www.dnjky.cn/4042.html"
+          }
+        }
+      ],
+      "followReason": "有助区分可见的使用记录、评价做法和学习结果。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-07",
+      "profileSources": [
+        {
+          "title": "机构或作者公开资料",
+          "url": "https://www.dnjky.cn/4042.html"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://www.dnjky.cn/4042.html",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "钟映霞 的真实人物照片",
+        "rightsStatus": "尚未取得可可靠嵌入的真实人物照片；不以外链代替。",
+        "missingReason": "暂缺头像。"
+      }
+    },
+    {
+      "id": "p010-xue",
+      "name": "薛太瑞",
+      "identity": "河南灵宝市实验小学校长",
+      "bio": [
+        "河南灵宝市实验小学校长；贡献及出处见下。"
+      ],
+      "contributions": [
+        {
+          "title": "《从经验管理到数据治理》",
+          "text": "在论坛说明学校的教研和课堂数据用法。",
+          "source": {
+            "title": "机构或作者公开资料",
+            "url": "https://www.dnjky.cn/4042.html"
+          }
+        }
+      ],
+      "followReason": "观察老师得到反馈后是否做了具体改变。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-07",
+      "profileSources": [
+        {
+          "title": "机构或作者公开资料",
+          "url": "https://www.dnjky.cn/4042.html"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://www.dnjky.cn/4042.html",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "薛太瑞 的真实人物照片",
+        "rightsStatus": "尚未取得可可靠嵌入的真实人物照片；不以外链代替。",
+        "missingReason": "暂缺头像。"
+      }
+    },
+    {
+      "id": "p010-liu",
+      "name": "刘静波",
+      "identity": "AI 创生学校共同体秘书长（论坛署名）",
+      "bio": [
+        "AI 创生学校共同体秘书长（论坛署名）；贡献及出处见下。"
+      ],
+      "contributions": [
+        {
+          "title": "《AI应用的三类第一性原理》",
+          "text": "在教育论坛提出分角色的应用原则；为讲者观点。",
+          "source": {
+            "title": "机构或作者公开资料",
+            "url": "https://www.dnjky.cn/4042.html"
+          }
+        }
+      ],
+      "followReason": "可转成任务说明：哪些步骤一定要由学生完成。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-07",
+      "profileSources": [
+        {
+          "title": "机构或作者公开资料",
+          "url": "https://www.dnjky.cn/4042.html"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://www.dnjky.cn/4042.html",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "刘静波 的真实人物照片",
+        "rightsStatus": "尚未取得可可靠嵌入的真实人物照片；不以外链代替。",
+        "missingReason": "暂缺头像。"
+      }
+    },
+    {
+      "id": "p010-xia",
+      "name": "夏越金",
+      "identity": "深圳木棉湾学校教师",
+      "bio": [
+        "深圳木棉湾学校教师；贡献及出处见下。"
+      ],
+      "contributions": [
+        {
+          "title": "《半日书香·深图探案》",
+          "text": "将阅读、桌游创作和原文核查串成项目。",
+          "source": {
+            "title": "机构或作者公开资料",
+            "url": "https://www.dnjky.cn/4042.html"
+          }
+        }
+      ],
+      "followReason": "适合借一个机制练证据说明，不把 AI 当裁判。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-07",
+      "profileSources": [
+        {
+          "title": "机构或作者公开资料",
+          "url": "https://www.dnjky.cn/4042.html"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://www.dnjky.cn/4042.html",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "夏越金 的真实人物照片",
+        "rightsStatus": "尚未取得可可靠嵌入的真实人物照片；不以外链代替。",
+        "missingReason": "暂缺头像。"
+      }
+    },
+    {
+      "id": "p010-justin",
+      "name": "Justin Spelhaug",
+      "identity": "Microsoft Elevate 总裁",
+      "bio": [
+        "Microsoft Elevate 总裁；贡献及出处见下。"
+      ],
+      "contributions": [
+        {
+          "title": "学校账号 AI 安全说明",
+          "text": "以 Microsoft Elevate 总裁身份撰文；标准由机构发布。",
+          "source": {
+            "title": "机构或作者公开资料",
+            "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/"
+          }
+        }
+      ],
+      "followReason": "学校如何设置数据和权限比产品口号更值得核。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-07",
+      "profileSources": [
+        {
+          "title": "机构或作者公开资料",
+          "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Justin Spelhaug 的真实人物照片",
+        "rightsStatus": "尚未取得可可靠嵌入的真实人物照片；不以外链代替。",
+        "missingReason": "暂缺头像。"
+      }
+    },
+    {
+      "id": "p010-lan",
+      "name": "lanbing510",
+      "identity": "V2EX 独立创作者（账号名）",
+      "bio": [
+        "V2EX 独立创作者（账号名）；贡献及出处见下。"
+      ],
+      "contributions": [
+        {
+          "title": "万书挑一·书海星空",
+          "text": "发布书籍关系星图与制作复盘；价格和访问量不代表收入。",
+          "source": {
+            "title": "机构或作者公开资料",
+            "url": "https://v2ex.com/t/1262430"
+          }
+        }
+      ],
+      "followReason": "可以借其节点表示关联，不直接借数据或图片。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-07",
+      "profileSources": [
+        {
+          "title": "机构或作者公开资料",
+          "url": "https://v2ex.com/t/1262430"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://v2ex.com/t/1262430",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "lanbing510 的真实人物照片",
+        "rightsStatus": "尚未取得可可靠嵌入的真实人物照片；不以外链代替。",
+        "missingReason": "暂缺头像。"
+      }
+    },
+    {
+      "id": "p010-ianis",
+      "name": "Ianis Tutunaru",
+      "identity": "游戏作者",
+      "bio": [
+        "游戏作者；贡献及出处见下。"
+      ],
+      "contributions": [
+        {
+          "title": "Frogxel 浏览器版本档案",
+          "text": "公开多次构建与迭代，便于比较 2D、3D 等变迁。",
+          "source": {
+            "title": "机构或作者公开资料",
+            "url": "https://github.com/iantutunaru/Frogxel3D_HTML"
+          }
+        }
+      ],
+      "followReason": "对照构建能看出改了什么；API 价折算不等于账单。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-07",
+      "profileSources": [
+        {
+          "title": "机构或作者公开资料",
+          "url": "https://github.com/iantutunaru/Frogxel3D_HTML"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://github.com/iantutunaru/Frogxel3D_HTML",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Ianis Tutunaru 的真实人物照片",
+        "rightsStatus": "尚未取得可可靠嵌入的真实人物照片；不以外链代替。",
+        "missingReason": "暂缺头像。"
+      }
+    },
+    {
+      "id": "p010-daapo",
+      "name": "Daapo",
+      "identity": "独立游戏作者（发行署名）",
+      "bio": [
+        "独立游戏作者（发行署名）；贡献及出处见下。"
+      ],
+      "contributions": [
+        {
+          "title": "MY DEAR",
+          "text": "发布 HTML5 游戏，同时公布工具和贡献分工。",
+          "source": {
+            "title": "机构或作者公开资料",
+            "url": "https://daapo.itch.io/my-dear"
+          }
+        }
+      ],
+      "followReason": "对一项互动功能写清谁实现、谁检查，比列一串工具名有用。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-07",
+      "profileSources": [
+        {
+          "title": "机构或作者公开资料",
+          "url": "https://daapo.itch.io/my-dear"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://daapo.itch.io/my-dear",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Daapo 的真实人物照片",
+        "rightsStatus": "尚未取得可可靠嵌入的真实人物照片；不以外链代替。",
+        "missingReason": "暂缺头像。"
+      }
+    }
+  ]
+}

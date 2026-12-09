@@ -652,6 +652,99 @@
         }
       ],
       "factCorrections": []
+    },
+    "010": {
+      "experiments": [
+        {
+          "id": "t10-story",
+          "title": "候鸟故事：先让孩子说，再给一条建议",
+          "audience": "幼小口才老师",
+          "estimatedMinutes": "2–3 分钟（编辑估计）",
+          "steps": "停在已有绘本一页，孩子先说结尾，老师读一条预写建议，再请孩子说改哪儿、为什么。",
+          "verificationGoal": "能否记下一句孩子自己说的理由，且不需要他读字。",
+          "sourceIds": [
+            "e010-lee"
+          ],
+          "status": "编辑建议，未实测"
+        },
+        {
+          "id": "t10-card",
+          "title": "给虚构模型标一道不能用的边界",
+          "audience": "6–8 年级教师",
+          "estimatedMinutes": "15–20 分钟（编辑估计）",
+          "steps": "给一张模拟测试日志，先圈一个失败例子，再写它在哪种任务不能作为唯一依据。",
+          "verificationGoal": "能否把总体表现与一个分组失败分开叙述。",
+          "sourceIds": [
+            "e010-cards"
+          ],
+          "status": "编辑建议，未实测"
+        },
+        {
+          "id": "t10-spot",
+          "title": "给出一条明显不合适的输出，让新例子检查判断",
+          "audience": "小学教师",
+          "estimatedMinutes": "8–10 分钟（编辑估计）",
+          "steps": "示范一题后换没有见过的图，只请孩子指出图中证据。",
+          "verificationGoal": "他能否用常识或比较说出一条理由。",
+          "sourceIds": [
+            "e010-moe"
+          ],
+          "status": "编辑建议，未实测"
+        }
+      ],
+      "changes": {
+        "baselineIssue": "009",
+        "baselineDate": "2026-11-30",
+        "status": "compared",
+        "items": [
+          {
+            "title": "AFT 无屏 AI 教师讲座",
+            "previous": "原第 009 期写 12 月 2 日北京时间。",
+            "current": "单场页显示 12 月 9 日 07:00–08:00 北京时间。",
+            "changeType": "事实更正",
+            "sourceDate": "2026-12-07",
+            "sources": [
+              {
+                "url": "https://sharemylesson.com/webinars/hour-ai-unplugged-teaching-ai-literacy-k-5-without-screens",
+                "label": "原作／原始证据"
+              }
+            ],
+            "firstIssue": "009",
+            "firstItemId": "e009-07",
+            "previousIssue": "009",
+            "previousItemId": "e009-07"
+          }
+        ]
+      },
+      "revisionLog": [
+        {
+          "date": "2026-12-07",
+          "version": "010-private-1",
+          "type": "新一期私人预览",
+          "summary": "追加 20 个创意，保留历期快照和原媒体资产；未公开。"
+        },
+        {
+          "date": "2026-12-09",
+          "version": "010-public-1",
+          "type": "第 010 期公开版",
+          "summary": "公开本期正文和创意增补；更正论坛发稿日期，保留活动日期及往期内容。"
+        }
+      ],
+      "factCorrections": [
+        {
+          "itemId": "e009-07",
+          "date": "2026-12-01",
+          "before": "12 月 2 日",
+          "after": "北京时间 12 月 9 日 07:00–08:00",
+          "reason": "以 AFT 单场页公布的美国东部时段换算；旧快照保留。",
+          "sources": [
+            {
+              "url": "https://sharemylesson.com/webinars/hour-ai-unplugged-teaching-ai-literacy-k-5-without-screens",
+              "label": "原作／原始证据"
+            }
+          ]
+        }
+      ]
     }
   }
 }

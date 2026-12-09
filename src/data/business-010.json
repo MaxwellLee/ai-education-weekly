@@ -1,0 +1,78 @@
+[
+  {
+    "title": "Skillry｜把可复用工作流做成订阅",
+    "kind": "中国 · 独立产品 · Stripe 连接快照",
+    "customer": "需要在 Codex、Claude Code 或 Cursor 里重复交付的个人及团队；替代是自行写提示与脚本。",
+    "mechanism": "将工作流及技能包装后订阅出售；站方直接销售，未公开各获客渠道转化。",
+    "evidence": "11 月 30 日 TrustMRR 页面显示累计 US$26,245、近 30 天 US$12,394、MRR US$6,299，三个不同口径；不是银行结算。",
+    "cost": "更新工具适配、样例及支持均耗时；成本、退款、利润和净回款未披露。",
+    "sources": [
+      {
+        "url": "https://skillry.dev/skills",
+        "label": "原作／原始证据"
+      },
+      {
+        "url": "https://trustmrr.com/startup/skillry",
+        "label": "补充出处"
+      }
+    ]
+  },
+  {
+    "title": "Toolbox for Mac｜买断一个能离线工作的工具",
+    "kind": "独立开发 · 一次付费 · Dodo Payments 连接",
+    "customer": "经常转音频、视频和文件的 Mac 用户；替代是各独立软件或命令行。",
+    "mechanism": "卖一套本地工具，含 AI 转写及 SRT 导出；公开产品入口，购买后下载，获客结构未披露。",
+    "evidence": "11 月 30 日观察的 TrustMRR 连接页面，11 月累计 US$14,223；不是单独转写工具的销售额。",
+    "cost": "买断不代表低维护。兼容性与客服工时、净利润及回款未核。",
+    "sources": [
+      {
+        "url": "https://mactoolbox.app",
+        "label": "原作／原始证据"
+      },
+      {
+        "url": "https://trustmrr.com/startup/toolbox",
+        "label": "补充出处"
+      }
+    ]
+  },
+  {
+    "title": "PocketDPE｜按订阅卖口试模拟，高频客户可能亏钱",
+    "kind": "美国 · AI 口试训练 · RevenueCat 同步",
+    "customer": "飞行学员需要练习口试，可替代线下模拟或与同学对练。",
+    "mechanism": "AI 语音角色练口试；美国 App Store 列周、月和年内购，公开渠道以商店为主，其余来源未知。",
+    "evidence": "12 月 5 日 TrustMRR 显示近 30 天 US$12,576、MRR US$6,534，均为 RevenueCat 同步，不等于净到账。",
+    "cost": "开发者公开回复称最活跃的学员会亏钱；不能外推全体，不清楚边际成本或利润。",
+    "sources": [
+      {
+        "url": "https://apps.apple.com/us/app/pocketdpe-checkride-oral-prep/id6761171977",
+        "label": "原作／原始证据"
+      },
+      {
+        "url": "https://trustmrr.com/startup/pocketdpe",
+        "label": "补充出处"
+      }
+    ]
+  },
+  {
+    "title": "空鱼｜形象定制之后，还有人买追加动作",
+    "kind": "中国 · 小团队 · 团队自报",
+    "customer": "想要自己的真实宠物或人物桌宠；替代是默认角色或独立动图作者。",
+    "mechanism": "按形象、动作和平台交付；工作台覆盖形象确认、动作、透明 GIF、修复和交接。",
+    "evidence": "9 月 24 日报道引述团队称有定制订单和追加动作／功能的付费。iPhone 中国区入门定制 ¥12、永久珍藏 ¥88 是标价，不能换算 Windows 订单。",
+    "cost": "未披露订单数、工时、追加率或利润。先验真机透明悬浮与拖拽，不做平台。",
+    "sources": [
+      {
+        "url": "https://www.konkonyu.com/creator/",
+        "label": "原作／原始证据"
+      },
+      {
+        "url": "https://eu.36kr.com/zh/p/3994298789640964",
+        "label": "补充出处"
+      },
+      {
+        "url": "https://apps.apple.com/cn/app/id6758716823",
+        "label": "补充出处"
+      }
+    ]
+  }
+]
