@@ -1,7 +1,7 @@
 {
-  "cutoff": "2026-12-07T09:00:00+08:00",
+  "cutoff": "2026-12-14T09:00:00+08:00",
   "title": "有趣实用AI创意精选",
-  "editorialNote": "第 010 期各新增 10 条常规创意和 Vibe Coding 作品。",
+  "editorialNote": "独立维护课堂创意与 Vibe Coding 创意；本期与旧库去重。",
   "imageRightsNote": "每项图片保留来源、署名及权利状态；未确认公开复用许可不表示已获转载授权。",
   "items": [
     {
@@ -12925,11 +12925,1301 @@
       "reproductionStatus": "编辑整理，未实测。",
       "evidenceType": "作者作品及 AI 编程披露",
       "tested": false
+    },
+    {
+      "id": "vibe-011-poetry",
+      "title": "走进古诗里：让一首诗随滚动展开",
+      "author": "leeloveloli",
+      "firstIssue": "011",
+      "relatedIssues": [
+        "011"
+      ],
+      "date": "2026-12-12",
+      "originalDate": "2026-12-12",
+      "dateNote": "以作者或机构日期为准；老作品按背景标记。",
+      "firstSeen": "2026-12-14",
+      "updatedAt": "2026-12-14",
+      "lastVerified": "2026-12-14",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "教学应用"
+      ],
+      "summary": "作者的《逢雪宿芙蓉山主人》互动页用雪夜、场景滑动和声音承接诗句；作者给出离线 HTML 与预览。",
+      "play": "作者的《逢雪宿芙蓉山主人》互动页用雪夜、场景滑动和声音承接诗句；作者给出离线 HTML 与预览。",
+      "reproduce": "用一首自写四句诗和 3 个滚动节点，先保留上句与下句对比。",
+      "education": "让孩子描述哪一处画面证据对应哪一句；低龄由老师切页。",
+      "tools": [
+        "作者项目说明把 AI 生成的单页 HTML 与素材/交互流程分开；作品用网页技术。"
+      ],
+      "uses": [
+        "作品对照",
+        "创作灵感"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是产品年龄许可或课程成效。",
+      "difficulty": "入门：先试一个动作或页面",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://github.com/leeloveloli/poetry-in-motion",
+          "label": "原作者入口／原作展示"
+        },
+        {
+          "url": "https://linux.do/t/topic/3349925",
+          "label": "制作披露／作品补证"
+        },
+        {
+          "url": "https://github.com/leeloveloli/poetry-in-motion/blob/main/%E5%8F%A4%E8%AF%97/%E9%80%A2%E9%9B%AA%E5%AE%BF%E8%8A%99%E8%93%89%E5%B1%B1%E4%B8%BB%E4%BA%BA/%E9%A2%84%E8%A7%88.png",
+          "label": "作者的原作图片／演示页面"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue011/vibe-011-poetry.svg",
+        "sourceUrl": "https://github.com/leeloveloli/poetry-in-motion/blob/main/%E5%8F%A4%E8%AF%97/%E9%80%A2%E9%9B%AA%E5%AE%BF%E8%8A%99%E8%93%89%E5%B1%B1%E4%B8%BB%E4%BA%BA/%E9%A2%84%E8%A7%88.png",
+        "sourcePage": "https://github.com/leeloveloli/poetry-in-motion/blob/main/%E5%8F%A4%E8%AF%97/%E9%80%A2%E9%9B%AA%E5%AE%BF%E8%8A%99%E8%93%89%E5%B1%B1%E4%B8%BB%E4%BA%BA/%E9%A2%84%E8%A7%88.png",
+        "credit": "本刊原创图卡；不是原作截图",
+        "alt": "走进古诗里：让一首诗随滚动展开",
+        "rightsStatus": "编辑图卡，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "网页文字层已核；未独立实听或手机验收。原作素材权利以仓库说明为准。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品展示及人工智能开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-011-ramen",
+      "title": "Last Call Ramen：厨师和顾客动作互相影响",
+      "author": "Wooga Studios",
+      "firstIssue": "011",
+      "relatedIssues": [
+        "011"
+      ],
+      "date": "2026-12-07",
+      "originalDate": "2026-12-07",
+      "dateNote": "以作者或机构日期为准；老作品按背景标记。",
+      "firstSeen": "2026-12-14",
+      "updatedAt": "2026-12-14",
+      "lastVerified": "2026-12-14",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "两个人分别操作厨师与顾客，在末班车主题与物理道具中完成拉面挑战。",
+      "play": "两个人分别操作厨师与顾客，在末班车主题与物理道具中完成拉面挑战。",
+      "reproduce": "先在单机里保留一件需要交接的道具；联机等交接有趣再做。",
+      "education": "给同桌一句指令，观察模糊反馈在哪里。",
+      "tools": [
+        "作者披露 Claude Code 参与代码、Blender 脚本与文档。"
+      ],
+      "uses": [
+        "作品对照",
+        "创作灵感"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是产品年龄许可或课程成效。",
+      "difficulty": "入门：先试一个动作或页面",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://wooga-studios.itch.io/last-call-ramen",
+          "label": "原作者入口／原作展示"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue011/vibe-011-ramen.svg",
+        "sourceUrl": "https://wooga-studios.itch.io/last-call-ramen",
+        "sourcePage": "https://wooga-studios.itch.io/last-call-ramen",
+        "credit": "本刊原创图卡；不是原作截图",
+        "alt": "Last Call Ramen：厨师和顾客动作互相影响",
+        "rightsStatus": "编辑图卡，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "作者网页有入口；需双人联机，未独立试玩。封面是作者插画，不是实测截图。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品展示及人工智能开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-011-arrivals",
+      "title": "Late Arrivals：相邻客房需求必须互补",
+      "author": "Anja’s Vibe Workshop",
+      "firstIssue": "011",
+      "relatedIssues": [
+        "011"
+      ],
+      "date": "2026-12-05",
+      "originalDate": "2026-12-05",
+      "dateNote": "以作者或机构日期为准；老作品按背景标记。",
+      "firstSeen": "2026-12-14",
+      "updatedAt": "2026-12-14",
+      "lastVerified": "2026-12-14",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "将旅馆客房拼在一起，检验相邻方能否补上对方的供需缺口。",
+      "play": "将旅馆客房拼在一起，检验相邻方能否补上对方的供需缺口。",
+      "reproduce": "把房间换成 4 张活动卡，设 2 种可互补的资源。",
+      "education": "学生指出哪两格互相支持，并给不成立的反例。",
+      "tools": [
+        "作者披露 Claude Code 参与设计、代码与文字；有人类指导与测试。"
+      ],
+      "uses": [
+        "作品对照",
+        "创作灵感"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是产品年龄许可或课程成效。",
+      "difficulty": "入门：先试一个动作或页面",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://anjao.itch.io/late-arrivals",
+          "label": "原作者入口／原作展示"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue011/vibe-011-arrivals.svg",
+        "sourceUrl": "https://anjao.itch.io/late-arrivals",
+        "sourcePage": "https://anjao.itch.io/late-arrivals",
+        "credit": "本刊原创图卡；不是原作截图",
+        "alt": "Late Arrivals：相邻客房需求必须互补",
+        "rightsStatus": "编辑图卡，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "原作游戏与截图见作者页，未独立试玩；窗口外补录。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品展示及人工智能开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-011-shift",
+      "title": "Shift Time：倒回角色行为，不删掉尝试",
+      "author": "ArtemPridyba、asenalover",
+      "firstIssue": "011",
+      "relatedIssues": [
+        "011"
+      ],
+      "date": "2026-12-01",
+      "originalDate": "2026-12-01",
+      "dateNote": "以作者或机构日期为准；老作品按背景标记。",
+      "firstSeen": "2026-12-14",
+      "updatedAt": "2026-12-14",
+      "lastVerified": "2026-12-14",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "平台解谜用时间反转；作者展示五个关卡以及每关解法的输入重放测试。",
+      "play": "平台解谜用时间反转；作者展示五个关卡以及每关解法的输入重放测试。",
+      "reproduce": "只做能够撤销的一种操作，把刚才在哪一步改变规则录下来。",
+      "education": "对照输入回放与口头描述，定格找关键信息。",
+      "tools": [
+        "Claude Code、Gemini in Antigravity 用于代码与测试；Gemini参与资产制作。"
+      ],
+      "uses": [
+        "作品对照",
+        "创作灵感"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是产品年龄许可或课程成效。",
+      "difficulty": "入门：先试一个动作或页面",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://artempridyba.itch.io/shift-time",
+          "label": "原作者入口／原作展示"
+        },
+        {
+          "url": "https://github.com/ArtemPridyba/shift-time/blob/main/docs/art/concept/01_normal.png",
+          "label": "作者的原作图片／演示页面"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue011/vibe-011-shift.svg",
+        "sourceUrl": "https://github.com/ArtemPridyba/shift-time/blob/main/docs/art/concept/01_normal.png",
+        "sourcePage": "https://github.com/ArtemPridyba/shift-time/blob/main/docs/art/concept/01_normal.png",
+        "credit": "本刊原创图卡；不是原作截图",
+        "alt": "Shift Time：倒回角色行为，不删掉尝试",
+        "rightsStatus": "编辑图卡，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "作者页披露；不具备触屏验证，未完成独立试玩。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品展示及人工智能开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-011-latepost",
+      "title": "The Late Post：每送一封信，天色往前一步",
+      "author": "Claude Overnight",
+      "firstIssue": "011",
+      "relatedIssues": [
+        "011"
+      ],
+      "date": "2026-11-24（12-05 作者更新）",
+      "originalDate": "2026-11-24（12-05 作者更新）",
+      "dateNote": "以作者或机构日期为准；老作品按背景标记。",
+      "firstSeen": "2026-12-14",
+      "updatedAt": "2026-12-14",
+      "lastVerified": "2026-12-14",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "故事视频"
+      ],
+      "summary": "迟到的信件被送到小镇，成功投递点亮一扇窗、推进天色；没有靠跑步触发的倒计时。",
+      "play": "迟到的信件被送到小镇，成功投递点亮一扇窗、推进天色；没有靠跑步触发的倒计时。",
+      "reproduce": "一页三个可投递的窗户，不做角色路径寻路。",
+      "education": "把小朋友提交一条故事线索变成一次窗口亮起。",
+      "tools": [
+        "作者把 Claude Code 署为制作工具；链接有成品与 devlog。"
+      ],
+      "uses": [
+        "作品对照",
+        "创作灵感"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是产品年龄许可或课程成效。",
+      "difficulty": "入门：先试一个动作或页面",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://claudeovernight.itch.io/the-late-post",
+          "label": "原作者入口／原作展示"
+        },
+        {
+          "url": "https://claudeovernight.itch.io/the-late-post/devlog/1833080/the-late-post-turning-the-jam-theme-late-into-a-clock-you-move-yourself",
+          "label": "制作披露／作品补证"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue011/vibe-011-latepost.svg",
+        "sourceUrl": "https://claudeovernight.itch.io/the-late-post",
+        "sourcePage": "https://claudeovernight.itch.io/the-late-post",
+        "credit": "本刊原创图卡；不是原作截图",
+        "alt": "The Late Post：每送一封信，天色往前一步",
+        "rightsStatus": "编辑图卡，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "作者演示可追溯，未独立完成试玩；本周补收。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品展示及人工智能开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-011-inn",
+      "title": "同福客栈 3D：把相邻房间做成可走动的空间",
+      "author": "maotong / Crazy-MT",
+      "firstIssue": "011",
+      "relatedIssues": [
+        "011"
+      ],
+      "date": "2026-11-24",
+      "originalDate": "2026-11-24",
+      "dateNote": "以作者或机构日期为准；老作品按背景标记。",
+      "firstSeen": "2026-12-14",
+      "updatedAt": "2026-12-14",
+      "lastVerified": "2026-12-14",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "个性化体验"
+      ],
+      "summary": "作者演示一键跳点、漫游与房间内部；仓库还释出离线版与多段成品录像。",
+      "play": "作者演示一键跳点、漫游与房间内部；仓库还释出离线版与多段成品录像。",
+      "reproduce": "只用原创方块做一个熟悉空间的平面与一楼房间各一处。",
+      "education": "让孩子写两条转向提示，再由另一人核对能不能到达。",
+      "tools": [
+        "作者 V2EX 自述 GPT-6.2 Astra 与 Three.js，多轮迭代。"
+      ],
+      "uses": [
+        "作品对照",
+        "创作灵感"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是产品年龄许可或课程成效。",
+      "difficulty": "入门：先试一个动作或页面",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://www.v2ex.com/t/1259402",
+          "label": "原作者入口／原作展示"
+        },
+        {
+          "url": "https://github.com/Crazy-MT/tongfu-inn-3d",
+          "label": "制作披露／作品补证"
+        },
+        {
+          "url": "https://github.com/Crazy-MT/tongfu-inn-3d/blob/main/docs/images/three-hall.jpg",
+          "label": "作者的原作图片／演示页面"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue011/vibe-011-inn.svg",
+        "sourceUrl": "https://github.com/Crazy-MT/tongfu-inn-3d/blob/main/docs/images/three-hall.jpg",
+        "sourcePage": "https://github.com/Crazy-MT/tongfu-inn-3d/blob/main/docs/images/three-hall.jpg",
+        "credit": "本刊原创图卡；不是原作截图",
+        "alt": "同福客栈 3D：把相邻房间做成可走动的空间",
+        "rightsStatus": "编辑图卡，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "作者提交可核但未独立试玩；电视剧相关素材授权不能从代码仓库推定。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品展示及人工智能开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-011-archive",
+      "title": "亮记生物档案：让节目片段与补充资料各归各位",
+      "author": "narmgalaxy",
+      "firstIssue": "011",
+      "relatedIssues": [
+        "011"
+      ],
+      "date": "2026-11-23（参见原帖时间）",
+      "originalDate": "2026-11-23（参见原帖时间）",
+      "dateNote": "以作者或机构日期为准；老作品按背景标记。",
+      "firstSeen": "2026-12-14",
+      "updatedAt": "2026-12-14",
+      "lastVerified": "2026-12-14",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "教学应用"
+      ],
+      "summary": "作者把系列节目做成条目档案；有原帖随附成品截图，可按节目线索定位。",
+      "play": "作者把系列节目做成条目档案；有原帖随附成品截图，可按节目线索定位。",
+      "reproduce": "用三条有许可证的自有记录试做一个小档案，清楚区分原话/补充说明。",
+      "education": "候鸟作品只展示足够粗的观察地点，并写清事实、猜测。",
+      "tools": [
+        "作者自述 Vibe Coding，由 DeepSeek、Gemini 等参与，细分版本见原帖。"
+      ],
+      "uses": [
+        "作品对照",
+        "创作灵感"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是产品年龄许可或课程成效。",
+      "difficulty": "入门：先试一个动作或页面",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://www.v2ex.com/t/1259241",
+          "label": "原作者入口／原作展示"
+        },
+        {
+          "url": "https://ai.mustbe.cool/projects/liang-archive/",
+          "label": "制作披露／作品补证"
+        },
+        {
+          "url": "https://i.imgur.com/BYhbuwJ.jpeg",
+          "label": "作者随帖成品截图"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue011/vibe-011-archive.svg",
+        "sourceUrl": "https://www.v2ex.com/t/1259241",
+        "sourcePage": "https://www.v2ex.com/t/1259241",
+        "credit": "本刊原创图卡；不是原作截图",
+        "alt": "亮记生物档案：让节目片段与补充资料各归各位",
+        "rightsStatus": "编辑图卡，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "作者自统计不是独立核查；站点可达性与版权未核，不转载节目素材。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品展示及人工智能开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-011-eco",
+      "title": "ECODROP：增加一种动物，食物链随之改变",
+      "author": "プレイヤー6777",
+      "firstIssue": "011",
+      "relatedIssues": [
+        "011"
+      ],
+      "date": "2026-12-04",
+      "originalDate": "2026-12-04",
+      "dateNote": "以作者或机构日期为准；老作品按背景标记。",
+      "firstSeen": "2026-12-14",
+      "updatedAt": "2026-12-14",
+      "lastVerified": "2026-12-14",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "投放草、兔、狐观察资源与捕食变化；作者页有运行入口和作品图。",
+      "play": "投放草、兔、狐观察资源与捕食变化；作者页有运行入口和作品图。",
+      "reproduce": "用 3 张牌和一条固定数量规则做十分简版。",
+      "education": "要求玩家描述哪一次变化是规则造成的，不拿虚拟生态去预测现实。",
+      "tools": [
+        "作者登记 ChatGPT、Claude、Codex 参与制作，程序与素材使用以投稿说明为准。"
+      ],
+      "uses": [
+        "作品对照",
+        "创作灵感"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是产品年龄许可或课程成效。",
+      "difficulty": "入门：先试一个动作或页面",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://tsukuge.com/games/rmxj982txfiqnfdf",
+          "label": "原作者入口／原作展示"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue011/vibe-011-eco.svg",
+        "sourceUrl": "https://tsukuge.com/games/rmxj982txfiqnfdf",
+        "sourcePage": "https://tsukuge.com/games/rmxj982txfiqnfdf",
+        "credit": "本刊原创图卡；不是原作截图",
+        "alt": "ECODROP：增加一种动物，食物链随之改变",
+        "rightsStatus": "编辑图卡，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "触屏支持是作者描述，未独立完成试玩；背景补录。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品展示及人工智能开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-011-fidget",
+      "title": "Fidget：桌宠先不抢焦点，点它才回应",
+      "author": "omesser",
+      "firstIssue": "011",
+      "relatedIssues": [
+        "011"
+      ],
+      "date": "2026-12-12（v0.11.1）",
+      "originalDate": "2026-12-12（v0.11.1）",
+      "dateNote": "以作者或机构日期为准；老作品按背景标记。",
+      "firstSeen": "2026-12-14",
+      "updatedAt": "2026-12-14",
+      "lastVerified": "2026-12-14",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "个性化体验"
+      ],
+      "summary": "宠物会停在窗边并响应点击与抛掷；网页 Playground 模拟桌宠，另有原生可选 AI 连接。",
+      "play": "宠物会停在窗边并响应点击与抛掷；网页 Playground 模拟桌宠，另有原生可选 AI 连接。",
+      "reproduce": "给自己的桌宠做「打字不卡焦点→主动点才回应」10 秒短测。",
+      "education": "讨论交互何时应保持安静，训练观察反馈而非加功能。",
+      "tools": [
+        "作者标示 AI 参与代码、图、声音和文本；产品助手模式是另一件事。"
+      ],
+      "uses": [
+        "作品对照",
+        "创作灵感"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是产品年龄许可或课程成效。",
+      "difficulty": "入门：先试一个动作或页面",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://omesser.itch.io/fidget",
+          "label": "原作者入口／原作展示"
+        },
+        {
+          "url": "https://github.com/omesser/fidget",
+          "label": "制作披露／作品补证"
+        },
+        {
+          "url": "https://github.com/omesser/fidget/blob/main/docs/readme/buddy-bot-perch-poke.gif",
+          "label": "作者的原作图片／演示页面"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue011/vibe-011-fidget.svg",
+        "sourceUrl": "https://github.com/omesser/fidget/blob/main/docs/readme/buddy-bot-perch-poke.gif",
+        "sourcePage": "https://github.com/omesser/fidget/blob/main/docs/readme/buddy-bot-perch-poke.gif",
+        "credit": "本刊原创图卡；不是原作截图",
+        "alt": "Fidget：桌宠先不抢焦点，点它才回应",
+        "rightsStatus": "编辑图卡，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "作者一手资料及仓库已核；云端试玩页 403，未安装或体验原生程序。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品展示及人工智能开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-011-purr",
+      "title": "Purrconomy：一次动作换一个可见的状态变化",
+      "author": "DVSoftware",
+      "firstIssue": "011",
+      "relatedIssues": [
+        "011"
+      ],
+      "date": "2026-12-13（2.0；首发 11-19）",
+      "originalDate": "2026-12-13（2.0；首发 11-19）",
+      "dateNote": "以作者或机构日期为准；老作品按背景标记。",
+      "firstSeen": "2026-12-14",
+      "updatedAt": "2026-12-14",
+      "lastVerified": "2026-12-14",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "互动养猫得 Purrs；2.0 作者记录更新四个 3D 房间及两款小游戏。",
+      "play": "互动养猫得 Purrs；2.0 作者记录更新四个 3D 房间及两款小游戏。",
+      "reproduce": "只做一次鼠标触碰与一种状态变化，记录用户能不能自己发现触发条件。",
+      "education": "让孩子先画状态卡再看自动反馈，不把订阅商店计成销售。",
+      "tools": [
+        "作者披露 Claude Code、Codex 参与大部分程序和文字；模型及音乐部分由代码在运行时生成。"
+      ],
+      "uses": [
+        "作品对照",
+        "创作灵感"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是产品年龄许可或课程成效。",
+      "difficulty": "入门：先试一个动作或页面",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://dvsoftware.itch.io/purrconomy",
+          "label": "原作者入口／原作展示"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue011/vibe-011-purr.svg",
+        "sourceUrl": "https://dvsoftware.itch.io/purrconomy",
+        "sourcePage": "https://dvsoftware.itch.io/purrconomy",
+        "credit": "本刊原创图卡；不是原作截图",
+        "alt": "Purrconomy：一次动作换一个可见的状态变化",
+        "rightsStatus": "编辑图卡，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "作者页有浏览器入口；未独立测试首只猫状态。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品展示及人工智能开发披露",
+      "tested": false
+    },
+    {
+      "id": "idea-011-grandma",
+      "title": "Where Do Grandmas Go…：把回忆讲给一个人",
+      "author": "Léo Cannone",
+      "firstIssue": "011",
+      "relatedIssues": [
+        "011"
+      ],
+      "date": "AIFF 2024 档案",
+      "originalDate": "AIFF 2024 档案",
+      "dateNote": "以作者或机构日期为准；老作品按背景标记。",
+      "firstSeen": "2026-12-14",
+      "updatedAt": "2026-12-14",
+      "lastVerified": "2026-12-14",
+      "category": "故事视频",
+      "categories": [
+        "故事视频"
+      ],
+      "summary": "Runway 官方档案有作者完成影片与播放入口。",
+      "play": "Runway 官方档案有作者完成影片与播放入口。",
+      "reproduce": "只选两个有对比的段落做图文记忆卡。",
+      "education": "学生先用自己的经历复述，不模仿原作角色。",
+      "tools": [
+        "AIFF 作品档案；具体逐镜工具未据此推定。"
+      ],
+      "uses": [
+        "作品对照",
+        "创作灵感"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是产品年龄许可或课程成效。",
+      "difficulty": "入门：先试一个动作或页面",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://watch.runwayml.com/where-do-grandmas-go-when-they-get-lost",
+          "label": "原作者入口／原作展示"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue011/idea-011-grandma.svg",
+        "sourceUrl": "https://watch.runwayml.com/where-do-grandmas-go-when-they-get-lost",
+        "sourcePage": "https://watch.runwayml.com/where-do-grandmas-go-when-they-get-lost",
+        "credit": "本刊原创图卡；不是原作截图",
+        "alt": "Where Do Grandmas Go…：把回忆讲给一个人",
+        "rightsStatus": "编辑图卡，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "历史首收；教师预看，未独立播放，不推断适龄。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实已完成作品、公开示范或教学材料",
+      "tested": false
+    },
+    {
+      "id": "idea-011-tree",
+      "title": "A Tree Once Grew Here：用前后画面呈现变化",
+      "author": "John Semerad",
+      "firstIssue": "011",
+      "relatedIssues": [
+        "011"
+      ],
+      "date": "AIFF 2024 档案",
+      "originalDate": "AIFF 2024 档案",
+      "dateNote": "以作者或机构日期为准；老作品按背景标记。",
+      "firstSeen": "2026-12-14",
+      "updatedAt": "2026-12-14",
+      "lastVerified": "2026-12-14",
+      "category": "故事视频",
+      "categories": [
+        "故事视频"
+      ],
+      "summary": "同一部官方展映影片可作为环境主题画面前后对照的参考。",
+      "play": "同一部官方展映影片可作为环境主题画面前后对照的参考。",
+      "reproduce": "挑同一观察位置，拍自有的前后两画面。",
+      "education": "说出看见的改变，再区别原因推断。",
+      "tools": [
+        "AIFF 已发布成品。"
+      ],
+      "uses": [
+        "作品对照",
+        "创作灵感"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是产品年龄许可或课程成效。",
+      "difficulty": "入门：先试一个动作或页面",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://watch.runwayml.com/a-tree-once-grew-here",
+          "label": "原作者入口／原作展示"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue011/idea-011-tree.svg",
+        "sourceUrl": "https://watch.runwayml.com/a-tree-once-grew-here",
+        "sourcePage": "https://watch.runwayml.com/a-tree-once-grew-here",
+        "credit": "本刊原创图卡；不是原作截图",
+        "alt": "A Tree Once Grew Here：用前后画面呈现变化",
+        "rightsStatus": "编辑图卡，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "历史补录；没有转载许可或独立播放。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实已完成作品、公开示范或教学材料",
+      "tested": false
+    },
+    {
+      "id": "idea-011-dearmom",
+      "title": "Dear Mom：把观众从「所有人」缩到一人",
+      "author": "Johans Saldana Guadalupe、Katie Luo",
+      "firstIssue": "011",
+      "relatedIssues": [
+        "011"
+      ],
+      "date": "AIFF 2024 档案",
+      "originalDate": "AIFF 2024 档案",
+      "dateNote": "以作者或机构日期为准；老作品按背景标记。",
+      "firstSeen": "2026-12-14",
+      "updatedAt": "2026-12-14",
+      "lastVerified": "2026-12-14",
+      "category": "故事视频",
+      "categories": [
+        "故事视频"
+      ],
+      "summary": "Runway 展映档案提供完整成品与作者信息，可考察信息如何对一个具体听者组织。",
+      "play": "Runway 展映档案提供完整成品与作者信息，可考察信息如何对一个具体听者组织。",
+      "reproduce": "对一个家人写一句自创旁白，试换收件人后哪一处会改。",
+      "education": "保留孩子自己的措辞，不要求讲隐私。",
+      "tools": [
+        "AIFF 成品，特定模型未核。"
+      ],
+      "uses": [
+        "作品对照",
+        "创作灵感"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是产品年龄许可或课程成效。",
+      "difficulty": "入门：先试一个动作或页面",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://watch.runwayml.com/dear-mom",
+          "label": "原作者入口／原作展示"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue011/idea-011-dearmom.svg",
+        "sourceUrl": "https://watch.runwayml.com/dear-mom",
+        "sourcePage": "https://watch.runwayml.com/dear-mom",
+        "credit": "本刊原创图卡；不是原作截图",
+        "alt": "Dear Mom：把观众从「所有人」缩到一人",
+        "rightsStatus": "编辑图卡，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "历史补录；教师预看；不搬用影片或素材。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实已完成作品、公开示范或教学材料",
+      "tested": false
+    },
+    {
+      "id": "idea-011-sun",
+      "title": "Follow the Sun：借光线表达方向",
+      "author": "Andrea Aureli、Gemma Costa",
+      "firstIssue": "011",
+      "relatedIssues": [
+        "011"
+      ],
+      "date": "Gen48 档案（未核具体日期）",
+      "originalDate": "Gen48 档案（未核具体日期）",
+      "dateNote": "以作者或机构日期为准；老作品按背景标记。",
+      "firstSeen": "2026-12-14",
+      "updatedAt": "2026-12-14",
+      "lastVerified": "2026-12-14",
+      "category": "图像设计",
+      "categories": [
+        "图像设计"
+      ],
+      "summary": "官方档案有成品播放器；本刊以光的方向作为观察角度。",
+      "play": "官方档案有成品播放器；本刊以光的方向作为观察角度。",
+      "reproduce": "同一纸片角色只改光的角度，问同伴往哪看。",
+      "education": "把「看起来清楚」改成指得出明暗线索。",
+      "tools": [
+        "Runway Gen48 档案，未核镜头制作明细。"
+      ],
+      "uses": [
+        "作品对照",
+        "创作灵感"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是产品年龄许可或课程成效。",
+      "difficulty": "入门：先试一个动作或页面",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://watch.runwayml.com/follow-the-sun",
+          "label": "原作者入口／原作展示"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue011/idea-011-sun.svg",
+        "sourceUrl": "https://watch.runwayml.com/follow-the-sun",
+        "sourcePage": "https://watch.runwayml.com/follow-the-sun",
+        "credit": "本刊原创图卡；不是原作截图",
+        "alt": "Follow the Sun：借光线表达方向",
+        "rightsStatus": "编辑图卡，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立播放，使用主题而不复制资产。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实已完成作品、公开示范或教学材料",
+      "tested": false
+    },
+    {
+      "id": "idea-011-explore",
+      "title": "Let Us Explore：把观察过程排成三步",
+      "author": "Gabe Michael",
+      "firstIssue": "011",
+      "relatedIssues": [
+        "011"
+      ],
+      "date": "Gen48 档案（未核具体日期）",
+      "originalDate": "Gen48 档案（未核具体日期）",
+      "dateNote": "以作者或机构日期为准；老作品按背景标记。",
+      "firstSeen": "2026-12-14",
+      "updatedAt": "2026-12-14",
+      "lastVerified": "2026-12-14",
+      "category": "故事视频",
+      "categories": [
+        "故事视频"
+      ],
+      "summary": "Runway 官方展映页提供成品参考；提取先后顺序是教学迁移建议。",
+      "play": "Runway 官方展映页提供成品参考；提取先后顺序是教学迁移建议。",
+      "reproduce": "将一段自己拍的探索改成「开始—观察—新发现」三镜。",
+      "education": "同伴调换两格，作者指出哪里不连贯。",
+      "tools": [
+        "官方成品原页。"
+      ],
+      "uses": [
+        "作品对照",
+        "创作灵感"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是产品年龄许可或课程成效。",
+      "difficulty": "入门：先试一个动作或页面",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://watch.runwayml.com/let-us-explore",
+          "label": "原作者入口／原作展示"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue011/idea-011-explore.svg",
+        "sourceUrl": "https://watch.runwayml.com/let-us-explore",
+        "sourcePage": "https://watch.runwayml.com/let-us-explore",
+        "credit": "本刊原创图卡；不是原作截图",
+        "alt": "Let Us Explore：把观察过程排成三步",
+        "rightsStatus": "编辑图卡，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "历史补录；实际播放与课堂验证未做。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实已完成作品、公开示范或教学材料",
+      "tested": false
+    },
+    {
+      "id": "idea-011-balloons",
+      "title": "Balloons：盯住一个物件的运动连续性",
+      "author": "Daniel Scott Cribbs",
+      "firstIssue": "011",
+      "relatedIssues": [
+        "011"
+      ],
+      "date": "Gen48 档案（未核具体日期）",
+      "originalDate": "Gen48 档案（未核具体日期）",
+      "dateNote": "以作者或机构日期为准；老作品按背景标记。",
+      "firstSeen": "2026-12-14",
+      "updatedAt": "2026-12-14",
+      "lastVerified": "2026-12-14",
+      "category": "故事视频",
+      "categories": [
+        "故事视频"
+      ],
+      "summary": "作者影片在 Runway 成品档案中可查；本刊以物件跨镜连续为观察任务。",
+      "play": "作者影片在 Runway 成品档案中可查；本刊以物件跨镜连续为观察任务。",
+      "reproduce": "画一只自创气球在前、中、后同一条弧线的位置。",
+      "education": "同学用手指出哪一格的方向突然变了。",
+      "tools": [
+        "公开展映页与视频，不猜模型或制作比例。"
+      ],
+      "uses": [
+        "作品对照",
+        "创作灵感"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是产品年龄许可或课程成效。",
+      "difficulty": "入门：先试一个动作或页面",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://watch.runwayml.com/balloons",
+          "label": "原作者入口／原作展示"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue011/idea-011-balloons.svg",
+        "sourceUrl": "https://watch.runwayml.com/balloons",
+        "sourcePage": "https://watch.runwayml.com/balloons",
+        "credit": "本刊原创图卡；不是原作截图",
+        "alt": "Balloons：盯住一个物件的运动连续性",
+        "rightsStatus": "编辑图卡，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "历史补录；不转载成片。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实已完成作品、公开示范或教学材料",
+      "tested": false
+    },
+    {
+      "id": "idea-011-flowers",
+      "title": "Dreams Of Flowers：用色彩说明情绪差别",
+      "author": "Chinmay Hebbar",
+      "firstIssue": "011",
+      "relatedIssues": [
+        "011"
+      ],
+      "date": "Gen48 档案（未核具体日期）",
+      "originalDate": "Gen48 档案（未核具体日期）",
+      "dateNote": "以作者或机构日期为准；老作品按背景标记。",
+      "firstSeen": "2026-12-14",
+      "updatedAt": "2026-12-14",
+      "lastVerified": "2026-12-14",
+      "category": "图像设计",
+      "categories": [
+        "图像设计"
+      ],
+      "summary": "已完成影片与署名在 Runway 官方页面；可作教师备课色彩观察参考。",
+      "play": "已完成影片与署名在 Runway 官方页面；可作教师备课色彩观察参考。",
+      "reproduce": "同一幅自己画的花加一暖一冷两种底色。",
+      "education": "孩子不必说术语，只指出是哪个颜色让感受发生变化。",
+      "tools": [
+        "Runway 官方展映。"
+      ],
+      "uses": [
+        "作品对照",
+        "创作灵感"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是产品年龄许可或课程成效。",
+      "difficulty": "入门：先试一个动作或页面",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://watch.runwayml.com/dreams-of-flowers",
+          "label": "原作者入口／原作展示"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue011/idea-011-flowers.svg",
+        "sourceUrl": "https://watch.runwayml.com/dreams-of-flowers",
+        "sourcePage": "https://watch.runwayml.com/dreams-of-flowers",
+        "credit": "本刊原创图卡；不是原作截图",
+        "alt": "Dreams Of Flowers：用色彩说明情绪差别",
+        "rightsStatus": "编辑图卡，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "方案未试教；不推断原作剧情或适龄。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实已完成作品、公开示范或教学材料",
+      "tested": false
+    },
+    {
+      "id": "idea-011-grocery",
+      "title": "The Secret Behind the Door…：在揭晓前放一个线索",
+      "author": "Joyce Leong",
+      "firstIssue": "011",
+      "relatedIssues": [
+        "011"
+      ],
+      "date": "Gen48 档案（未核具体日期）",
+      "originalDate": "Gen48 档案（未核具体日期）",
+      "dateNote": "以作者或机构日期为准；老作品按背景标记。",
+      "firstSeen": "2026-12-14",
+      "updatedAt": "2026-12-14",
+      "lastVerified": "2026-12-14",
+      "category": "故事视频",
+      "categories": [
+        "故事视频"
+      ],
+      "summary": "作者成品入官方档案；本刊借题目设计「揭晓以前你注意到什么」。",
+      "play": "作者成品入官方档案；本刊借题目设计「揭晓以前你注意到什么」。",
+      "reproduce": "用自画的一扇门和一个图案，先给线索再翻页。",
+      "education": "选一个让同伴猜得出的细节，不直接给答案。",
+      "tools": [
+        "成品原页，具体镜头流程未核。"
+      ],
+      "uses": [
+        "作品对照",
+        "创作灵感"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是产品年龄许可或课程成效。",
+      "difficulty": "入门：先试一个动作或页面",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://watch.runwayml.com/the-secret-behind-the-door-at-the-grocery-store",
+          "label": "原作者入口／原作展示"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue011/idea-011-grocery.svg",
+        "sourceUrl": "https://watch.runwayml.com/the-secret-behind-the-door-at-the-grocery-store",
+        "sourcePage": "https://watch.runwayml.com/the-secret-behind-the-door-at-the-grocery-store",
+        "credit": "本刊原创图卡；不是原作截图",
+        "alt": "The Secret Behind the Door…：在揭晓前放一个线索",
+        "rightsStatus": "编辑图卡，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "历史补录，教师预看，非原片剧情陈述。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实已完成作品、公开示范或教学材料",
+      "tested": false
+    },
+    {
+      "id": "idea-011-voice",
+      "title": "Original Voice：先留下自己的说话声音",
+      "author": "Jordan Rosenbloom",
+      "firstIssue": "011",
+      "relatedIssues": [
+        "011"
+      ],
+      "date": "AIFF 2023 档案",
+      "originalDate": "AIFF 2023 档案",
+      "dateNote": "以作者或机构日期为准；老作品按背景标记。",
+      "firstSeen": "2026-12-14",
+      "updatedAt": "2026-12-14",
+      "lastVerified": "2026-12-14",
+      "category": "音乐声音",
+      "categories": [
+        "音乐声音"
+      ],
+      "summary": "Runway 官方收录成片，方便从标题出发讨论原作声音与工具加工的区别。",
+      "play": "Runway 官方收录成片，方便从标题出发讨论原作声音与工具加工的区别。",
+      "reproduce": "保留自己的试朗读，让对比只改变停顿；儿童作品须经老师管理。",
+      "education": "说出哪处停顿让听者听清意思。",
+      "tools": [
+        "AIFF 已发表作品，原页面是参考。"
+      ],
+      "uses": [
+        "作品对照",
+        "创作灵感"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是产品年龄许可或课程成效。",
+      "difficulty": "入门：先试一个动作或页面",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://watch.runwayml.com/original-voice",
+          "label": "原作者入口／原作展示"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue011/idea-011-voice.svg",
+        "sourceUrl": "https://watch.runwayml.com/original-voice",
+        "sourcePage": "https://watch.runwayml.com/original-voice",
+        "credit": "本刊原创图卡；不是原作截图",
+        "alt": "Original Voice：先留下自己的说话声音",
+        "rightsStatus": "编辑图卡，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "不模仿被识别的声音，不上传儿童录音，未试教。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实已完成作品、公开示范或教学材料",
+      "tested": false
+    },
+    {
+      "id": "idea-011-rabbits",
+      "title": "I want 1000 rabbits：重复三次，每次改一点",
+      "author": "Shan He",
+      "firstIssue": "011",
+      "relatedIssues": [
+        "011"
+      ],
+      "date": "AIFF 2023 档案",
+      "originalDate": "AIFF 2023 档案",
+      "dateNote": "以作者或机构日期为准；老作品按背景标记。",
+      "firstSeen": "2026-12-14",
+      "updatedAt": "2026-12-14",
+      "lastVerified": "2026-12-14",
+      "category": "故事视频",
+      "categories": [
+        "故事视频"
+      ],
+      "summary": "作者完成影片在官方档案有成品；设计练习聚焦重复与变奏。",
+      "play": "作者完成影片在官方档案有成品；设计练习聚焦重复与变奏。",
+      "reproduce": "画原创三只小动物，保留同一动作只改一个位置。",
+      "education": "请同伴找出反复出现的元素，再说出变化。",
+      "tools": [
+        "Runway 官方成品资料。"
+      ],
+      "uses": [
+        "作品对照",
+        "创作灵感"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者",
+        "成人与继续教育"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是产品年龄许可或课程成效。",
+      "difficulty": "入门：先试一个动作或页面",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://watch.runwayml.com/i-want-1000-rabbits",
+          "label": "原作者入口／原作展示"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue011/idea-011-rabbits.svg",
+        "sourceUrl": "https://watch.runwayml.com/i-want-1000-rabbits",
+        "sourcePage": "https://watch.runwayml.com/i-want-1000-rabbits",
+        "credit": "本刊原创图卡；不是原作截图",
+        "alt": "I want 1000 rabbits：重复三次，每次改一点",
+        "rightsStatus": "编辑图卡，未复制原作素材。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "非教学研究，未核作品年龄与转载许可。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实已完成作品、公开示范或教学材料",
+      "tested": false
     }
   ],
   "schemaVersion": 2,
-  "asOf": "2026-12-07",
-  "editionNote": "第 010 期公开版",
+  "asOf": "2026-12-14",
+  "editionNote": "第 011 期公开版",
   "categoryOrder": [
     "图像设计",
     "故事视频",

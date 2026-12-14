@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "latestIssueId": "010",
-  "libraryAsOf": "2026-12-07",
+  "latestIssueId": "011",
+  "libraryAsOf": "2026-12-14",
   "issues": [
     {
       "id": "001",
@@ -72,6 +72,13 @@
       "date": "2026-12-07",
       "title": "先让人说理由，再让 AI 帮忙",
       "file": "issues/010.json"
+    },
+    {
+      "id": "011",
+      "number": 11,
+      "date": "2026-12-14",
+      "title": "让证据跟着作品走",
+      "file": "issues/011.json"
     }
   ]
 }

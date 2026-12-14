@@ -1,0 +1,552 @@
+{
+  "schemaVersion": 1,
+  "id": "011",
+  "number": 11,
+  "date": "2026-12-14",
+  "title": "让证据跟着作品走",
+  "window": {
+    "start": "2026-12-07",
+    "end": "2026-12-13"
+  },
+  "cutoff": "2026-12-14T09:00:00+08:00",
+  "revisionNote": "第 011 期公开版。",
+  "education": {
+    "items": [
+      {
+        "id": "e011-rct",
+        "title": "92 人随机试验：统计阅读助手改善理解",
+        "frontierCategory": "技术与研究",
+        "category": "技术与研究",
+        "date": "2026-12-12",
+        "eventDate": "",
+        "region": "国际研究",
+        "educationLevels": [
+          "高等教育"
+        ],
+        "stages": [
+          "高等教育"
+        ],
+        "scopeTags": [],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "大学英语学习者在八周异步统计课分为生成式 AI、主动对照与常规三组。AI 组阅读理解较好，研究未发现词汇习得减损；自报外在认知负荷下降是一个中介。",
+        "limits": "特定材料与学习者，不能外推到 K12；中介量表有自报局限。",
+        "application": "同一次阅读活动分别查理解证据和词汇迁移。",
+        "sources": [
+          {
+            "url": "https://link.springer.com/article/10.1007/s40692-026-00415-z",
+            "label": "一手来源"
+          }
+        ],
+        "evidenceLevel": "具有公开机构、原始论文或原始源码依据",
+        "freshness": "本期窗口",
+        "firstSeen": "2026-12-14",
+        "lastVerified": "2026-12-14"
+      },
+      {
+        "id": "e011-review",
+        "title": "一份高校生成式 AI 系统综述，先看证据来自哪",
+        "frontierCategory": "技术与研究",
+        "category": "技术与研究",
+        "date": "2026-12-08",
+        "eventDate": "",
+        "region": "国际研究",
+        "educationLevels": [
+          "高等教育"
+        ],
+        "stages": [
+          "高等教育"
+        ],
+        "scopeTags": [],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "综述按 PRISMA 纳入 2020 至 2026 年初的 20 项资料，既有实证，也有综述和政策类材料。",
+        "limits": "并非汇总 20 个同类随机试验；无需把结论当成一个可迁移效应量。",
+        "application": "先区别实测、政策与总结，再决定哪条可以指导教学。",
+        "sources": [
+          {
+            "url": "https://link.springer.com/article/10.1007/s44217-026-02555-x",
+            "label": "一手来源"
+          }
+        ],
+        "evidenceLevel": "具有公开机构、原始论文或原始源码依据",
+        "freshness": "本期窗口",
+        "firstSeen": "2026-12-14",
+        "lastVerified": "2026-12-14"
+      },
+      {
+        "id": "e011-pku",
+        "title": "北大工作坊：从可查证的资料做智能体纠错",
+        "frontierCategory": "教学实践",
+        "category": "教学实践",
+        "date": "2026-12-10",
+        "eventDate": "2026-12-04、12-08",
+        "region": "中国北京",
+        "educationLevels": [
+          "高等教育"
+        ],
+        "stages": [
+          "高等教育"
+        ],
+        "scopeTags": [],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "两场活动合计 47 名教师；公开案例包括让「循证迷宫」依知识检索纠错，也介绍环境系统的课程导入。",
+        "limits": "校方报道实践与出席数量，不是教学效果研究。",
+        "application": "拿一份公开短文做「有证据／没证据」小测。",
+        "sources": [
+          {
+            "url": "https://news.pku.edu.cn/info/7921/3346991.htm",
+            "label": "一手来源"
+          }
+        ],
+        "evidenceLevel": "具有公开机构、原始论文或原始源码依据",
+        "freshness": "本期窗口",
+        "firstSeen": "2026-12-14",
+        "lastVerified": "2026-12-14"
+      },
+      {
+        "id": "e011-moe",
+        "title": "教育部披露中小学教师 AI 教学报告、学科指南和案例",
+        "frontierCategory": "政策与评价",
+        "category": "政策与评价",
+        "date": "2026-12-10",
+        "eventDate": "2026-12-09",
+        "region": "中国",
+        "educationLevels": [
+          "小学教育",
+          "初中教育",
+          "高中阶段教育"
+        ],
+        "stages": [
+          "小学教育",
+          "初中教育",
+          "高中阶段教育"
+        ],
+        "scopeTags": [
+          "跨学段"
+        ],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "未来教师活动发布教师人工智能教学应用报告、学科教学参考指南和应用案例；区别于学生 AI 素养框架。",
+        "limits": "属发布与教师发展动态，不等于全国采用和学生学习增益。",
+        "application": "先按学科找一项能由教师观察的任务。",
+        "sources": [
+          {
+            "url": "https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/202612/t20261210_1461971.html",
+            "label": "一手来源"
+          }
+        ],
+        "evidenceLevel": "具有公开机构、原始论文或原始源码依据",
+        "freshness": "本期窗口",
+        "firstSeen": "2026-12-14",
+        "lastVerified": "2026-12-14"
+      },
+      {
+        "id": "e011-tju",
+        "title": "天津大学公开学段贯通资源与全英文项目课",
+        "frontierCategory": "教学实践",
+        "category": "教学实践",
+        "date": "2026-12-10",
+        "eventDate": "",
+        "region": "中国天津",
+        "educationLevels": [
+          "小学教育",
+          "初中教育",
+          "高中阶段教育",
+          "高等教育"
+        ],
+        "stages": [
+          "小学教育",
+          "初中教育",
+          "高中阶段教育",
+          "高等教育"
+        ],
+        "scopeTags": [
+          "跨学段"
+        ],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "校方称两项资源已上线 Global AI Education：跨学段科创与科研服务，以及 12 个主题的《智能电网与人工智能》。",
+        "limits": "上线与使用成效是两件事；年龄和准入以平台实际说明为准。",
+        "application": "观察项目的开放材料和各学段交接点。",
+        "sources": [
+          {
+            "url": "https://news.tju.edu.cn/info/1013/624759.htm",
+            "label": "一手来源"
+          }
+        ],
+        "evidenceLevel": "具有公开机构、原始论文或原始源码依据",
+        "freshness": "本期窗口",
+        "firstSeen": "2026-12-14",
+        "lastVerified": "2026-12-14"
+      },
+      {
+        "id": "e011-unesco",
+        "title": "UNESCO 2030 后教育咨询议程列入 AI 与数字转型",
+        "frontierCategory": "政策与评价",
+        "category": "政策与评价",
+        "date": "2026-12-11",
+        "eventDate": "2026-12-14（公布日程）",
+        "region": "国际",
+        "educationLevels": [],
+        "stages": [],
+        "scopeTags": [
+          "未限定"
+        ],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "12 月 11 日更新的咨询页把人类能动性、公平和问责纳入讨论；AI 专题列于 12 月 14 日。",
+        "limits": "是议程与征询，并非新约束或已经通过的政策。",
+        "application": "把公平、问责和退出方式写进校内试点的同一页。",
+        "sources": [
+          {
+            "url": "https://www.unesco.org/sdg4education2030/en/articles/education-beyond-2030-foresight-thematic-consultations",
+            "label": "一手来源"
+          }
+        ],
+        "evidenceLevel": "具有公开机构、原始论文或原始源码依据",
+        "freshness": "本期窗口",
+        "firstSeen": "2026-12-14",
+        "lastVerified": "2026-12-14"
+      },
+      {
+        "id": "e011-upc",
+        "title": "巴塞罗那土木学院扩展生成式 AI 师资培训",
+        "frontierCategory": "教学实践",
+        "category": "教学实践",
+        "date": "2026-12-11",
+        "eventDate": "",
+        "region": "西班牙",
+        "educationLevels": [
+          "高等教育"
+        ],
+        "stages": [
+          "高等教育"
+        ],
+        "scopeTags": [],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "UPC 学院发布教师学习如何把生成式 AI 整合进教学的校内经验。",
+        "limits": "课程活动不是学生效果或课程认证；不推断使用范围。",
+        "application": "教师先练习核查输出，再决定哪些任务适合给学生。",
+        "sources": [
+          {
+            "url": "https://camins.upc.edu/en/news/barcelona-school-of-civil-engineering-advances-faculty-training-to-integrate-generative-artificial-intelligence-into-teaching",
+            "label": "一手来源"
+          }
+        ],
+        "evidenceLevel": "具有公开机构、原始论文或原始源码依据",
+        "freshness": "本期窗口",
+        "firstSeen": "2026-12-14",
+        "lastVerified": "2026-12-14"
+      },
+      {
+        "id": "e011-game",
+        "title": "点亮小镇：模拟器说「通关」，不代表没有熔断",
+        "frontierCategory": "技术与研究",
+        "category": "技术与研究",
+        "date": "2026-12-06",
+        "eventDate": "",
+        "region": "公开研究演示",
+        "educationLevels": [],
+        "stages": [],
+        "scopeTags": [
+          "未限定"
+        ],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "固定脚本重放下，规则层返回通关、65 次点亮观测、2 次保险丝熔断。研究组同时公开游戏与工具包。",
+        "limits": "规则函数已复核，浏览器未完成试玩；不把可恢复机制指成缺陷，不用于真实电路。",
+        "application": "把「通关」和「熔断次数」并列，学生选择实际证据。",
+        "sources": [
+          {
+            "url": "https://github.com/HKUDS/Game-Anything/blob/5583153eb942ab2e9d895acaa24a727dfe5f70c8/games/circuits/game/rules.js",
+            "label": "一手来源"
+          }
+        ],
+        "evidenceLevel": "具有公开机构、原始论文或原始源码依据",
+        "freshness": "窗口外·新收背景",
+        "firstSeen": "2026-12-14",
+        "lastVerified": "2026-12-14"
+      }
+    ],
+    "summaries": [
+      {
+        "title": "新工具上线，不如先问证据够不够",
+        "summary": "北大工作坊用可核资料纠错；虚拟电路「通关」也不等于「从未熔断」。本期把核验动作落到具体材料。",
+        "target": "e011-pku"
+      },
+      {
+        "title": "高校统计阅读试验：理解受益，词汇没有显著受损",
+        "summary": "92 人随机分组、8 周；留意阅读环境和人群，不把结果外推到低幼课堂。",
+        "target": "e011-rct"
+      },
+      {
+        "title": "深圳：把教学作品的选择过程讲出来",
+        "summary": "罗湖大创客节用 PPT 与演示同时说明模型、素材和用途；福田项目公示价格但不等于交付。",
+        "target": "sz011-luohu",
+        "page": "shenzhen"
+      },
+      {
+        "title": "从纯生成收费，走到可交付的成品",
+        "summary": "ColorCraft、CutConvert 与停卖新积分的 PicToLines 放在一起：同是 AI 工具，现金流信号不同。",
+        "target": "business-cases",
+        "page": "industry"
+      }
+    ]
+  },
+  "publicFigures": [
+    {
+      "id": "p011-britto",
+      "name": "Pia Rebello Britto",
+      "role": "联合国儿童基金会教育及青少年发展全球负责人，曾负责 UNICEF 全球儿童早期发展工作",
+      "platform": "已举行·主办方公开讲话全文",
+      "date": "2026-12-09",
+      "event_date": "",
+      "title": "让教师参与设计、测试和调整 AI，而不只使用成品",
+      "summary": "UNICEF 在安曼开场讲话中，她主张让教师参与 AI 从开发、测试到调整的全程，关注人际关系、偏远地区可达性及长期负担。她举出与埃塞俄比亚、加纳和吉尔吉斯斯坦教师及校长共设工具的做法，不是节时或成效测量。",
+      "why": "关注这项工作如何被其他教师或研究者复核，而不把参与转为结果。",
+      "fact_vs_opinion": "机构公开披露、研究结果或个人判断，按条目分别标注。",
+      "caveat": "以机构原文的发言、研究或议程为限；不推断课堂效果、实际规模或未公开发言。",
+      "freshness": "本期窗口",
+      "verification": "个人原话、署名或官方日程",
+      "source_url": "https://www.unicef.org/digitaleducation/stories/unicef-global-webinar-teacher-agency-age-ai",
+      "sources": [
+        {
+          "url": "https://www.unicef.org/digitaleducation/stories/unicef-global-webinar-teacher-agency-age-ai",
+          "label": "一手来源"
+        }
+      ]
+    },
+    {
+      "id": "p011-yarger",
+      "name": "Austin Yarger",
+      "role": "美国密歇根大学工程学院电气工程与计算机科学讲师，教授游戏开发与扩展现实等课程",
+      "platform": "大学媒体原访谈",
+      "date": "2026-12-11",
+      "event_date": "",
+      "title": "课程里的 AI 要帮助长知识，而不能替代知识",
+      "summary": "密歇根大学 Online Teaching 刊登的采访中，Yarger 说，他会向学生示范 AI 怎样加快和改善学习，但要明确 AI 的使用应增进知识而非替代学生理解。这是受访教师主张，不是课程政策效果研究。",
+      "why": "关注这项工作如何被其他教师或研究者复核，而不把参与转为结果。",
+      "fact_vs_opinion": "机构公开披露、研究结果或个人判断，按条目分别标注。",
+      "caveat": "以机构原文的发言、研究或议程为限；不推断课堂效果、实际规模或未公开发言。",
+      "freshness": "本期窗口",
+      "verification": "个人原话、署名或官方日程",
+      "source_url": "https://onlineteaching.umich.edu/articles/why-ai-policies-for-your-courses-are-important-and-how-to-create-one/",
+      "sources": [
+        {
+          "url": "https://onlineteaching.umich.edu/articles/why-ai-policies-for-your-courses-are-important-and-how-to-create-one/",
+          "label": "一手来源"
+        }
+      ]
+    },
+    {
+      "id": "p011-you",
+      "name": "尤小立",
+      "role": "苏州大学政治与公共管理学院教授，研究近现代中国思想与学术史",
+      "platform": "署名评论",
+      "date": "2026-12-08",
+      "event_date": "",
+      "title": "在 AI 丰富知识入口之后，仍须教学生筛选和判断",
+      "summary": "他在《中国科学报》讨论 AI 与师生之间的知识关系，认为学生自主选学不等于可以绕开基础知识及教师引导，运用知识有赖于判断与筛选。该文是个人高教观点，不是实证结果或政策。",
+      "why": "关注这项工作如何被其他教师或研究者复核，而不把参与转为结果。",
+      "fact_vs_opinion": "机构公开披露、研究结果或个人判断，按条目分别标注。",
+      "caveat": "以机构原文的发言、研究或议程为限；不推断课堂效果、实际规模或未公开发言。",
+      "freshness": "本期窗口",
+      "verification": "个人原话、署名或官方日程",
+      "source_url": "https://news.sciencenet.cn/htmlnews/2026/12/576000.shtm",
+      "sources": [
+        {
+          "url": "https://news.sciencenet.cn/htmlnews/2026/12/576000.shtm",
+          "label": "一手来源"
+        }
+      ]
+    },
+    {
+      "id": "p011-cai",
+      "name": "蔡辉森",
+      "role": "福建省福州第一中学党委书记，曾任该校及莆田一中校长",
+      "platform": "与胡科共同署名的评论",
+      "date": "2026-12-08",
+      "event_date": "",
+      "title": "AI 学伴不替学生提出假设，独立能力测验时应退场",
+      "summary": "《中国教育报》署名文章区分可让 AI 减轻的整理性工作，与应由学生完成的推理、论证和独立表达。举例：科学探究可让 AI 整理测量数据，但不替学生提出全部假设或解释；用离开工具后能否独立完成同类任务来检视。属作者倡议，非已测成效。",
+      "why": "关注这项工作如何被其他教师或研究者复核，而不把参与转为结果。",
+      "fact_vs_opinion": "机构公开披露、研究结果或个人判断，按条目分别标注。",
+      "caveat": "以机构原文的发言、研究或议程为限；不推断课堂效果、实际规模或未公开发言。",
+      "freshness": "本期窗口",
+      "verification": "个人原话、署名或官方日程",
+      "source_url": "https://paper.jyb.cn/zgjyb/html/2026-12/08/content_144743_20084631.htm",
+      "sources": [
+        {
+          "url": "https://paper.jyb.cn/zgjyb/html/2026-12/08/content_144743_20084631.htm",
+          "label": "一手来源"
+        }
+      ]
+    },
+    {
+      "id": "p011-borup",
+      "name": "Jered Borup",
+      "role": "乔治梅森大学教育与人类发展学院教授，研究在线、混合式教学与支持",
+      "platform": "主办方标记已举行·仅核议程；美东日期，北京 12 月 11 日",
+      "date": "2026-12-10",
+      "event_date": "",
+      "title": "教师培养何时、由谁决定教 AI：美国教师教育论坛案例",
+      "summary": "Education Week 论坛把他列为“教师培养面临重大 AI 挑战”讨论嘉宾，议程聚焦师范教育的 AI 教学权限、师资与课程如何落地，并将研讨与教师教育者问卷相连。仅核活动与议程，未把议程概括引为他的个人结论。",
+      "why": "关注这项工作如何被其他教师或研究者复核，而不把参与转为结果。",
+      "fact_vs_opinion": "机构公开披露、研究结果或个人判断，按条目分别标注。",
+      "caveat": "以机构原文的发言、研究或议程为限；不推断课堂效果、实际规模或未公开发言。",
+      "freshness": "本期窗口",
+      "verification": "个人原话、署名或官方日程",
+      "source_url": "https://www.edweek.org/events/k-12-essentials-forum/preparing-teachers-for-an-ai-heavy-world",
+      "sources": [
+        {
+          "url": "https://www.edweek.org/events/k-12-essentials-forum/preparing-teachers-for-an-ai-heavy-world",
+          "label": "一手来源"
+        }
+      ]
+    },
+    {
+      "id": "p011-rubinstein",
+      "name": "Michael Rubinstein",
+      "role": "滑铁卢大学纯数学教授，研究 L 函数、数论及计算数学",
+      "platform": "技术与研究",
+      "date": "2026-12-12",
+      "event_date": "",
+      "title": "把 AI 数学证明拆成可重复的核验步骤",
+      "summary": "他在个人学术页报告独立复核 OpenAI 的扩展黎曼假设 Lean 形式化包：编译、核心复核及多种检验通过；同时强调还要读形式命题，判断它与拟证明的数学命题一致。不是对 145 页论文的逐页同行评审，也不代表克雷奖状态更新。",
+      "why": "可把形式验证和验证题意的分工作为 AI 科学素养案例。",
+      "fact_vs_opinion": "机构公开披露、研究结果或个人判断，按条目分别标注。",
+      "caveat": "以机构原文的发言、研究或议程为限；不推断课堂效果、实际规模或未公开发言。",
+      "freshness": "本期窗口",
+      "verification": "个人原话、署名或官方日程",
+      "source_url": "https://www.math.uwaterloo.ca/~mrubinst/openai_erh/",
+      "sources": [
+        {
+          "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_erh/",
+          "label": "一手来源"
+        }
+      ]
+    },
+    {
+      "id": "p011-alessio",
+      "name": "Bea Alessio",
+      "role": "Google DeepMind 生成式设计集团产品经理；西北大学工程设计创新硕士校友",
+      "platform": "行业观点",
+      "date": "2026-12-08",
+      "event_date": "",
+      "title": "生成图能不能只改一个细节而不重做全页",
+      "summary": "她与 Nicole Segaran 署名介绍 Nano Banana 3：模型支持指定物件局部编辑、透明背景和多轮保留角色一致性。属厂商发布，产品间可用性有差别，课堂尚未验证。",
+      "why": "适合比较绘本课同一页只改单动作与整页重生的返工差异。",
+      "fact_vs_opinion": "机构公开披露、研究结果或个人判断，按条目分别标注。",
+      "caveat": "以机构原文的发言、研究或议程为限；不推断课堂效果、实际规模或未公开发言。",
+      "freshness": "本期窗口",
+      "verification": "个人原话、署名或官方日程",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "label": "一手来源"
+        }
+      ]
+    },
+    {
+      "id": "p011-wilmers",
+      "name": "Nathan Wilmers",
+      "role": "MIT Sloan Erwin H. Schell 管理学教授，研究工作组织与收入不平等",
+      "platform": "技术与研究",
+      "date": "2026-12-07",
+      "event_date": "",
+      "title": "给研究者两个月 AI 编程权限，开题更多但论文没更多",
+      "summary": "其与 Thomas Lyttelton、Maxim Massenkoff 联署的随机研究，将 400 名此前未使用编程型代理的定量社科研究者分配到两个月 Claude Code 免费权限组。六个月后该组启动的实证研究多 14%，但未提交或发布更多论文，自动质量评分未优于对照；非学生样本，不能外推课堂效果。",
+      "why": "可借用‘起步’和‘完成’两指标，避免只用任务开始次数衡量辅助工具价值。",
+      "fact_vs_opinion": "机构公开披露、研究结果或个人判断，按条目分别标注。",
+      "caveat": "以机构原文的发言、研究或议程为限；不推断课堂效果、实际规模或未公开发言。",
+      "freshness": "本期窗口",
+      "verification": "个人原话、署名或官方日程",
+      "source_url": "https://www.anthropic.com/research/social-science-rct",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/research/social-science-rct",
+          "label": "一手来源"
+        }
+      ]
+    },
+    {
+      "id": "p011-mesa",
+      "name": "Joaquín Mesa",
+      "role": "西班牙语文和文学教师，Educaptic 教学技术博客作者",
+      "platform": "教学实践",
+      "date": "2026-12-09",
+      "event_date": "",
+      "title": "做一个只追问、不代写的论证写作流程",
+      "summary": "他发布一款六步论证写作工作坊，目标是高中和成人远程学习者完成约 200–250 词。网页本身不调用 AI；它帮学生组织提示词，另链 Gemini 辅导，让模型用问题引导而不直接写稿。作者明确披露应用和文章均有 AI 参与。尚无教学成效证明。",
+      "why": "能看到把 AI 限在‘提出问题’的具体教学约束；不能把网页当作独立评分器。",
+      "fact_vs_opinion": "机构公开披露、研究结果或个人判断，按条目分别标注。",
+      "caveat": "以机构原文的发言、研究或议程为限；不推断课堂效果、实际规模或未公开发言。",
+      "freshness": "本期窗口",
+      "verification": "个人原话、署名或官方日程",
+      "source_url": "https://educaptic.wordpress.com/2026/12/09/aplicacion-para-aprender-a-escribir-textos-argumentativos/",
+      "sources": [
+        {
+          "url": "https://educaptic.wordpress.com/2026/12/09/aplicacion-para-aprender-a-escribir-textos-argumentativos/",
+          "label": "一手来源"
+        }
+      ]
+    },
+    {
+      "id": "p011-deharo",
+      "name": "Juan José de Haro",
+      "role": "西班牙中学教师、巴塞罗那自治大学生物学博士，研究教学技术",
+      "platform": "教学实践",
+      "date": "2026-12-07",
+      "event_date": "",
+      "title": "给可缩放时间线增加视频标记；不把史料判断交给模型",
+      "summary": "其署名作品 Cronografía 的 Dec7 版本日志增加了时间线事件的视频提示等。它支持手录或粘贴 AI 生成的日期＋事实＋链接草稿，老师核源；时间线可装在链接或离线包内。首版是 Dec1，不能写成 Dec7 新上线。",
+      "why": "课程可用学生自己查清同一事件日期和图片出处，再做可转赠可离线的时间线。",
+      "fact_vs_opinion": "机构公开披露、研究结果或个人判断，按条目分别标注。",
+      "caveat": "以机构原文的发言、研究或议程为限；不推断课堂效果、实际规模或未公开发言。",
+      "freshness": "本期窗口",
+      "verification": "个人原话、署名或官方日程",
+      "source_url": "https://github.com/cronografia/cronografia.github.io/blob/main/CHANGELOG.md",
+      "sources": [
+        {
+          "url": "https://github.com/cronografia/cronografia.github.io/blob/main/CHANGELOG.md",
+          "label": "一手来源"
+        }
+      ]
+    }
+  ],
+  "newIdeaIds": [
+    "vibe-011-poetry",
+    "vibe-011-ramen",
+    "vibe-011-arrivals",
+    "vibe-011-shift",
+    "vibe-011-latepost",
+    "vibe-011-inn",
+    "vibe-011-archive",
+    "vibe-011-eco",
+    "vibe-011-fidget",
+    "vibe-011-purr",
+    "idea-011-grandma",
+    "idea-011-tree",
+    "idea-011-dearmom",
+    "idea-011-sun",
+    "idea-011-explore",
+    "idea-011-balloons",
+    "idea-011-flowers",
+    "idea-011-grocery",
+    "idea-011-voice",
+    "idea-011-rabbits"
+  ],
+  "creativeSnapshots": []
+}

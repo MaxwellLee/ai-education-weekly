@@ -745,6 +745,79 @@
           ]
         }
       ]
+    },
+    "011": {
+      "experiments": [
+        {
+          "id": "t011-circuit",
+          "title": "通关不等于没有熔断",
+          "audience": "初中科学教师",
+          "estimatedMinutes": "5–8 分钟（编辑估计）",
+          "steps": "给出一张写着通关、但记录有两次保险丝熔断的虚拟记录卡。学生先决定能否写「整晚没有熔断」，再圈出支持自己判断的一栏。",
+          "verificationGoal": "是否会用直接指标，而不是更显眼的结果标签。",
+          "sourceIds": [
+            "e011-game"
+          ],
+          "status": "编辑建议，未实测"
+        },
+        {
+          "id": "t011-agent",
+          "title": "让知识助手承认材料里没有答案",
+          "audience": "教师教研组",
+          "estimatedMinutes": "10–15 分钟（编辑估计）",
+          "steps": "用一份公开短文构建三道问题：能从文中回答、文中矛盾、文中没说。不给工具任何学生信息；也可在纸上模拟。",
+          "verificationGoal": "看回答会不会引用可定位的证据，或者明确停在「资料不足」。",
+          "sourceIds": [
+            "e011-pku"
+          ],
+          "status": "编辑建议，未实测"
+        },
+        {
+          "id": "t011-reading",
+          "title": "把词汇和理解分开评估",
+          "audience": "高校阅读课或教研人员",
+          "estimatedMinutes": "15–20 分钟（编辑估计）",
+          "steps": "同一小段内容分别记理解题理由与词汇迁移；工具组保留自己的第一稿，工具只解释卡住的一个术语。",
+          "verificationGoal": "检查「觉得容易」是否真的伴随独立解释；不把一次演练当成试验。",
+          "sourceIds": [
+            "e011-rct"
+          ],
+          "status": "编辑建议，未实测"
+        }
+      ],
+      "changes": {
+        "baselineIssue": "010",
+        "baselineDate": "2026-12-07",
+        "status": "compared",
+        "items": [
+          {
+            "title": "中小学 AI 素养与教师参考",
+            "previous": "第 010 期记录学生 AI 素养框架和学段梯度。",
+            "current": "教育部 12 月 10 日消息另记录 12 月 9 日教师侧发布的报告、学科参考指南与案例；不是旧框架改版。",
+            "changeType": "补充证据 · 对象从学生延伸到教师",
+            "sourceDate": "2026-12-10",
+            "sources": [
+              {
+                "url": "https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/202612/t20261210_1461971.html",
+                "label": "一手来源"
+              }
+            ],
+            "firstIssue": "010",
+            "firstItemId": "e010-moe",
+            "previousIssue": "010",
+            "previousItemId": "e010-moe"
+          }
+        ]
+      },
+      "revisionLog": [
+        {
+          "date": "2026-12-14",
+          "version": "011-public-1",
+          "type": "第 011 期公开版",
+          "summary": "保留前 10 期历史快照，发布第 011 期及新增的 20 个创意。"
+        }
+      ],
+      "factCorrections": []
     }
   }
 }

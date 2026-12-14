@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-14",
+  "publicationStatus": "public-edition",
+  "items": [
+    {
+      "id": "p011-britto",
+      "name": "Pia Rebello Britto",
+      "identity": "联合国儿童基金会教育及青少年发展全球负责人，曾负责 UNICEF 全球儿童早期发展工作",
+      "bio": [
+        "联合国儿童基金会教育及青少年发展全球负责人，曾负责 UNICEF 全球儿童早期发展工作。"
+      ],
+      "contributions": [
+        {
+          "title": "可追溯代表工作",
+          "text": "担任《柳叶刀》Nurturing care: promoting early childhood development 首位作者（2016 在线发表），论述跨部门支持家庭与照护者。适合跟踪教师参与设计及儿童发展标准如何进入 AI 项目。",
+          "source": {
+            "title": "代表工作依据",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/27717615/"
+          }
+        }
+      ],
+      "followReason": "关注这项工作如何被其他教师或研究者复核，而不把参与转为结果。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-14",
+      "profileSources": [
+        {
+          "title": "机构或作者背景",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27717615/"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://blogs.worldbank.org/en/team/p/pia-rebello-britto",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Pia Rebello Britto的人物照片",
+        "rightsStatus": "暂缺可核对并嵌入的真实头像，不以外链替代。",
+        "missingReason": "暂缺头像。",
+        "publicReuseCleared": false
+      }
+    },
+    {
+      "id": "p011-yarger",
+      "name": "Austin Yarger",
+      "identity": "美国密歇根大学工程学院电气工程与计算机科学讲师，教授游戏开发与扩展现实等课程",
+      "bio": [
+        "美国密歇根大学工程学院电气工程与计算机科学讲师，教授游戏开发与扩展现实等课程。"
+      ],
+      "contributions": [
+        {
+          "title": "可追溯代表工作",
+          "text": "教授 EECS 494 游戏开发导论；创建 Michigan Game Studios Database。适合跟踪开发类课程怎样既用新工具又保留学生应掌握的基础能力。",
+          "source": {
+            "title": "代表工作依据",
+            "url": "https://ayarger.engin.umich.edu/"
+          }
+        }
+      ],
+      "followReason": "关注这项工作如何被其他教师或研究者复核，而不把参与转为结果。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-14",
+      "profileSources": [
+        {
+          "title": "机构或作者背景",
+          "url": "https://ayarger.engin.umich.edu/"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://www.eecs494.com/contact_staff.html",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Austin Yarger的人物照片",
+        "rightsStatus": "暂缺可核对并嵌入的真实头像，不以外链替代。",
+        "missingReason": "暂缺头像。",
+        "publicReuseCleared": false
+      }
+    },
+    {
+      "id": "p011-you",
+      "name": "尤小立",
+      "identity": "苏州大学政治与公共管理学院教授，研究近现代中国思想与学术史",
+      "bio": [
+        "苏州大学政治与公共管理学院教授，研究近现代中国思想与学术史。"
+      ],
+      "contributions": [
+        {
+          "title": "可追溯代表工作",
+          "text": "著有《胡适之〈说儒〉内外：学术史和思想史的研究》（北京大学出版社，2018）。可作为 AI 课程中知识基础与自主学习边界的高校视角。",
+          "source": {
+            "title": "代表工作依据",
+            "url": "https://cir.nii.ac.jp/crid/1971993809762111756/holdings"
+          }
+        }
+      ],
+      "followReason": "关注这项工作如何被其他教师或研究者复核，而不把参与转为结果。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-14",
+      "profileSources": [
+        {
+          "title": "机构或作者背景",
+          "url": "https://cir.nii.ac.jp/crid/1971993809762111756/holdings"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://www.aisixiang.com/thinktank/youxiaoli.html",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "尤小立的人物照片",
+        "rightsStatus": "暂缺可核对并嵌入的真实头像，不以外链替代。",
+        "missingReason": "暂缺头像。",
+        "publicReuseCleared": false
+      }
+    },
+    {
+      "id": "p011-cai",
+      "name": "蔡辉森",
+      "identity": "福建省福州第一中学党委书记，曾任该校及莆田一中校长",
+      "bio": [
+        "福建省福州第一中学党委书记，曾任该校及莆田一中校长。"
+      ],
+      "contributions": [
+        {
+          "title": "可追溯代表工作",
+          "text": "2026 年 11 月在第六届中国基础教育论坛中学科创专题分论坛分享福州一中的创新人才培养实践，强调用 AI 放大探究而不替代思考。关注学校如何把 AI 退出写进试用和独立评价流程。",
+          "source": {
+            "title": "代表工作依据",
+            "url": "https://fzrd.gov.cn/zwgk/gzdt/rcyw/202611/t20261109_5391431.htm"
+          }
+        }
+      ],
+      "followReason": "关注这项工作如何被其他教师或研究者复核，而不把参与转为结果。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-14",
+      "profileSources": [
+        {
+          "title": "机构或作者背景",
+          "url": "https://fzrd.gov.cn/zwgk/gzdt/rcyw/202611/t20261109_5391431.htm"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://www.ntcssp.ecnu.edu.cn/00/fa/c32271a721146/page.htm",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "蔡辉森的人物照片",
+        "rightsStatus": "暂缺可核对并嵌入的真实头像，不以外链替代。",
+        "missingReason": "暂缺头像。",
+        "publicReuseCleared": false
+      }
+    },
+    {
+      "id": "p011-borup",
+      "name": "Jered Borup",
+      "identity": "乔治梅森大学教育与人类发展学院教授，研究在线、混合式教学与支持",
+      "bio": [
+        "乔治梅森大学教育与人类发展学院教授，研究在线、混合式教学与支持。"
+      ],
+      "contributions": [
+        {
+          "title": "可追溯代表工作",
+          "text": "共同设计 George Mason 的 AI in Teaching and Learning 研究生证书；参与编写开放《K-12 Blended Teaching》教材。适合跟踪线下教师如何形成系统的 AI 教学能力。",
+          "source": {
+            "title": "代表工作依据",
+            "url": "https://cehd.gmu.edu/people/faculty/jborup/"
+          }
+        }
+      ],
+      "followReason": "关注这项工作如何被其他教师或研究者复核，而不把参与转为结果。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-14",
+      "profileSources": [
+        {
+          "title": "机构或作者背景",
+          "url": "https://cehd.gmu.edu/people/faculty/jborup/"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://www.edweek.org/events/k-12-essentials-forum/preparing-teachers-for-an-ai-heavy-world",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Jered Borup的人物照片",
+        "rightsStatus": "暂缺可核对并嵌入的真实头像，不以外链替代。",
+        "missingReason": "暂缺头像。",
+        "publicReuseCleared": false
+      }
+    },
+    {
+      "id": "p011-rubinstein",
+      "name": "Michael Rubinstein",
+      "identity": "滑铁卢大学纯数学教授，研究 L 函数、数论及计算数学",
+      "bio": [
+        "滑铁卢大学纯数学教授，研究 L 函数、数论及计算数学。"
+      ],
+      "contributions": [
+        {
+          "title": "可追溯代表工作",
+          "text": "开发 SageMath 收录的 L 函数计算工具 lcalc；与 Kaiyu Wu 合作研究二次 Dirichlet L 函数矩及其渐近估计。",
+          "source": {
+            "title": "代表工作依据",
+            "url": "https://doc.sagemath.org/html/en/reference/lfunctions/sage/lfunctions/lcalc.html"
+          }
+        }
+      ],
+      "followReason": "可把形式验证和验证题意的分工作为 AI 科学素养案例。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-14",
+      "profileSources": [
+        {
+          "title": "机构或作者背景",
+          "url": "https://uwaterloo.ca/pure-mathematics-number-theory/about/people/mrubinst"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://www.ias.edu/scholars/michael-rubinstein",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Michael Rubinstein的人物照片",
+        "rightsStatus": "暂缺可核对并嵌入的真实头像，不以外链替代。",
+        "missingReason": "暂缺头像。",
+        "publicReuseCleared": false
+      }
+    },
+    {
+      "id": "p011-alessio",
+      "name": "Bea Alessio",
+      "identity": "Google DeepMind 生成式设计集团产品经理；西北大学工程设计创新硕士校友",
+      "bio": [
+        "Google DeepMind 生成式设计集团产品经理；西北大学工程设计创新硕士校友。"
+      ],
+      "contributions": [
+        {
+          "title": "可追溯代表工作",
+          "text": "此前共同发布 Nano Banana 2 开发指南，其中 Window Seat 示例把地点与实时天气变成可视窗口；也署名 Nano Banana Pro 提示词指南。",
+          "source": {
+            "title": "代表工作依据",
+            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-nano-banana-2/"
+          }
+        }
+      ],
+      "followReason": "适合比较绘本课同一页只改单动作与整页重生的返工差异。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-14",
+      "profileSources": [
+        {
+          "title": "机构或作者背景",
+          "url": "https://design.northwestern.edu/engineering-design-innovation/inside-our-program/stories/2026/deep-impact-with-deepmind.html"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://design.northwestern.edu/engineering-design-innovation/inside-our-program/stories/2026/deep-impact-with-deepmind.html",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Bea Alessio的人物照片",
+        "rightsStatus": "暂缺可核对并嵌入的真实头像，不以外链替代。",
+        "missingReason": "暂缺头像。",
+        "publicReuseCleared": false
+      }
+    },
+    {
+      "id": "p011-wilmers",
+      "name": "Nathan Wilmers",
+      "identity": "MIT Sloan Erwin H. Schell 管理学教授，研究工作组织与收入不平等",
+      "bio": [
+        "MIT Sloan Erwin H. Schell 管理学教授，研究工作组织与收入不平等。"
+      ],
+      "contributions": [
+        {
+          "title": "可追溯代表工作",
+          "text": "共同发表该研究的先期采用调查；与 Clem Aeppli 合著《Rapid wage growth at the bottom has offset rising US inequality》。",
+          "source": {
+            "title": "代表工作依据",
+            "url": "https://www.anthropic.com/research/coding-agents-social-sciences"
+          }
+        }
+      ],
+      "followReason": "可借用‘起步’和‘完成’两指标，避免只用任务开始次数衡量辅助工具价值。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-14",
+      "profileSources": [
+        {
+          "title": "机构或作者背景",
+          "url": "https://mitsloan.mit.edu/faculty/directory/nathan-wilmers"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://mitsloan.mit.edu/faculty/directory/nathan-wilmers",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Nathan Wilmers的人物照片",
+        "rightsStatus": "暂缺可核对并嵌入的真实头像，不以外链替代。",
+        "missingReason": "暂缺头像。",
+        "publicReuseCleared": false
+      }
+    },
+    {
+      "id": "p011-mesa",
+      "name": "Joaquín Mesa",
+      "identity": "西班牙语文和文学教师，Educaptic 教学技术博客作者",
+      "bio": [
+        "西班牙语文和文学教师，Educaptic 教学技术博客作者。"
+      ],
+      "contributions": [
+        {
+          "title": "可追溯代表工作",
+          "text": "他还发布了按西班牙 LOMLOE 课程编写的高二阶段数字语文教材，作者标注 CC BY-NC-SA 4.0。",
+          "source": {
+            "title": "代表工作依据",
+            "url": "https://educaptic.wordpress.com/2026/10/11/publicacion-del-libro-2o-de-bachillerato/"
+          }
+        }
+      ],
+      "followReason": "能看到把 AI 限在‘提出问题’的具体教学约束；不能把网页当作独立评分器。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-14",
+      "profileSources": [
+        {
+          "title": "机构或作者背景",
+          "url": "https://educaptic.wordpress.com/2015/01/17/autobiografia-metodologica/"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://github.com/jmesa65",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Joaquín Mesa的人物照片",
+        "rightsStatus": "暂缺可核对并嵌入的真实头像，不以外链替代。",
+        "missingReason": "暂缺头像。",
+        "publicReuseCleared": false
+      }
+    },
+    {
+      "id": "p011-deharo",
+      "name": "Juan José de Haro",
+      "identity": "西班牙中学教师、巴塞罗那自治大学生物学博士，研究教学技术",
+      "bio": [
+        "西班牙中学教师、巴塞罗那自治大学生物学博士，研究教学技术。"
+      ],
+      "contributions": [
+        {
+          "title": "可追溯代表工作",
+          "text": "编制生成式 AI 融入框架 MIAE；著有《Redes sociales para la educación》。",
+          "source": {
+            "title": "代表工作依据",
+            "url": "https://jjdeharo.github.io/miae/v2.1/es/"
+          }
+        }
+      ],
+      "followReason": "课程可用学生自己查清同一事件日期和图片出处，再做可转赠可离线的时间线。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-14",
+      "profileSources": [
+        {
+          "title": "机构或作者背景",
+          "url": "https://orcid.org/0000-0002-8064-5583"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://aulaintercultural.org/quien-es-quien-en-interculturalidad/juan-jose-de-haro/",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Juan José de Haro的人物照片",
+        "rightsStatus": "暂缺可核对并嵌入的真实头像，不以外链替代。",
+        "missingReason": "暂缺头像。",
+        "publicReuseCleared": false
+      }
+    }
+  ]
+}

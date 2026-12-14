@@ -1,0 +1,74 @@
+[
+  {
+    "title": "ColorCraft：为可印刷成品付费",
+    "kind": "美国 · 独立开发者自报 1 人 · Stripe 数据",
+    "customer": "有意制作涂色书的创作者；替代是自己生成、排版、核对印刷尺寸。",
+    "mechanism": "官方入口卖可印刷书文件、匹配封面；标价 US$12/月 40 页或 US$24 解锁一本，获客转化未披露。",
+    "evidence": "2026-12-13 03:45 UTC 平台 30 天 US$5,140、累计 US$12,543、MRR US$5,033，231 个活跃订阅；10 月 US$1,845、11 月 US$4,011。",
+    "cost": "图像生成、导出和售后有成本；未核净利、银行回款，不能据此预测用户图书销量。",
+    "sources": [
+      {
+        "url": "https://trustmrr.com/startup/colorcraft.md",
+        "label": "一手来源"
+      },
+      {
+        "url": "https://colorcraft.ai/pricing",
+        "label": "相关依据"
+      }
+    ]
+  },
+  {
+    "title": "PicToLines：过去成交不能当现在能卖",
+    "kind": "欧洲产品 · Stripe 连接 · 反例",
+    "customer": "曾为个性涂色图及印刷成书需求服务；替代是自己线稿化或印刷。",
+    "mechanism": "原做 AI 照片线稿和成书；官方登录注明停止销售新积分，旧积分于 10 月 1 日到期。",
+    "evidence": "2026-12-13 03:19 UTC 累计 US$7,117；近 30 天与 90 天均 US$0；无活跃订阅。",
+    "cost": "已停的新旧渠道不等同全面停业；未核退款、净利、余额结算，旧营销页不代表现价。",
+    "sources": [
+      {
+        "url": "https://trustmrr.com/startup/pictolines-com.md",
+        "label": "一手来源"
+      },
+      {
+        "url": "https://app.pictolines.com/en/auth/login/",
+        "label": "相关依据"
+      }
+    ]
+  },
+  {
+    "title": "CutConvert：把下一位剪辑师能用的文件交出去",
+    "kind": "独立产品 · 供给方自报一人 · Stripe 连接",
+    "customer": "接收不同剪辑工程、字幕与媒体材料的内容团队；替代是人工重建。",
+    "mechanism": "工程转换与字幕交付；官网单次 US$2 简单文件、US$5 项目、US$9 CapCut 项目，带字幕视频 US$5。获客渠道各自占比未知。",
+    "evidence": "2026-12-13 18:06 UTC 近 30 天 US$473（下降 51.5%）、累计 US$1,744、MRR US$268；17 活跃订阅。",
+    "cost": "格式维护与字幕质量可能增加人工；未核具体功能营收、成本、回款与本地需求。",
+    "sources": [
+      {
+        "url": "https://trustmrr.com/startup/cut-convert.md",
+        "label": "一手来源"
+      },
+      {
+        "url": "https://cutconvert.com/billing",
+        "label": "相关依据"
+      }
+    ]
+  },
+  {
+    "title": "Speak Silq：按使用场景与方言变体组织内容",
+    "kind": "海外 · 联合创办团队 · Stripe 与 RevenueCat",
+    "customer": "想在日常家庭场景使用遗产语言的人；替代是视频、家庭练习或一般语言应用。",
+    "mechanism": "付费重点是持续练习和具体使用场景，不只是语音生成；各渠道转化及单语种付费未公开。",
+    "evidence": "2026-12-13 21:33 UTC 近 30 天约 US$21.5k、累计 US$221,122、MRR US$16,594，1,422 活跃订阅；非单人。",
+    "cost": "语言编辑、音频核验、支持均有成本；不是净利、到账或方言中国在本地的付费证据。",
+    "sources": [
+      {
+        "url": "https://trustmrr.com/startup/speak-silq.md",
+        "label": "一手来源"
+      },
+      {
+        "url": "https://speaksilq.com/",
+        "label": "相关依据"
+      }
+    ]
+  }
+]

@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "issueId": "011",
+  "verifiedAt": "2026-12-14",
+  "coverageNote": "本期以深圳市及有公开一手证据的四个区为主。公告、实际活动、结项和教育效果分开。",
+  "items": [
+    {
+      "id": "sz011-teacher",
+      "districts": [
+        "深圳市"
+      ],
+      "publishedDate": "2026-12-11",
+      "eventDate": "2026-12-22 10:00 截止",
+      "stage": "教师继续教育",
+      "type": "公开采购公告",
+      "organizations": "深圳市教育局",
+      "peopleCompanies": "公告未指定供应商",
+      "title": "深圳发布教师数字能力素养继续教育采购",
+      "summary": "预算上限 19.8 万元含税，至少 30 门课程、99 学时（每学时 45 分钟），涉及通识、学科应用和数字化转型并要求课程永久授权。",
+      "relevance": "关心教师内容采购时，重点看版权、学时和验收，而不是只看总价。",
+      "limits": "预算是上限，不是成交，不按单课均摊；是否符合条件需看原文。",
+      "sources": [
+        {
+          "url": "https://szeb.sz.gov.cn/home/xxgk/flzy/gggs/content/post_13109358.html",
+          "label": "一手来源"
+        }
+      ],
+      "freshness": "current",
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "sz011-luohu",
+      "districts": [
+        "罗湖区"
+      ],
+      "publishedDate": "2026-12-08",
+      "eventDate": "2026-12-06",
+      "stage": "区级活动覆盖幼儿园至中小学；具体主赛未标适龄",
+      "type": "区级活动回顾",
+      "organizations": "罗湖区教育局、区科技和工业信息化局等",
+      "peopleCompanies": "梅园实验学校",
+      "title": "罗湖大创客节：学生展示成品，也讲模型、素材和用途",
+      "summary": "全届 30 项、主会场 11 项线下；AIGC 选手用 PPT 和视频说明模型选型、素材创作与应用情境。幼儿专场另于 11 月 8 日。",
+      "relevance": "让孩子保留前后两稿，讲为什么换一个地方；幼小阶段由老师操作 AI。",
+      "limits": "不把赛事成果当课程成效，不声称全部作品可试玩。",
+      "sources": [
+        {
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_13103559.html",
+          "label": "一手来源"
+        }
+      ],
+      "freshness": "current",
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "sz011-baoan",
+      "districts": [
+        "宝安区"
+      ],
+      "publishedDate": "2026-12-07",
+      "eventDate": "2026-12-05",
+      "stage": "青少年科技创新",
+      "type": "区级活动回顾",
+      "organizations": "宝安区教育相关机构",
+      "peopleCompanies": "校队和学生项目",
+      "title": "宝安科学教育嘉年华用「一校一摊」展示不同项目",
+      "summary": "报道称有仿生蝴蝶、吹泡泡机器人及把遥控虚拟机器人改为自主识别或捡拾的项目。",
+      "relevance": "展示记录改动前后的行为，不只留一份综合演示。",
+      "limits": "各是不同项目，不能说所有项目采用 AI；活动规模不等于成效。",
+      "sources": [
+        {
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_13101465.html",
+          "label": "一手来源"
+        }
+      ],
+      "freshness": "current",
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "sz011-futian",
+      "districts": [
+        "福田区"
+      ],
+      "publishedDate": "2026-12-08",
+      "eventDate": "2026-12-08 公示",
+      "stage": "高中学校项目",
+      "type": "学校采购结果",
+      "organizations": "香港中文大学（深圳）附属明德高级中学",
+      "peopleCompanies": "北京清北道远信息科技有限公司",
+      "title": "福田高中公示 AI 个性化学习项目中标",
+      "summary": "中标人民币 640,100 元，公告预算 640,500 元，品牌、规格、数量与单价详见投标文件。",
+      "relevance": "可作具体学校项目的采购信号，与单体课程和模板试单分开。",
+      "limits": "中标非回款，不代表成效或在售机会，未核合同履行。",
+      "sources": [
+        {
+          "url": "https://mdsy.szftedu.cn/xwgk/tzgg/202612/t20261208_183557.html",
+          "label": "一手来源"
+        }
+      ],
+      "freshness": "current",
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "sz011-longgang",
+      "districts": [
+        "龙岗区"
+      ],
+      "publishedDate": "2026-12-11",
+      "eventDate": "2026-12-11 回顾",
+      "stage": "中小学",
+      "type": "教育部门转载报道",
+      "organizations": "龙岗区教育局",
+      "peopleCompanies": "凤凰山小学、信德学校、麓城外国语小学",
+      "title": "龙岗中小学人形机器人足球赛记录学生备赛",
+      "summary": "区教育局报道大湾区首届中小学人形机器人足球赛龙岗站，凤凰山小学与信德学校联队夺冠，麓城外国语小学获亚军。",
+      "relevance": "看学生是否能说明一次策略修改及其依据，而非只记录排名。",
+      "limits": "赛事报道不证明 AI 栈、实际训练时长或学习增益。",
+      "sources": [
+        {
+          "url": "https://www.lg.gov.cn/bmzz/jyj/xxgk/qt/gzdt/content/post_13109543.html",
+          "label": "一手来源"
+        }
+      ],
+      "freshness": "current",
+      "lastVerified": "2026-12-14"
+    }
+  ]
+}
