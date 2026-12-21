@@ -1,0 +1,367 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-21",
+  "publicationStatus": "public-edition",
+  "items": [
+    {
+      "id": "p012-campos",
+      "name": "Christopher Campos",
+      "identity": "芝加哥大学 Booth 商学院研究者、BFI 论文共同作者",
+      "bio": [
+        "芝加哥大学 Booth 商学院研究者、BFI 论文共同作者。"
+      ],
+      "contributions": [
+        {
+          "title": "已核代表工作",
+          "text": "与合作者将采购记录连接学校层面成绩，并讨论课堂差异化。",
+          "source": {
+            "title": "出处",
+            "url": "https://bfi.uchicago.edu/working-papers/the-effects-of-teacher-facing-generative-ai-national-k-12-evidence/"
+          }
+        }
+      ],
+      "followReason": "适合追踪准实验、教育采购与教学机制怎样互证。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-21",
+      "profileSources": [
+        {
+          "title": "身份与动态依据",
+          "url": "https://bfi.uchicago.edu/working-papers/the-effects-of-teacher-facing-generative-ai-national-k-12-evidence/"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://bfi.uchicago.edu/working-papers/the-effects-of-teacher-facing-generative-ai-national-k-12-evidence/",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Christopher Campos：暂缺头像",
+        "rightsStatus": "未取得可嵌入的核验头像；不使用热链或仿制头像。",
+        "missingReason": "暂缺头像。"
+      }
+    },
+    {
+      "id": "p012-lyu",
+      "name": "Wenhan Lyu",
+      "identity": "William & Mary 研究者、论文第一作者",
+      "bio": [
+        "William & Mary 研究者、论文第一作者。"
+      ],
+      "contributions": [
+        {
+          "title": "已核代表工作",
+          "text": "以商业学习模式比较课程作业、考试及学生反馈。",
+          "source": {
+            "title": "出处",
+            "url": "https://arxiv.org/html/2612.22620v1"
+          }
+        }
+      ],
+      "followReason": "关注学生何时在训练中受益却不能独立迁移。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-21",
+      "profileSources": [
+        {
+          "title": "身份与动态依据",
+          "url": "https://arxiv.org/html/2612.22620v1"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://arxiv.org/html/2612.22620v1",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Wenhan Lyu：暂缺头像",
+        "rightsStatus": "未取得可嵌入的核验头像；不使用热链或仿制头像。",
+        "missingReason": "暂缺头像。"
+      }
+    },
+    {
+      "id": "p012-lili",
+      "name": "Lili Zhang",
+      "identity": "Frontiers 论文通讯作者，刊页署名 Xuefeng Primary School of Suzhou City",
+      "bio": [
+        "Frontiers 论文通讯作者，刊页署名 Xuefeng Primary School of Suzhou City。"
+      ],
+      "contributions": [
+        {
+          "title": "已核代表工作",
+          "text": "将 59 份合格报告按结果与研究设计分类。",
+          "source": {
+            "title": "出处",
+            "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2027057/abstract"
+          }
+        }
+      ],
+      "followReason": "用综述的证据空白来检查课程评价，而不是挑最亮眼的自报结果。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-21",
+      "profileSources": [
+        {
+          "title": "身份与动态依据",
+          "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2027057/abstract"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2027057/abstract",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Lili Zhang：暂缺头像",
+        "rightsStatus": "未取得可嵌入的核验头像；不使用热链或仿制头像。",
+        "missingReason": "暂缺头像。"
+      }
+    },
+    {
+      "id": "p012-mira",
+      "name": "Mira Lane",
+      "identity": "Google 技术与社会副总裁",
+      "bio": [
+        "Google 技术与社会副总裁。"
+      ],
+      "contributions": [
+        {
+          "title": "已核代表工作",
+          "text": "与 Google Arts & Culture 负责人共同发布创意工作案例回顾。",
+          "source": {
+            "title": "出处",
+            "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+          }
+        }
+      ],
+      "followReason": "看产品能否保留创作者的主动选择，而不只报工具覆盖。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-21",
+      "profileSources": [
+        {
+          "title": "身份与动态依据",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Mira Lane：暂缺头像",
+        "rightsStatus": "未取得可嵌入的核验头像；不使用热链或仿制头像。",
+        "missingReason": "暂缺头像。"
+      }
+    },
+    {
+      "id": "p012-kirk",
+      "name": "Kirk Gulezian",
+      "identity": "OpenAI Education & Government 团队成员",
+      "bio": [
+        "OpenAI Education & Government 团队成员。"
+      ],
+      "contributions": [
+        {
+          "title": "已核代表工作",
+          "text": "参与 ChatGPT for Teachers 102 教师职业学习资源。",
+          "source": {
+            "title": "出处",
+            "url": "https://academy.openai.com/public/clubs/k-12-education-aacga/videos/webinar-replay-chatgpt-for-teachers-102-2026-12-14"
+          }
+        }
+      ],
+      "followReason": "区分示范任务、学校实际使用与效果。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-21",
+      "profileSources": [
+        {
+          "title": "身份与动态依据",
+          "url": "https://academy.openai.com/public/clubs/k-12-education-aacga/videos/webinar-replay-chatgpt-for-teachers-102-2026-12-14"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://academy.openai.com/public/clubs/k-12-education-aacga/videos/webinar-replay-chatgpt-for-teachers-102-2026-12-14",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Kirk Gulezian：暂缺头像",
+        "rightsStatus": "未取得可嵌入的核验头像；不使用热链或仿制头像。",
+        "missingReason": "暂缺头像。"
+      }
+    },
+    {
+      "id": "p012-rub",
+      "name": "Michael Rubinstein",
+      "identity": "滑铁卢大学数学研究者、阅读导引组织者",
+      "bio": [
+        "滑铁卢大学数学研究者、阅读导引组织者。"
+      ],
+      "contributions": [
+        {
+          "title": "已核代表工作",
+          "text": "分别公开数学阅读导引与固定版本的验证记录。",
+          "source": {
+            "title": "出处",
+            "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_erh/"
+          }
+        }
+      ],
+      "followReason": "适合看复杂材料如何区分解释、检查、正式认可。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-21",
+      "profileSources": [
+        {
+          "title": "身份与动态依据",
+          "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_erh/"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://www.math.uwaterloo.ca/~mrubinst/openai_erh/",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Michael Rubinstein：暂缺头像",
+        "rightsStatus": "未取得可嵌入的核验头像；不使用热链或仿制头像。",
+        "missingReason": "暂缺头像。"
+      }
+    },
+    {
+      "id": "p012-he",
+      "name": "何红",
+      "identity": "深圳市宝民小学课堂案例主讲教师",
+      "bio": [
+        "深圳市宝民小学课堂案例主讲教师。"
+      ],
+      "contributions": [
+        {
+          "title": "已核代表工作",
+          "text": "在五年级实践中把现实需求与常识作为评图条件。",
+          "source": {
+            "title": "出处",
+            "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_13118026.html"
+          }
+        }
+      ],
+      "followReason": "适合对照高年级课堂能否用可检验约束代替只看画面。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-21",
+      "profileSources": [
+        {
+          "title": "身份与动态依据",
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_13118026.html"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_13118026.html",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "何红：暂缺头像",
+        "rightsStatus": "未取得可嵌入的核验头像；不使用热链或仿制头像。",
+        "missingReason": "暂缺头像。"
+      }
+    },
+    {
+      "id": "p012-zhang",
+      "name": "张文玲",
+      "identity": "深圳市仙桐实验小学语文教师",
+      "bio": [
+        "深圳市仙桐实验小学语文教师。"
+      ],
+      "contributions": [
+        {
+          "title": "已核代表工作",
+          "text": "分享到仙桐杯教研会的课文与 AI 插图对照。",
+          "source": {
+            "title": "出处",
+            "url": "https://szlh.edu.cn/news/128947-128-863297"
+          }
+        }
+      ],
+      "followReason": "看语文阅读能否把学生的反驳落回课文细节。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-21",
+      "profileSources": [
+        {
+          "title": "身份与动态依据",
+          "url": "https://szlh.edu.cn/news/128947-128-863297"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://szlh.edu.cn/news/128947-128-863297",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "张文玲：暂缺头像",
+        "rightsStatus": "未取得可嵌入的核验头像；不使用热链或仿制头像。",
+        "missingReason": "暂缺头像。"
+      }
+    },
+    {
+      "id": "p012-wang",
+      "name": "王智慧",
+      "identity": "深圳市南山区珠光小学校长、书记（现场报道身份）",
+      "bio": [
+        "深圳市南山区珠光小学校长、书记（现场报道身份）。"
+      ],
+      "contributions": [
+        {
+          "title": "已核代表工作",
+          "text": "珠光小学项目化、跨学科课程实践及学校过程记录。",
+          "source": {
+            "title": "出处",
+            "url": "https://m.sohu.com/a/1116781006_161795"
+          }
+        }
+      ],
+      "followReason": "观察作品总量之外有没有可被复核的个体过程。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-21",
+      "profileSources": [
+        {
+          "title": "身份与动态依据",
+          "url": "https://m.sohu.com/a/1116781006_161795"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://m.sohu.com/a/1116781006_161795",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "王智慧：暂缺头像",
+        "rightsStatus": "未取得可嵌入的核验头像；不使用热链或仿制头像。",
+        "missingReason": "暂缺头像。"
+      }
+    },
+    {
+      "id": "p012-wu",
+      "name": "吴炜恒",
+      "identity": "广州 AI迪生创始人、创客会刊署名展商",
+      "bio": [
+        "广州 AI迪生创始人、创客会刊署名展商。"
+      ],
+      "contributions": [
+        {
+          "title": "已核代表工作",
+          "text": "开发 AI 脑洞板及教学平台和课程，团队另有五位一线教师。",
+          "source": {
+            "title": "出处",
+            "url": "https://files.seeedstudio.com/wiki/wiki-platform/Maker-Faire-Shenzhen-2026_CN.pdf#page=76"
+          }
+        }
+      ],
+      "followReason": "能看到内容、硬件与落地岗位的分工，不把开发一人误作运营一人。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-21",
+      "profileSources": [
+        {
+          "title": "身份与动态依据",
+          "url": "https://files.seeedstudio.com/wiki/wiki-platform/Maker-Faire-Shenzhen-2026_CN.pdf#page=76"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://files.seeedstudio.com/wiki/wiki-platform/Maker-Faire-Shenzhen-2026_CN.pdf#page=76",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "吴炜恒：暂缺头像",
+        "rightsStatus": "未取得可嵌入的核验头像；不使用热链或仿制头像。",
+        "missingReason": "暂缺头像。"
+      }
+    }
+  ]
+}

@@ -77,6 +77,10 @@ for p in profiles['items']:
 print(f'PASS: {len(profiles["items"])} person profiles, {portrait_count} source-backed portraits, {len(profiles["items"])-portrait_count} explicit photo placeholders; dates and sources separated from issue updates.')
 
 editorials=load(ROOT/'data/editorial.json')['issues']
+for supplement in sorted((ROOT/'data').glob('editorial-*.json')):
+ additions=load(supplement)['issues']
+ assert not (editorials.keys() & additions.keys()), ('Duplicate editorial issue', supplement.name)
+ editorials.update(additions)
 assert set(editorials)==issue_ids
 all_issues={i['id']:load(ROOT/'data'/i['file']) for i in issues}
 for iid,e in editorials.items():

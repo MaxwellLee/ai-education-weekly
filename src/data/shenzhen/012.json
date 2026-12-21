@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "issueId": "012",
+  "verifiedAt": "2026-12-21",
+  "coverageNote": "深圳市及四区，媒体和学校自述与采购结果分列；历史展会不重复计算。",
+  "items": [
+    {
+      "id": "sz012-bao",
+      "districts": [
+        "宝安区"
+      ],
+      "publishedDate": "2026-12-18",
+      "eventDate": "12 月 17 日",
+      "stage": "小学五年级",
+      "type": "课堂现场报道",
+      "organizations": "宝民小学",
+      "peopleCompanies": "何红",
+      "title": "先问谁出行困难，再画未来车辆",
+      "summary": "学生从具体人的出行需求写提示词，按常识修订并讲作品。",
+      "relevance": "请同伴独立检查两个可量化限制：宽度和承载。",
+      "limits": "未核学生作品、设备比例或效果。",
+      "sources": [
+        {
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_13118026.html",
+          "label": "原始来源"
+        }
+      ],
+      "freshness": "current",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "sz012-room",
+      "districts": [
+        "深圳市"
+      ],
+      "publishedDate": "2026-12-17",
+      "eventDate": "报道写近期，不同校各有时段",
+      "stage": "初中、高中",
+      "type": "媒体走访·政府转载",
+      "organizations": "第七高中／深圳外国语学校初中部／龙岗文理学校",
+      "peopleCompanies": "学校人员；码隆仅与文理学校相关",
+      "title": "自习室有三种入口，不能混作一种教学",
+      "summary": "七高给高一、二 40 分钟自选时段；另外选高三 50 人试点。深外初中午间及课后可预约。",
+      "relevance": "先让学生写自己试过的一步，只要一个提示，再把难处交老师。",
+      "limits": "未测成绩因果、付费学校数；厂商称覆盖 30+ 不是成交。",
+      "sources": [
+        {
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/tpxw/content/post_13115581.html",
+          "label": "原始来源"
+        }
+      ],
+      "freshness": "current",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "sz012-luo",
+      "districts": [
+        "罗湖区"
+      ],
+      "publishedDate": "2026-12-16",
+      "eventDate": "12 月 12 日",
+      "stage": "儿童，报道未标年龄",
+      "type": "公益活动报道",
+      "organizations": "绿景社区、海丽达教育集团",
+      "peopleCompanies": "组织方",
+      "title": "AI 画昆虫之后，孩子亲手做纸瓢虫",
+      "summary": "18 名儿童参加；用 AI 构思、用纸做模型并解释。",
+      "relevance": "先查昆虫六足的位置，再讲哪一处是想象。",
+      "limits": "不是已测学习增益或课程销售。",
+      "sources": [
+        {
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_13114552.html",
+          "label": "原始来源"
+        }
+      ],
+      "freshness": "current",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "sz012-futian",
+      "districts": [
+        "福田区"
+      ],
+      "publishedDate": "2026-12-15",
+      "eventDate": "12 月 12–13 日",
+      "stage": "亲子及市民",
+      "type": "政府活动回顾",
+      "organizations": "福田相关公共文化活动",
+      "peopleCompanies": "活动主办方",
+      "title": "AI 只提供角色参考，最后靠手工定格",
+      "summary": "五场免费活动合计 90 位市民；先看设定图，再捏黏土、逐帧拍摄。",
+      "relevance": "把孩子负责的造型和相机负责的运动分栏。",
+      "limits": "90 不是儿童数，未核公开影片或实际放映。",
+      "sources": [
+        {
+          "url": "https://www.szft.gov.cn/ftxx/xwdt/bmgzdt/content/post_13112736.html",
+          "label": "原始来源"
+        }
+      ],
+      "freshness": "current",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "sz012-nanshan",
+      "districts": [
+        "南山区"
+      ],
+      "publishedDate": "2026-12-18",
+      "eventDate": "12 月 5 日论坛；项目为累积案例",
+      "stage": "小学",
+      "type": "媒体现场及校方陈述",
+      "organizations": "珠光小学",
+      "peopleCompanies": "王智慧",
+      "title": "用自然笔记和模拟招标串联跨学科作业",
+      "summary": "作品库累计三万余份；另有向家长发 AI 周画像的做法。",
+      "relevance": "评审看一个孩子的手稿、修改和理由，而不只看总量。",
+      "limits": "不是三万件 AI 作品，也不代表付费或学习效应。",
+      "sources": [
+        {
+          "url": "https://m.sohu.com/a/1116781006_161795",
+          "label": "原始来源"
+        }
+      ],
+      "freshness": "current",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "sz012-award",
+      "districts": [
+        "南山区"
+      ],
+      "publishedDate": "2026-12-16",
+      "eventDate": "12 月 16 日公示",
+      "stage": "中学",
+      "type": "中标公示",
+      "organizations": "南头中学",
+      "peopleCompanies": "深圳市罗湖区新智源教育培训中心有限公司",
+      "title": "社团课程采购结束，最高报价中标",
+      "summary": "项目 SZCTP20263037；三家中标方报价最高，公示金额 ¥602,200。",
+      "relevance": "旧的投标线索应下架，不再购标。",
+      "limits": "主要标的栏写成幼儿食材配送，不能据此推定细目；签约、回款未核。",
+      "sources": [
+        {
+          "url": "https://www.szns.gov.cn/bsfw/ztfw/jypx/tzgg28/zbzbgg/content/post_13113404.html",
+          "label": "原始来源"
+        }
+      ],
+      "freshness": "current",
+      "lastVerified": "2026-12-21"
+    }
+  ]
+}

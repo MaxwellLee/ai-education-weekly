@@ -1,5 +1,5 @@
 {
-  "cutoff": "2026-12-14T09:00:00+08:00",
+  "cutoff": "2026-12-21T09:00:00+08:00",
   "title": "有趣实用AI创意精选",
   "editorialNote": "独立维护课堂创意与 Vibe Coding 创意；本期与旧库去重。",
   "imageRightsNote": "每项图片保留来源、署名及权利状态；未确认公开复用许可不表示已获转载授权。",
@@ -14215,10 +14215,1252 @@
       "reproductionStatus": "编辑整理，未实测。",
       "evidenceType": "真实已完成作品、公开示范或教学材料",
       "tested": false
+    },
+    {
+      "id": "vibe-012-firework",
+      "title": "Firework Letters：这一笔变成下一关的蓝线",
+      "author": "light4gamer",
+      "firstIssue": "012",
+      "relatedIssues": [
+        "012"
+      ],
+      "date": "2026-12-15",
+      "originalDate": "2026-12-15",
+      "dateNote": "作者发布、更新或档案日期，以标注为准。",
+      "firstSeen": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "用前轮成功线条构造下一轮；浏览器本地音画。",
+      "play": "用前轮成功线条构造下一轮；浏览器本地音画。",
+      "reproduce": "用三点和一笔试玩，下一关复用上一条线。",
+      "education": "先看真实成品方法，再做小规模原创迁移；请同伴解释一个结果。",
+      "tools": [
+        "Codex GPT‑6.3 Astra 参与代码、文本、画与声音；运行不调模型。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "迁移为编辑建议；不把作者适龄或课堂效果当已核事实。",
+      "difficulty": "入门：复现一个机制，不复刻素材",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://light4gamer.itch.io/firework-letters",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue012/vibe-012-firework.svg",
+        "sourceUrl": "https://light4gamer.itch.io/firework-letters",
+        "sourcePage": "https://light4gamer.itch.io/firework-letters",
+        "credit": "本刊原创图卡；原图在来源页",
+        "alt": "Firework Letters：这一笔变成下一关的蓝线",
+        "rightsStatus": "不复制原作素材；原作公开复用许可未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "来源可追溯；编辑未独立试玩、播放或完成手机验证。未核原作公开复用许可。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品、演示及 AI 开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-012-rug",
+      "title": "Rug Rush：刷子还得自己推",
+      "author": "pwdking",
+      "firstIssue": "012",
+      "relatedIssues": [
+        "012"
+      ],
+      "date": "2026-12-15（作者讨论）",
+      "originalDate": "2026-12-15（作者讨论）",
+      "dateNote": "作者发布、更新或档案日期，以标注为准。",
+      "firstSeen": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "拖刷子洗地毯，手感依赖玩家最后操作。",
+      "play": "拖刷子洗地毯，手感依赖玩家最后操作。",
+      "reproduce": "一张原创图只留脏/净两层，比较刷过面积。",
+      "education": "先看真实成品方法，再做小规模原创迁移；请同伴解释一个结果。",
+      "tools": [
+        "作者披露生成式 AI 写代码，地毯图、声音与文案非生成式制作。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "迁移为编辑建议；不把作者适龄或课堂效果当已核事实。",
+      "difficulty": "入门：复现一个机制，不复刻素材",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://pwdking.itch.io/rug-rush",
+          "label": "原始来源"
+        },
+        {
+          "url": "https://v2ex.com/t/1264936",
+          "label": "补充依据"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue012/vibe-012-rug.svg",
+        "sourceUrl": "https://pwdking.itch.io/rug-rush",
+        "sourcePage": "https://pwdking.itch.io/rug-rush",
+        "credit": "本刊原创图卡；原图在来源页",
+        "alt": "Rug Rush：刷子还得自己推",
+        "rightsStatus": "不复制原作素材；原作公开复用许可未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "来源可追溯；编辑未独立试玩、播放或完成手机验证。未核原作公开复用许可。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品、演示及 AI 开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-012-street",
+      "title": "STREETSHARK：有限街区的竞价试玩",
+      "author": "Red Center Studio",
+      "firstIssue": "012",
+      "relatedIssues": [
+        "012"
+      ],
+      "date": "2026-12-13（作者分享）",
+      "originalDate": "2026-12-13（作者分享）",
+      "dateNote": "作者发布、更新或档案日期，以标注为准。",
+      "firstSeen": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "作者展示首个街区；12 月 11 日预告为脚本竞价，不是正常实录。",
+      "play": "作者展示首个街区；12 月 11 日预告为脚本竞价，不是正常实录。",
+      "reproduce": "纸上固定客户数，只改一家店的售价再比较结果。",
+      "education": "先看真实成品方法，再做小规模原创迁移；请同伴解释一个结果。",
+      "tools": [
+        "作者明确用 Claude Code，规则与渲染分离，运行调用未核。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "迁移为编辑建议；不把作者适龄或课堂效果当已核事实。",
+      "difficulty": "入门：复现一个机制，不复刻素材",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://redcenterstudio.com/blog/upcoming-city-builder-tycoon-game/",
+          "label": "原始来源"
+        },
+        {
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1yjr9ui/i_used_claude_code_to_build_a_cityblock_tycoon/",
+          "label": "补充依据"
+        },
+        {
+          "url": "https://streetshark.redcenterstudio.com/demo",
+          "label": "补充依据"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue012/vibe-012-street.svg",
+        "sourceUrl": "https://redcenterstudio.com/blog/upcoming-city-builder-tycoon-game/",
+        "sourcePage": "https://redcenterstudio.com/blog/upcoming-city-builder-tycoon-game/",
+        "credit": "本刊原创图卡；原图在来源页",
+        "alt": "STREETSHARK：有限街区的竞价试玩",
+        "rightsStatus": "不复制原作素材；原作公开复用许可未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "来源可追溯；编辑未独立试玩、播放或完成手机验证。未核原作公开复用许可。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品、演示及 AI 开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-012-ruck",
+      "title": "RÜCKBAU：废墟回收成第一班列车",
+      "author": "WR_N",
+      "firstIssue": "012",
+      "relatedIssues": [
+        "012"
+      ],
+      "date": "2026-12-16",
+      "originalDate": "2026-12-16",
+      "dateNote": "作者发布、更新或档案日期，以标注为准。",
+      "firstSeen": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "早期可玩样稿：拆解、分类和自动运输，以首列火车为终点。",
+      "play": "早期可玩样稿：拆解、分类和自动运输，以首列火车为终点。",
+      "reproduce": "从废料到车站只做三步，进度显示回收材料。",
+      "education": "先看真实成品方法，再做小规模原创迁移；请同伴解释一个结果。",
+      "tools": [
+        "Claude 写代码和大部分文字；其他披露见原作，不等于运行时对话。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "迁移为编辑建议；不把作者适龄或课堂效果当已核事实。",
+      "difficulty": "入门：复现一个机制，不复刻素材",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://wr-n.itch.io/rueckbau",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue012/vibe-012-ruck.svg",
+        "sourceUrl": "https://wr-n.itch.io/rueckbau",
+        "sourcePage": "https://wr-n.itch.io/rueckbau",
+        "credit": "本刊原创图卡；原图在来源页",
+        "alt": "RÜCKBAU：废墟回收成第一班列车",
+        "rightsStatus": "不复制原作素材；原作公开复用许可未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "来源可追溯；编辑未独立试玩、播放或完成手机验证。未核原作公开复用许可。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品、演示及 AI 开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-012-candle",
+      "title": "Candlewake Canals：用水路拼成通道",
+      "author": "Kelvarion",
+      "firstIssue": "012",
+      "relatedIssues": [
+        "012"
+      ],
+      "date": "2026-12-16（更新）",
+      "originalDate": "2026-12-16（更新）",
+      "dateNote": "作者发布、更新或档案日期，以标注为准。",
+      "firstSeen": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "公开每日水道模式及技术记录。",
+      "play": "公开每日水道模式及技术记录。",
+      "reproduce": "组织者用一个固定参数发同一张水路题，比两种路线。",
+      "education": "先看真实成品方法，再做小规模原创迁移；请同伴解释一个结果。",
+      "tools": [
+        "Claude 辅助代码；画与声音由代码生成，并非外部素材。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "迁移为编辑建议；不把作者适龄或课堂效果当已核事实。",
+      "difficulty": "入门：复现一个机制，不复刻素材",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://kelvarion.itch.io/candlewake-canals",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue012/vibe-012-candle.svg",
+        "sourceUrl": "https://kelvarion.itch.io/candlewake-canals",
+        "sourcePage": "https://kelvarion.itch.io/candlewake-canals",
+        "credit": "本刊原创图卡；原图在来源页",
+        "alt": "Candlewake Canals：用水路拼成通道",
+        "rightsStatus": "不复制原作素材；原作公开复用许可未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "来源可追溯；编辑未独立试玩、播放或完成手机验证。未核原作公开复用许可。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品、演示及 AI 开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-012-benth",
+      "title": "Benthlume：旋转棱镜让光点亮深海闸门",
+      "author": "GeoSyntax",
+      "firstIssue": "012",
+      "relatedIssues": [
+        "012"
+      ],
+      "date": "2026-12-18",
+      "originalDate": "2026-12-18",
+      "dateNote": "作者发布、更新或档案日期，以标注为准。",
+      "firstSeen": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "用 90° 旋转连续连通光束；十关为作者说明。",
+      "play": "用 90° 旋转连续连通光束；十关为作者说明。",
+      "reproduce": "只做四块转片，一条光路、一个重置。",
+      "education": "先看真实成品方法，再做小规模原创迁移；请同伴解释一个结果。",
+      "tools": [
+        "Claude 辅助代码、英文文本，Canvas2D 和 Web Audio 程序化生成音画。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "迁移为编辑建议；不把作者适龄或课堂效果当已核事实。",
+      "difficulty": "入门：复现一个机制，不复刻素材",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://geosyntax.itch.io/benthlume",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue012/vibe-012-benth.svg",
+        "sourceUrl": "https://geosyntax.itch.io/benthlume",
+        "sourcePage": "https://geosyntax.itch.io/benthlume",
+        "credit": "本刊原创图卡；原图在来源页",
+        "alt": "Benthlume：旋转棱镜让光点亮深海闸门",
+        "rightsStatus": "不复制原作素材；原作公开复用许可未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "来源可追溯；编辑未独立试玩、播放或完成手机验证。未核原作公开复用许可。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品、演示及 AI 开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-012-hush",
+      "title": "Hush：让影子连成通路",
+      "author": "HERA",
+      "firstIssue": "012",
+      "relatedIssues": [
+        "012"
+      ],
+      "date": "2026-12-17",
+      "originalDate": "2026-12-17",
+      "dateNote": "作者发布、更新或档案日期，以标注为准。",
+      "firstSeen": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "一个作品的三种模式：水波、影路、解线；只计一次。",
+      "play": "一个作品的三种模式：水波、影路、解线；只计一次。",
+      "reproduce": "只画一个会改变长度的影子，让孩子解释为什么能走过去。",
+      "education": "先看真实成品方法，再做小规模原创迁移；请同伴解释一个结果。",
+      "tools": [
+        "Unity；Claude 辅助代码，几何图形和声响由程序输出。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "迁移为编辑建议；不把作者适龄或课堂效果当已核事实。",
+      "difficulty": "入门：复现一个机制，不复刻素材",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://heraklessi.itch.io/durgun-su",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue012/vibe-012-hush.svg",
+        "sourceUrl": "https://heraklessi.itch.io/durgun-su",
+        "sourcePage": "https://heraklessi.itch.io/durgun-su",
+        "credit": "本刊原创图卡；原图在来源页",
+        "alt": "Hush：让影子连成通路",
+        "rightsStatus": "不复制原作素材；原作公开复用许可未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "来源可追溯；编辑未独立试玩、播放或完成手机验证。未核原作公开复用许可。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品、演示及 AI 开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-012-fixer",
+      "title": "Fixer-Upper：修房子也在改变角色",
+      "author": "saluca",
+      "firstIssue": "012",
+      "relatedIssues": [
+        "012"
+      ],
+      "date": "2026-12-19",
+      "originalDate": "2026-12-19",
+      "dateNote": "作者发布、更新或档案日期，以标注为准。",
+      "firstSeen": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "按蓝图放拼块，居民性格和故事随修法变化。默认脚本，另有可选实时模型对话。",
+      "play": "按蓝图放拼块，居民性格和故事随修法变化。默认脚本，另有可选实时模型对话。",
+      "reproduce": "先用两种固定台词回应两种摆法，不接真实模型。",
+      "education": "先看真实成品方法，再做小规模原创迁移；请同伴解释一个结果。",
+      "tools": [
+        "Claude Code 开发；TypeScript／Phaser 4／Vite；实时模型只是另设模式。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "迁移为编辑建议；不把作者适龄或课堂效果当已核事实。",
+      "difficulty": "入门：复现一个机制，不复刻素材",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://saluca.itch.io/fixer-upper",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue012/vibe-012-fixer.svg",
+        "sourceUrl": "https://saluca.itch.io/fixer-upper",
+        "sourcePage": "https://saluca.itch.io/fixer-upper",
+        "credit": "本刊原创图卡；原图在来源页",
+        "alt": "Fixer-Upper：修房子也在改变角色",
+        "rightsStatus": "不复制原作素材；原作公开复用许可未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "来源可追溯；编辑未独立试玩、播放或完成手机验证。未核原作公开复用许可。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品、演示及 AI 开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-012-kata",
+      "title": "Katabasis：程序合成声音的像素作品",
+      "author": "Ossuary",
+      "firstIssue": "012",
+      "relatedIssues": [
+        "012"
+      ],
+      "date": "2026-12-17（更新）",
+      "originalDate": "2026-12-17（更新）",
+      "dateNote": "作者发布、更新或档案日期，以标注为准。",
+      "firstSeen": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "作者页提供成品音画展示，作品气氛偏暗，不做低龄课堂推荐。",
+      "play": "作者页提供成品音画展示，作品气氛偏暗，不做低龄课堂推荐。",
+      "reproduce": "借鉴空间声音提示；只用三个原创图形与三种模拟音色。",
+      "education": "先看真实成品方法，再做小规模原创迁移；请同伴解释一个结果。",
+      "tools": [
+        "Claude 协助代码和浏览器声音；像素图有 AI 生成再人工清理。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "迁移为编辑建议；不把作者适龄或课堂效果当已核事实。",
+      "difficulty": "入门：复现一个机制，不复刻素材",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://ossuaryworks.itch.io/katabasis",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue012/vibe-012-kata.svg",
+        "sourceUrl": "https://ossuaryworks.itch.io/katabasis",
+        "sourcePage": "https://ossuaryworks.itch.io/katabasis",
+        "credit": "本刊原创图卡；原图在来源页",
+        "alt": "Katabasis：程序合成声音的像素作品",
+        "rightsStatus": "不复制原作素材；原作公开复用许可未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "来源可追溯；编辑未独立试玩、播放或完成手机验证。未核原作公开复用许可。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品、演示及 AI 开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-012-pluck",
+      "title": "Pluck ’Em：把打靶玩法变成随机变化",
+      "author": "Adam Prusinowski",
+      "firstIssue": "012",
+      "relatedIssues": [
+        "012"
+      ],
+      "date": "2026 影展档案 · 窗口外",
+      "originalDate": "2026 影展档案 · 窗口外",
+      "dateNote": "作者发布、更新或档案日期，以标注为准。",
+      "firstSeen": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "Runway 影展有成品演示；Duck Hunt 式游戏与 Roguelite 组合。",
+      "play": "Runway 影展有成品演示；Duck Hunt 式游戏与 Roguelite 组合。",
+      "reproduce": "只借鉴每轮一项变量，把题材改成接住掉落的纸星。",
+      "education": "先看真实成品方法，再做小规模原创迁移；请同伴解释一个结果。",
+      "tools": [
+        "影展说明代码、素材、音乐使用 AI；12 小时为作者披露。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "迁移为编辑建议；不把作者适龄或课堂效果当已核事实。",
+      "difficulty": "入门：复现一个机制，不复刻素材",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://aif.runwayml.com/screening-room/2026-gaming",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue012/vibe-012-pluck.svg",
+        "sourceUrl": "https://aif.runwayml.com/screening-room/2026-gaming",
+        "sourcePage": "https://aif.runwayml.com/screening-room/2026-gaming",
+        "credit": "本刊原创图卡；原图在来源页",
+        "alt": "Pluck ’Em：把打靶玩法变成随机变化",
+        "rightsStatus": "不复制原作素材；原作公开复用许可未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "来源可追溯；编辑未独立试玩、播放或完成手机验证。未核原作公开复用许可。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品、演示及 AI 开发披露",
+      "tested": false
+    },
+    {
+      "id": "idea-012-face",
+      "title": "A Face Only A Mother Could Love",
+      "author": "Robert Gaudette",
+      "firstIssue": "012",
+      "relatedIssues": [
+        "012"
+      ],
+      "date": "2026 影展",
+      "originalDate": "2026 影展",
+      "dateNote": "作者发布、更新或档案日期，以标注为准。",
+      "firstSeen": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "category": "故事视频",
+      "categories": [
+        "故事视频"
+      ],
+      "summary": "一段音乐在两人相遇的关键时刻改变氛围。",
+      "play": "一段音乐在两人相遇的关键时刻改变氛围。",
+      "reproduce": "给自画片段录安静版和一段原创音效版，让伙伴说转折。",
+      "education": "先看真实成品方法，再做小规模原创迁移；请同伴解释一个结果。",
+      "tools": [
+        "原作展映或学员作品页；制作采用何种模型以来源披露为准。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "迁移为编辑建议；不把作者适龄或课堂效果当已核事实。",
+      "difficulty": "入门：复现一个机制，不复刻素材",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://aif.runwayml.com/screening-room/2026-film-01",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue012/idea-012-face.svg",
+        "sourceUrl": "https://aif.runwayml.com/screening-room/2026-film-01",
+        "sourcePage": "https://aif.runwayml.com/screening-room/2026-film-01",
+        "credit": "本刊原创图卡；原图在来源页",
+        "alt": "A Face Only A Mother Could Love",
+        "rightsStatus": "不复制原作素材；原作公开复用许可未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "来源可追溯；编辑未独立试玩、播放或完成手机验证。未核原作公开复用许可。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "机构或作者展示的已完成作品",
+      "tested": false
+    },
+    {
+      "id": "idea-012-salomon",
+      "title": "Shaping New Futures",
+      "author": "UNVEIL®",
+      "firstIssue": "012",
+      "relatedIssues": [
+        "012"
+      ],
+      "date": "2026 影展",
+      "originalDate": "2026 影展",
+      "dateNote": "作者发布、更新或档案日期，以标注为准。",
+      "firstSeen": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "category": "故事视频",
+      "categories": [
+        "故事视频"
+      ],
+      "summary": "人物前行，环境在她身边不断构成。",
+      "play": "人物前行，环境在她身边不断构成。",
+      "reproduce": "用纸片只改变背景，把同一个角色位置保留作对照。",
+      "education": "先看真实成品方法，再做小规模原创迁移；请同伴解释一个结果。",
+      "tools": [
+        "原作展映或学员作品页；制作采用何种模型以来源披露为准。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "迁移为编辑建议；不把作者适龄或课堂效果当已核事实。",
+      "difficulty": "入门：复现一个机制，不复刻素材",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://aif.runwayml.com/screening-room/2026-advertising",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue012/idea-012-salomon.svg",
+        "sourceUrl": "https://aif.runwayml.com/screening-room/2026-advertising",
+        "sourcePage": "https://aif.runwayml.com/screening-room/2026-advertising",
+        "credit": "本刊原创图卡；原图在来源页",
+        "alt": "Shaping New Futures",
+        "rightsStatus": "不复制原作素材；原作公开复用许可未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "来源可追溯；编辑未独立试玩、播放或完成手机验证。未核原作公开复用许可。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "机构或作者展示的已完成作品",
+      "tested": false
+    },
+    {
+      "id": "idea-012-puma",
+      "title": "Puma: Memory Trace",
+      "author": "Dmytro Horeniuk",
+      "firstIssue": "012",
+      "relatedIssues": [
+        "012"
+      ],
+      "date": "2026 影展",
+      "originalDate": "2026 影展",
+      "dateNote": "作者发布、更新或档案日期，以标注为准。",
+      "firstSeen": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "category": "图像设计",
+      "categories": [
+        "图像设计"
+      ],
+      "summary": "实拍照片转换为破碎、重复和消退的记忆碎片。",
+      "play": "实拍照片转换为破碎、重复和消退的记忆碎片。",
+      "reproduce": "用自有照片演绎同一个符号三次，保留原图与变化图。",
+      "education": "先看真实成品方法，再做小规模原创迁移；请同伴解释一个结果。",
+      "tools": [
+        "原作展映或学员作品页；制作采用何种模型以来源披露为准。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "迁移为编辑建议；不把作者适龄或课堂效果当已核事实。",
+      "difficulty": "入门：复现一个机制，不复刻素材",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://aif.runwayml.com/screening-room/2026-fashion",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue012/idea-012-puma.svg",
+        "sourceUrl": "https://aif.runwayml.com/screening-room/2026-fashion",
+        "sourcePage": "https://aif.runwayml.com/screening-room/2026-fashion",
+        "credit": "本刊原创图卡；原图在来源页",
+        "alt": "Puma: Memory Trace",
+        "rightsStatus": "不复制原作素材；原作公开复用许可未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "来源可追溯；编辑未独立试玩、播放或完成手机验证。未核原作公开复用许可。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "机构或作者展示的已完成作品",
+      "tested": false
+    },
+    {
+      "id": "idea-012-nessuno",
+      "title": "NESSUNO：把一批画转成统一视觉",
+      "author": "Ricardo Villavicencio",
+      "firstIssue": "012",
+      "relatedIssues": [
+        "012"
+      ],
+      "date": "2026 影展",
+      "originalDate": "2026 影展",
+      "dateNote": "作者发布、更新或档案日期，以标注为准。",
+      "firstSeen": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "category": "图像设计",
+      "categories": [
+        "图像设计"
+      ],
+      "summary": "以实体画作的色彩和笔触为限量香水设计视觉体系。",
+      "play": "以实体画作的色彩和笔触为限量香水设计视觉体系。",
+      "reproduce": "从自画像或原创涂块抽取三色，给标签画两个版本。",
+      "education": "先看真实成品方法，再做小规模原创迁移；请同伴解释一个结果。",
+      "tools": [
+        "原作展映或学员作品页；制作采用何种模型以来源披露为准。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "迁移为编辑建议；不把作者适龄或课堂效果当已核事实。",
+      "difficulty": "入门：复现一个机制，不复刻素材",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://aif.runwayml.com/screening-room/2026-design",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue012/idea-012-nessuno.svg",
+        "sourceUrl": "https://aif.runwayml.com/screening-room/2026-design",
+        "sourcePage": "https://aif.runwayml.com/screening-room/2026-design",
+        "credit": "本刊原创图卡；原图在来源页",
+        "alt": "NESSUNO：把一批画转成统一视觉",
+        "rightsStatus": "不复制原作素材；原作公开复用许可未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "来源可追溯；编辑未独立试玩、播放或完成手机验证。未核原作公开复用许可。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "机构或作者展示的已完成作品",
+      "tested": false
+    },
+    {
+      "id": "idea-012-syn",
+      "title": "SYNAPTICON：信号转译成空间影像",
+      "author": "Albert Barqué-Duran",
+      "firstIssue": "012",
+      "relatedIssues": [
+        "012"
+      ],
+      "date": "2026 影展",
+      "originalDate": "2026 影展",
+      "dateNote": "作者发布、更新或档案日期，以标注为准。",
+      "firstSeen": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "category": "音乐声音",
+      "categories": [
+        "音乐声音"
+      ],
+      "summary": "作品演示把信号编码为文本、声音与图像，确切性能未评。",
+      "play": "作品演示把信号编码为文本、声音与图像，确切性能未评。",
+      "reproduce": "只用手写虚构信号和几何图形表演，不采集任何人的信号。",
+      "education": "先看真实成品方法，再做小规模原创迁移；请同伴解释一个结果。",
+      "tools": [
+        "原作展映或学员作品页；制作采用何种模型以来源披露为准。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "迁移为编辑建议；不把作者适龄或课堂效果当已核事实。",
+      "difficulty": "入门：复现一个机制，不复刻素材",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://aif.runwayml.com/screening-room/2026-new-media",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue012/idea-012-syn.svg",
+        "sourceUrl": "https://aif.runwayml.com/screening-room/2026-new-media",
+        "sourcePage": "https://aif.runwayml.com/screening-room/2026-new-media",
+        "credit": "本刊原创图卡；原图在来源页",
+        "alt": "SYNAPTICON：信号转译成空间影像",
+        "rightsStatus": "不复制原作素材；原作公开复用许可未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "来源可追溯；编辑未独立试玩、播放或完成手机验证。未核原作公开复用许可。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "机构或作者展示的已完成作品",
+      "tested": false
+    },
+    {
+      "id": "idea-012-glimmer",
+      "title": "Glimmer the Duck",
+      "author": "Story Sprout · 学员作品",
+      "firstIssue": "012",
+      "relatedIssues": [
+        "012"
+      ],
+      "date": "2026 夏季·确切日期未公开",
+      "originalDate": "2026 夏季·确切日期未公开",
+      "dateNote": "作者发布、更新或档案日期，以标注为准。",
+      "firstSeen": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "category": "故事视频",
+      "categories": [
+        "故事视频"
+      ],
+      "summary": "项目正式列出的学员绘本，有封面与 PDF 入口。",
+      "play": "项目正式列出的学员绘本，有封面与 PDF 入口。",
+      "reproduce": "让孩子拿自己的 A/B 小图指出保留的是哪个细节。",
+      "education": "先看真实成品方法，再做小规模原创迁移；请同伴解释一个结果。",
+      "tools": [
+        "原作展映或学员作品页；制作采用何种模型以来源披露为准。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "迁移为编辑建议；不把作者适龄或课堂效果当已核事实。",
+      "difficulty": "入门：复现一个机制，不复刻素材",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://story-sprout.org/stories/glimmer-the-duck/",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue012/idea-012-glimmer.svg",
+        "sourceUrl": "https://story-sprout.org/stories/glimmer-the-duck/",
+        "sourcePage": "https://story-sprout.org/stories/glimmer-the-duck/",
+        "credit": "本刊原创图卡；原图在来源页",
+        "alt": "Glimmer the Duck",
+        "rightsStatus": "不复制原作素材；原作公开复用许可未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "来源可追溯；编辑未独立试玩、播放或完成手机验证。未核原作公开复用许可。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "机构或作者展示的已完成作品",
+      "tested": false
+    },
+    {
+      "id": "idea-012-diamond",
+      "title": "Search for the Diamond",
+      "author": "Story Sprout · 学员作品",
+      "firstIssue": "012",
+      "relatedIssues": [
+        "012"
+      ],
+      "date": "2026 夏季·确切日期未公开",
+      "originalDate": "2026 夏季·确切日期未公开",
+      "dateNote": "作者发布、更新或档案日期，以标注为准。",
+      "firstSeen": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "category": "故事视频",
+      "categories": [
+        "故事视频"
+      ],
+      "summary": "同一工作坊四本中的另一部独立成书，非四项技术。",
+      "play": "同一工作坊四本中的另一部独立成书，非四项技术。",
+      "reproduce": "给虚构寻宝图留两条线索，让同伴只靠图观测证据。",
+      "education": "先看真实成品方法，再做小规模原创迁移；请同伴解释一个结果。",
+      "tools": [
+        "原作展映或学员作品页；制作采用何种模型以来源披露为准。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "迁移为编辑建议；不把作者适龄或课堂效果当已核事实。",
+      "difficulty": "入门：复现一个机制，不复刻素材",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://story-sprout.org/stories/search-for-the-diamond/",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue012/idea-012-diamond.svg",
+        "sourceUrl": "https://story-sprout.org/stories/search-for-the-diamond/",
+        "sourcePage": "https://story-sprout.org/stories/search-for-the-diamond/",
+        "credit": "本刊原创图卡；原图在来源页",
+        "alt": "Search for the Diamond",
+        "rightsStatus": "不复制原作素材；原作公开复用许可未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "来源可追溯；编辑未独立试玩、播放或完成手机验证。未核原作公开复用许可。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "机构或作者展示的已完成作品",
+      "tested": false
+    },
+    {
+      "id": "idea-012-dumpling",
+      "title": "A Dumpling’s Last Mission",
+      "author": "Story Sprout · 学员作品",
+      "firstIssue": "012",
+      "relatedIssues": [
+        "012"
+      ],
+      "date": "2026 夏季·确切日期未公开",
+      "originalDate": "2026 夏季·确切日期未公开",
+      "dateNote": "作者发布、更新或档案日期，以标注为准。",
+      "firstSeen": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "category": "故事视频",
+      "categories": [
+        "故事视频"
+      ],
+      "summary": "学员成书展示；不从题名猜测情节或身份。",
+      "play": "学员成书展示；不从题名猜测情节或身份。",
+      "reproduce": "用原创食物角色画一页，试讲一个由孩子自己决定的动作。",
+      "education": "先看真实成品方法，再做小规模原创迁移；请同伴解释一个结果。",
+      "tools": [
+        "原作展映或学员作品页；制作采用何种模型以来源披露为准。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "迁移为编辑建议；不把作者适龄或课堂效果当已核事实。",
+      "difficulty": "入门：复现一个机制，不复刻素材",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://story-sprout.org/stories/a-dumplings-last-mission/",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue012/idea-012-dumpling.svg",
+        "sourceUrl": "https://story-sprout.org/stories/a-dumplings-last-mission/",
+        "sourcePage": "https://story-sprout.org/stories/a-dumplings-last-mission/",
+        "credit": "本刊原创图卡；原图在来源页",
+        "alt": "A Dumpling’s Last Mission",
+        "rightsStatus": "不复制原作素材；原作公开复用许可未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "来源可追溯；编辑未独立试玩、播放或完成手机验证。未核原作公开复用许可。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "机构或作者展示的已完成作品",
+      "tested": false
+    },
+    {
+      "id": "idea-012-halloween",
+      "title": "The Halloween Day",
+      "author": "Story Sprout · 学员作品",
+      "firstIssue": "012",
+      "relatedIssues": [
+        "012"
+      ],
+      "date": "2026 夏季·确切日期未公开",
+      "originalDate": "2026 夏季·确切日期未公开",
+      "dateNote": "作者发布、更新或档案日期，以标注为准。",
+      "firstSeen": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "category": "故事视频",
+      "categories": [
+        "故事视频"
+      ],
+      "summary": "同一课程中不同学员成书，PDF 与现场未独立验证。",
+      "play": "同一课程中不同学员成书，PDF 与现场未独立验证。",
+      "reproduce": "用空白模板画原创节日场景，区分看到的细节和想象的细节。",
+      "education": "先看真实成品方法，再做小规模原创迁移；请同伴解释一个结果。",
+      "tools": [
+        "原作展映或学员作品页；制作采用何种模型以来源披露为准。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "迁移为编辑建议；不把作者适龄或课堂效果当已核事实。",
+      "difficulty": "入门：复现一个机制，不复刻素材",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://story-sprout.org/stories/the-halloween-day/",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue012/idea-012-halloween.svg",
+        "sourceUrl": "https://story-sprout.org/stories/the-halloween-day/",
+        "sourcePage": "https://story-sprout.org/stories/the-halloween-day/",
+        "credit": "本刊原创图卡；原图在来源页",
+        "alt": "The Halloween Day",
+        "rightsStatus": "不复制原作素材；原作公开复用许可未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "来源可追溯；编辑未独立试玩、播放或完成手机验证。未核原作公开复用许可。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "机构或作者展示的已完成作品",
+      "tested": false
+    },
+    {
+      "id": "idea-012-nature",
+      "title": "《我的自然笔记》：用手绘标证据",
+      "author": "红树林基金会获奖作品集 · 益田小学学生",
+      "firstIssue": "012",
+      "relatedIssues": [
+        "012"
+      ],
+      "date": "2024 作品集·窗口外",
+      "originalDate": "2024 作品集·窗口外",
+      "dateNote": "作者发布、更新或档案日期，以标注为准。",
+      "firstSeen": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "category": "教学应用",
+      "categories": [
+        "教学应用"
+      ],
+      "summary": "手绘观察记录，为对照 AI 想象图提供真实非 AI 样例。",
+      "play": "手绘观察记录，为对照 AI 想象图提供真实非 AI 样例。",
+      "reproduce": "查一处实际观察和一处想象，不照搬原作或展示学生身份。",
+      "education": "先看真实成品方法，再做小规模原创迁移；请同伴解释一个结果。",
+      "tools": [
+        "原作展映或学员作品页；制作采用何种模型以来源披露为准。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "迁移为编辑建议；不把作者适龄或课堂效果当已核事实。",
+      "difficulty": "入门：复现一个机制，不复刻素材",
+      "difficultyGroup": "入门",
+      "sources": [
+        {
+          "url": "https://www.mcf.org.cn/upload/attach/202410/23/202410231724226423.pdf#page=12",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue012/idea-012-nature.svg",
+        "sourceUrl": "https://www.mcf.org.cn/upload/attach/202410/23/202410231724226423.pdf#page=12",
+        "sourcePage": "https://www.mcf.org.cn/upload/attach/202410/23/202410231724226423.pdf#page=12",
+        "credit": "本刊原创图卡；原图在来源页",
+        "alt": "《我的自然笔记》：用手绘标证据",
+        "rightsStatus": "不复制原作素材；原作公开复用许可未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "来源可追溯；编辑未独立试玩、播放或完成手机验证。未核原作公开复用许可。",
+      "timeLayer": "当期新增",
+      "freshness": "本期补收 · 非当周首发",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "机构或作者展示的已完成作品",
+      "tested": false
     }
   ],
   "schemaVersion": 2,
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-21",
   "editionNote": "第 011 期公开版",
   "categoryOrder": [
     "图像设计",

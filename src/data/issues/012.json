@@ -1,0 +1,512 @@
+{
+  "schemaVersion": 1,
+  "id": "012",
+  "number": 12,
+  "date": "2026-12-21",
+  "title": "AI 帮忙之后，学生能不能自己做？",
+  "window": {
+    "start": "2026-12-14",
+    "end": "2026-12-20"
+  },
+  "cutoff": "2026-12-21T09:00:00+08:00",
+  "revisionNote": "第 012 期公开版；原作和编辑图卡分别标注。",
+  "education": {
+    "items": [
+      {
+        "id": "e012-teacher",
+        "title": "教师用 AI 与学区成绩：美国采购数据的两年观察",
+        "frontierCategory": "技术与研究",
+        "category": "技术与研究",
+        "date": "2026-12-14",
+        "eventDate": "",
+        "region": "美国",
+        "educationLevels": [
+          "小学教育",
+          "初中教育"
+        ],
+        "stages": [
+          "小学教育",
+          "初中教育"
+        ],
+        "scopeTags": [
+          "跨学段"
+        ],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "BFI 工作论文以学区分期采用教师端工具作准实验；两年后估计增益总体 0.066 SD、初中 0.136 SD。",
+        "limits": "不是学生直接用聊天机器人；观察设计、因果假设和总体投入均有边界，不外推到本地。",
+        "application": "记录教师使用方式，并把辅助任务与独立测试分开。",
+        "sources": [
+          {
+            "url": "https://bfi.uchicago.edu/working-papers/the-effects-of-teacher-facing-generative-ai-national-k-12-evidence/",
+            "label": "原始来源"
+          }
+        ]
+      },
+      {
+        "id": "e012-lyu",
+        "title": "有 AI 时的练习更顺，不代表撤掉 AI 后也会",
+        "frontierCategory": "技术与研究",
+        "category": "技术与研究",
+        "date": "2026-12-14",
+        "eventDate": "",
+        "region": "美国",
+        "educationLevels": [
+          "高等教育"
+        ],
+        "stages": [
+          "高等教育"
+        ],
+        "scopeTags": [],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "研究比较两届研究生课程记录；引导式学习组练习表现较好，但无辅助考试较弱。",
+        "limits": "预印本；非随机、两届教学情境不完全相同，不是因果证据或未成年人结论。",
+        "application": "在一轮引导之后保留一道无工具同类题。",
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2612.22620v1",
+            "label": "原始来源"
+          }
+        ]
+      },
+      {
+        "id": "e012-child",
+        "title": "59 份报告里只见 7 份测迁移",
+        "frontierCategory": "技术与研究",
+        "category": "技术与研究",
+        "date": "2026-12-16",
+        "eventDate": "",
+        "region": "跨地区",
+        "educationLevels": [
+          "小学教育"
+        ],
+        "stages": [
+          "小学教育"
+        ],
+        "scopeTags": [],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "6–12 岁直接使用 AI 的范围综述纳入 59 份报告、58 组独立数据；仅 2 份有延迟复测，7 份测迁移。",
+        "limits": "16 日为接受日期，页面为接受稿；未汇总效应或评估质量。不能把覆盖图写成有效性。",
+        "application": "问学生第二天能否在一张新图上解释同样的判断。",
+        "sources": [
+          {
+            "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2027057/abstract",
+            "label": "原始来源"
+          }
+        ]
+      },
+      {
+        "id": "e012-uz",
+        "title": "乌兹别克斯坦先培训能带同事的教师",
+        "frontierCategory": "教学实践",
+        "category": "教学实践",
+        "date": "2026-12-17",
+        "eventDate": "",
+        "region": "乌兹别克斯坦",
+        "educationLevels": [],
+        "stages": [],
+        "scopeTags": [],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "UNESCO 报告 400 多名导师参加 ICT–AI 项目，教师练习识别同事需要、支持评估与包容。",
+        "limits": "机构自述及阶段评估，覆盖教师学生规模是潜在值，不是实际辐射人数。",
+        "application": "先找一位能复核并示范的教师，以可带走的活动材料为交付。",
+        "sources": [
+          {
+            "url": "https://www.unesco.org/en/articles/technology-users-digital-leaders-uzbekistans-teachers-embrace-ai-better-learning",
+            "label": "原始来源"
+          }
+        ]
+      },
+      {
+        "id": "e012-academy",
+        "title": "教师 102 回放把教案和学校运营分开",
+        "frontierCategory": "教学实践",
+        "category": "教学实践",
+        "date": "2026-12-14",
+        "eventDate": "2026-12-10",
+        "region": "美国",
+        "educationLevels": [
+          "小学教育",
+          "初中教育",
+          "高中阶段教育"
+        ],
+        "stages": [
+          "小学教育",
+          "初中教育",
+          "高中阶段教育"
+        ],
+        "scopeTags": [
+          "跨学段"
+        ],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "OpenAI Academy 上架 12 月 10 日教师课回放，含教学、领导力、专业学习与学区运营。",
+        "limits": "机构资源，回放发布不等于新产品或独立成效。",
+        "application": "用公开模拟素材核对教师任务，不上传学生原件。",
+        "sources": [
+          {
+            "url": "https://academy.openai.com/public/clubs/k-12-education-aacga/videos/webinar-replay-chatgpt-for-teachers-102-2026-12-14",
+            "label": "原始来源"
+          }
+        ]
+      },
+      {
+        "id": "e012-hk",
+        "title": "香港 AI 教育展把绘本、手绘与教师工作坊连起来",
+        "frontierCategory": "教学实践",
+        "category": "教学实践",
+        "date": "2026-12-15",
+        "eventDate": "2026-12-15–16",
+        "region": "中国香港",
+        "educationLevels": [
+          "学前教育",
+          "小学教育"
+        ],
+        "stages": [
+          "学前教育",
+          "小学教育"
+        ],
+        "scopeTags": [
+          "跨学段"
+        ],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "HKPC 展会开幕；议程列 StoryArt Circle 教师场，学校方案展示先手绘、再用 AI 生成或动画化。",
+        "limits": "具体场次完成未核，产品是学校方案而非纯线上儿童课程。",
+        "application": "验证教师断网仍能交接儿童原来选的纸页。",
+        "sources": [
+          {
+            "url": "https://www.hkpc.org/en/about-us/media-centre/press-releases/2026/hkpc-ai-in-education-showcase2026",
+            "label": "原始来源"
+          }
+        ]
+      },
+      {
+        "id": "e012-policy",
+        "title": "教育 2030 咨询把 AI 的采购问题转为治理问题",
+        "frontierCategory": "政策与评价",
+        "category": "政策与评价",
+        "date": "2026-12-14",
+        "eventDate": "2026-12-14",
+        "region": "全球",
+        "educationLevels": [],
+        "stages": [],
+        "scopeTags": [],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "UNESCO 议程将 AI、数字转型及公平可及和问责放在同一场讨论。",
+        "limits": "14 日是议程日期，网页先前发布；非通过的法规或执行细则。",
+        "application": "采购清单补问人工接管、无障碍和离线替代。",
+        "sources": [
+          {
+            "url": "https://www.unesco.org/sdg4education2030/en/articles/education-beyond-2030-foresight-thematic-consultations",
+            "label": "原始来源"
+          }
+        ]
+      },
+      {
+        "id": "e012-creative",
+        "title": "Google 回顾创作者训练与机构合作",
+        "frontierCategory": "教学实践",
+        "category": "教学实践",
+        "date": "2026-12-17",
+        "eventDate": "",
+        "region": "国际",
+        "educationLevels": [],
+        "stages": [],
+        "scopeTags": [],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "Google 联名回顾与创作者及文化机构的合作，也谈电影训练项目。",
+        "limits": "公司回顾；覆盖、资金与参与不能代替学习评估，机构投入不是销售。",
+        "application": "保留一张作者修改前后对照，以及为什么接受或拒绝。",
+        "sources": [
+          {
+            "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+            "label": "原始来源"
+          }
+        ]
+      }
+    ],
+    "summaries": [
+      {
+        "title": "短期顺手与独立表现不是同一件事",
+        "summary": "把研究生的无辅助考试、6–12 岁综述的迁移缺口和美国教师端准实验分开。",
+        "target": "e012-lyu"
+      },
+      {
+        "title": "深圳课堂：讲清帮了谁，也要说怎么验证",
+        "summary": "宝民小学先找出行难处再生成方案。试做时不看图漂不漂亮，只检查能否满足两条真实约束。",
+        "target": "sz012-bao",
+        "page": "shenzhen"
+      },
+      {
+        "title": "四个创收对照：软件、设备、课包、定制",
+        "summary": "单位销量、支付平台指标与纯询价不可混算。建议先用现有作品测试一项课程验收付费服务。",
+        "target": "business-cases",
+        "page": "industry"
+      },
+      {
+        "title": "跨学段练习用同一个规则：保留证据",
+        "summary": "课堂先给一个提示、再让学生独立解释或修改。幼小班仍可以全程纸面、教师只操作一台电脑。",
+        "target": "e012-uz"
+      }
+    ]
+  },
+  "publicFigures": [
+    {
+      "id": "p012-campos",
+      "name": "Christopher Campos",
+      "role": "芝加哥大学 Booth 商学院研究者、BFI 论文共同作者",
+      "platform": "BFI 工作论文",
+      "date": "2026-12-14",
+      "event_date": "",
+      "title": "把教师端工具采用与成绩做分期比较",
+      "summary": "BFI 论文报告受采用时点识别的两年估计；不等同给每个学生采购聊天软件。",
+      "why": "适合追踪准实验、教育采购与教学机制怎样互证。",
+      "fact_vs_opinion": "报告的做法或作者提出的结果，按原来源理解。",
+      "caveat": "不以一次分享或作品代表独立效果；研究与营销证据分开。",
+      "freshness": "第012期核验",
+      "verification": "署名、原文或机构明确归属",
+      "source_url": "https://bfi.uchicago.edu/working-papers/the-effects-of-teacher-facing-generative-ai-national-k-12-evidence/",
+      "sources": [
+        {
+          "url": "https://bfi.uchicago.edu/working-papers/the-effects-of-teacher-facing-generative-ai-national-k-12-evidence/",
+          "label": "原始来源"
+        }
+      ]
+    },
+    {
+      "id": "p012-lyu",
+      "name": "Wenhan Lyu",
+      "role": "William & Mary 研究者、论文第一作者",
+      "platform": "arXiv 预印本",
+      "date": "2026-12-14",
+      "event_date": "",
+      "title": "分别衡量有辅导和撤除辅导时的表现",
+      "summary": "团队在两届研究生课程发现练习与无辅助考试的表现在方向上不同。",
+      "why": "关注学生何时在训练中受益却不能独立迁移。",
+      "fact_vs_opinion": "报告的做法或作者提出的结果，按原来源理解。",
+      "caveat": "不以一次分享或作品代表独立效果；研究与营销证据分开。",
+      "freshness": "第012期核验",
+      "verification": "署名、原文或机构明确归属",
+      "source_url": "https://arxiv.org/html/2612.22620v1",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.22620v1",
+          "label": "原始来源"
+        }
+      ]
+    },
+    {
+      "id": "p012-lili",
+      "name": "Lili Zhang",
+      "role": "Frontiers 论文通讯作者，刊页署名 Xuefeng Primary School of Suzhou City",
+      "platform": "Frontiers 接受稿",
+      "date": "2026-12-16",
+      "event_date": "",
+      "title": "为儿童直接使用 AI 的证据画地图",
+      "summary": "论文接受稿区分即时结果、延迟与迁移，说明不估计综合效应。",
+      "why": "用综述的证据空白来检查课程评价，而不是挑最亮眼的自报结果。",
+      "fact_vs_opinion": "报告的做法或作者提出的结果，按原来源理解。",
+      "caveat": "不以一次分享或作品代表独立效果；研究与营销证据分开。",
+      "freshness": "第012期核验",
+      "verification": "署名、原文或机构明确归属",
+      "source_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2027057/abstract",
+      "sources": [
+        {
+          "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2027057/abstract",
+          "label": "原始来源"
+        }
+      ]
+    },
+    {
+      "id": "p012-mira",
+      "name": "Mira Lane",
+      "role": "Google 技术与社会副总裁",
+      "platform": "Google 官方博客",
+      "date": "2026-12-17",
+      "event_date": "",
+      "title": "从艺术家工作中回顾创作工具",
+      "summary": "与 Amit Sood 联名写年度回顾，描述创作者培训、文化机构和创作工具的合作。",
+      "why": "看产品能否保留创作者的主动选择，而不只报工具覆盖。",
+      "fact_vs_opinion": "报告的做法或作者提出的结果，按原来源理解。",
+      "caveat": "不以一次分享或作品代表独立效果；研究与营销证据分开。",
+      "freshness": "第012期核验",
+      "verification": "署名、原文或机构明确归属",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+          "label": "原始来源"
+        }
+      ]
+    },
+    {
+      "id": "p012-kirk",
+      "name": "Kirk Gulezian",
+      "role": "OpenAI Education & Government 团队成员",
+      "platform": "OpenAI Academy",
+      "date": "2026-12-14",
+      "event_date": "2026-12-10",
+      "title": "教师培训的回放公开列出领导与运营场景",
+      "summary": "Academy 将他列为 102 回放讲者；正式研讨在 10 日，14 日发布。",
+      "why": "区分示范任务、学校实际使用与效果。",
+      "fact_vs_opinion": "报告的做法或作者提出的结果，按原来源理解。",
+      "caveat": "不以一次分享或作品代表独立效果；研究与营销证据分开。",
+      "freshness": "第012期核验",
+      "verification": "署名、原文或机构明确归属",
+      "source_url": "https://academy.openai.com/public/clubs/k-12-education-aacga/videos/webinar-replay-chatgpt-for-teachers-102-2026-12-14",
+      "sources": [
+        {
+          "url": "https://academy.openai.com/public/clubs/k-12-education-aacga/videos/webinar-replay-chatgpt-for-teachers-102-2026-12-14",
+          "label": "原始来源"
+        }
+      ]
+    },
+    {
+      "id": "p012-rub",
+      "name": "Michael Rubinstein",
+      "role": "滑铁卢大学数学研究者、阅读导引组织者",
+      "platform": "大学个人主页",
+      "date": "2026-12-14",
+      "event_date": "",
+      "title": "发布 AI 辅助读论文导引 1.1",
+      "summary": "导引是未定稿的解释资源，和另行记录的 Lean 验证、机构认可不是一回事。",
+      "why": "适合看复杂材料如何区分解释、检查、正式认可。",
+      "fact_vs_opinion": "报告的做法或作者提出的结果，按原来源理解。",
+      "caveat": "不以一次分享或作品代表独立效果；研究与营销证据分开。",
+      "freshness": "第012期核验",
+      "verification": "署名、原文或机构明确归属",
+      "source_url": "https://www.math.uwaterloo.ca/~mrubinst/openai_erh/",
+      "sources": [
+        {
+          "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_erh/",
+          "label": "原始来源"
+        }
+      ]
+    },
+    {
+      "id": "p012-he",
+      "name": "何红",
+      "role": "深圳市宝民小学课堂案例主讲教师",
+      "platform": "区政府现场报道",
+      "date": "2026-12-18",
+      "event_date": "2026-12-17",
+      "title": "让学生先解释服务对象，再修 AI 方案",
+      "summary": "宝安报道所述 17 日五（6）班任务从识别出行难处走到提示词、修订与说明。",
+      "why": "适合对照高年级课堂能否用可检验约束代替只看画面。",
+      "fact_vs_opinion": "报告的做法或作者提出的结果，按原来源理解。",
+      "caveat": "不以一次分享或作品代表独立效果；研究与营销证据分开。",
+      "freshness": "第012期核验",
+      "verification": "署名、原文或机构明确归属",
+      "source_url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_13118026.html",
+      "sources": [
+        {
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_13118026.html",
+          "label": "原始来源"
+        }
+      ]
+    },
+    {
+      "id": "p012-zhang",
+      "name": "张文玲",
+      "role": "深圳市仙桐实验小学语文教师",
+      "platform": "学校教研原文索引",
+      "date": "2026-12-16",
+      "event_date": "2026-12-10",
+      "title": "让学生质疑《女娲补天》的 AI 插图",
+      "summary": "学校教研总结记她以课文为依据引导学生看插图；不是陈美琪的低年级项目。",
+      "why": "看语文阅读能否把学生的反驳落回课文细节。",
+      "fact_vs_opinion": "报告的做法或作者提出的结果，按原来源理解。",
+      "caveat": "不以一次分享或作品代表独立效果；研究与营销证据分开。",
+      "freshness": "第012期核验",
+      "verification": "署名、原文或机构明确归属",
+      "source_url": "https://szlh.edu.cn/news/128947-128-863297",
+      "sources": [
+        {
+          "url": "https://szlh.edu.cn/news/128947-128-863297",
+          "label": "原始来源"
+        }
+      ]
+    },
+    {
+      "id": "p012-wang",
+      "name": "王智慧",
+      "role": "深圳市南山区珠光小学校长、书记（现场报道身份）",
+      "platform": "南方都市报现场报道",
+      "date": "2026-12-18",
+      "event_date": "2026-12-05",
+      "title": "在论坛谈跨学科项目怎样保留过程",
+      "summary": "报道记录 5 日圆桌和该校自然手绘、观察、模拟项目；累计作品不全为 AI。",
+      "why": "观察作品总量之外有没有可被复核的个体过程。",
+      "fact_vs_opinion": "报告的做法或作者提出的结果，按原来源理解。",
+      "caveat": "不以一次分享或作品代表独立效果；研究与营销证据分开。",
+      "freshness": "第012期核验",
+      "verification": "署名、原文或机构明确归属",
+      "source_url": "https://m.sohu.com/a/1116781006_161795",
+      "sources": [
+        {
+          "url": "https://m.sohu.com/a/1116781006_161795",
+          "label": "原始来源"
+        }
+      ]
+    },
+    {
+      "id": "p012-wu",
+      "name": "吴炜恒",
+      "role": "广州 AI迪生创始人、创客会刊署名展商",
+      "platform": "展商第一方资料，窗口前背景",
+      "date": "2026-12-12",
+      "event_date": "2026-12-12–13",
+      "title": "在创客展会刊介绍硬件与线上课包",
+      "summary": "展商自报截至十月 1 家外部机构购 10 台，另有 30 套课包；不是独立核验回款。",
+      "why": "能看到内容、硬件与落地岗位的分工，不把开发一人误作运营一人。",
+      "fact_vs_opinion": "报告的做法或作者提出的结果，按原来源理解。",
+      "caveat": "不以一次分享或作品代表独立效果；研究与营销证据分开。",
+      "freshness": "窗口前背景 · 12–13 日展会；截至 10 月经营自报",
+      "verification": "署名、原文或机构明确归属",
+      "source_url": "https://files.seeedstudio.com/wiki/wiki-platform/Maker-Faire-Shenzhen-2026_CN.pdf#page=76",
+      "sources": [
+        {
+          "url": "https://files.seeedstudio.com/wiki/wiki-platform/Maker-Faire-Shenzhen-2026_CN.pdf#page=76",
+          "label": "原始来源"
+        }
+      ]
+    }
+  ],
+  "newIdeaIds": [
+    "vibe-012-firework",
+    "vibe-012-rug",
+    "vibe-012-street",
+    "vibe-012-ruck",
+    "vibe-012-candle",
+    "vibe-012-benth",
+    "vibe-012-hush",
+    "vibe-012-fixer",
+    "vibe-012-kata",
+    "vibe-012-pluck",
+    "idea-012-face",
+    "idea-012-salomon",
+    "idea-012-puma",
+    "idea-012-nessuno",
+    "idea-012-syn",
+    "idea-012-glimmer",
+    "idea-012-diamond",
+    "idea-012-dumpling",
+    "idea-012-halloween",
+    "idea-012-nature"
+  ],
+  "creativeSnapshots": []
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "title": "AI迪生：硬件一单与课包销量是两条线",
+    "kind": "中国广州 · 小团队 · 展商自报",
+    "customer": "机构买设备，家庭或学员购买课包；可替代组合是通用硬件和现成课程。",
+    "mechanism": "设备和课包分别交付，五名教师负责落地与师训；AI 用于应用生成。展会是展示渠道，具体转化未知。",
+    "evidence": "会刊自报截至 2026 年 10 月，一家外部机构购 10 台，另售 30 套线上课包，公开课免费 85 节。",
+    "cost": "¥0.07 是自报单次应用生成成本，不含教研、硬件、师训、获客；单价、实收、利润与复购未披露。",
+    "sources": [
+      {
+        "url": "https://files.seeedstudio.com/wiki/wiki-platform/Maker-Faire-Shenzhen-2026_CN.pdf#page=76",
+        "label": "原始来源"
+      }
+    ]
+  },
+  {
+    "title": "Refined Listings：把虚拟布景卖给地产经纪",
+    "kind": "美国 · Stripe 连接快照 · 团队规模未知",
+    "customer": "地产经纪或经纪公司；替代是摄影后期、手工布景或传统设计服务。",
+    "mechanism": "自助生成布景与营销素材；页面列 US$128–750 积分包，称通过自营线索和外联获客。",
+    "evidence": "12 月 20 日站点快照累计 US$286,080、MRR US$1,978、活跃订阅 13；创始人自报历史业务与 SaaS 的金额不和 Stripe 累计合并。",
+    "cost": "重复购买比例为卖方自报，未审计。生成、返工与素材核对有人力，毛利、净利和到账未核。",
+    "sources": [
+      {
+        "url": "https://trustmrr.com/startup/refined-listings",
+        "label": "原始来源"
+      },
+      {
+        "url": "https://www.refinedlistings.com/",
+        "label": "补充依据"
+      }
+    ]
+  },
+  {
+    "title": "CaptureFlow：卖的是从素材到可发内容",
+    "kind": "海外英语市场 · Stripe 连接快照 · 运营体量未知",
+    "customer": "创作者或需要反复发内容的小企业；替代是自行整理录音文件再编辑。",
+    "mechanism": "从语音、视频、公开链接或文件生成分平台内容；获客渠道、实际合同定价未独立核验。",
+    "evidence": "12 月 20 日站点快照累计 US$40,018、MRR US$4,853、活跃订阅 6；非银行或审计证明。",
+    "cost": "模型生成、内容核对、文件处理与售后仍有成本；现金和利润未披露。",
+    "sources": [
+      {
+        "url": "https://trustmrr.com/startup/captureflow",
+        "label": "原始来源"
+      },
+      {
+        "url": "https://www.captureflow.ai/",
+        "label": "补充依据"
+      }
+    ]
+  },
+  {
+    "title": "Red Center Studio：作品用来解释接单能力",
+    "kind": "澳大利亚 · 自述一人工作室 · 方案对照",
+    "customer": "要浏览器互动的品牌或独立项目方；替代是委托常规网页开发。",
+    "mechanism": "作者披露用 Claude Code 制作 STREETSHARK，官网用试玩引向定制报价；客户自有账号是其服务定位。",
+    "evidence": "演示和报价入口可追溯，未核客户支付、固定价、转化、销量或续费。",
+    "cost": "客户沟通、测试、部署与交接仍要人做，不是被动收入。",
+    "sources": [
+      {
+        "url": "https://redcenterstudio.com/",
+        "label": "原始来源"
+      },
+      {
+        "url": "https://redcenterstudio.com/blog/upcoming-city-builder-tycoon-game/",
+        "label": "补充依据"
+      },
+      {
+        "url": "https://www.reddit.com/r/ClaudeAI/comments/1yjr9ui/i_used_claude_code_to_build_a_cityblock_tycoon/",
+        "label": "补充依据"
+      }
+    ]
+  }
+]

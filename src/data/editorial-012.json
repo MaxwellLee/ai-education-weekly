@@ -1,0 +1,77 @@
+{
+  "issues": {
+    "012": {
+      "experiments": [
+        {
+          "id": "t012-globe",
+          "title": "三角形一定是 180° 吗？",
+          "audience": "初中教师",
+          "estimatedMinutes": "6 分钟（编辑估计）",
+          "steps": "在地球仪沿赤道与两条经线走，比较经差 90° 和 60°。圈出模拟 AI 答案里「永远」两字；只用大圆弧。",
+          "verificationGoal": "能写清平面条件，并解释角和由 270° 到 240°。",
+          "sourceIds": [
+            "e012-child"
+          ],
+          "status": "编辑建议，未实测"
+        },
+        {
+          "id": "t012-handoff",
+          "title": "孩子有权选择保留旧图",
+          "audience": "低龄教研与口才老师",
+          "estimatedMinutes": "4 分钟（编辑估计）",
+          "steps": "并排放同一虚构场景的两张图；新版把「帮忙」画成「挡路」。孩子点图说哪张保留和为什么，同一页交给下一位老师。",
+          "verificationGoal": "即使电脑停住，也保留每名孩子一项决定和它的理由。",
+          "sourceIds": [
+            "e012-hk"
+          ],
+          "status": "编辑建议，未实测"
+        },
+        {
+          "id": "t012-help",
+          "title": "先独立做一步，再要一个提示",
+          "audience": "初中或高校教师",
+          "estimatedMinutes": "5 分钟（编辑估计）",
+          "steps": "学生写第一步；只读一个不泄露答案的提示，再改一处，标出剩下的疑问。",
+          "verificationGoal": "是否能识别改了哪一步，以及何时求助老师。",
+          "sourceIds": [
+            "e012-lyu"
+          ],
+          "status": "编辑建议，未实测"
+        }
+      ],
+      "changes": {
+        "baselineIssue": "011",
+        "baselineDate": "2026-12-14",
+        "status": "compared",
+        "items": [
+          {
+            "title": "辅助状态与独立状态分别评估",
+            "previous": "上期为高校统计阅读随机试验，分辨阅读理解与词汇。",
+            "current": "本期新增不同项目的研究生对照，进一步问撤掉辅助后会怎样。",
+            "changeType": "补充证据 · 非同一研究更新",
+            "sourceDate": "2026-12-14",
+            "sources": [
+              {
+                "url": "https://arxiv.org/html/2612.22620v1",
+                "label": "原始来源"
+              }
+            ],
+            "firstIssue": "011",
+            "firstItemId": "e011-rct",
+            "previousIssue": "011",
+            "previousItemId": "e011-rct"
+          }
+        ]
+      },
+      "revisionLog": [
+        {
+          "date": "2026-12-21",
+          "version": "012-public-1",
+          "type": "一期新增／公开版",
+          "summary": "以公开第 011 期主分支为基线，增补第 012 期；创意原作和编辑图分开，缺头像明确标注。"
+        }
+      ],
+      "factCorrections": []
+    }
+  }
+}
