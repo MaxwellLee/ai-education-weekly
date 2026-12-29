@@ -21,7 +21,7 @@ def news(item):
 def portrait(profile):
  im=profile['portrait'];p=im.get('path');name=profile['name'];image_label='相关官方配图' if im.get('imageKind')=='reference' else '照片'
  if not p:
-  if profile['id'].startswith(('p007-', 'p008-', 'p009-', 'p011-', 'p012-')):
+  if profile['id'].startswith(('p007-', 'p008-', 'p009-', 'p011-', 'p012-', 'p013-')):
    return '<span class="portrait-placeholder" aria-label="'+E(name+'：暂缺头像')+'"><span>暂缺头像</span></span>'
   direct=im.get('imageUrl')
   link=direct if direct and direct.startswith('https://') else im['sourcePage']
@@ -144,6 +144,9 @@ def business_supplement(issue,root):
  for item in items:
   cards+=f'<article class="summary-card"><p class="section-kicker">{E(item["kind"])}</p><h3>{E(item["title"])}</h3>{H.detail("谁会付钱",item["customer"])}{H.detail("怎么收费、怎么交付",item["mechanism"])}{H.detail("证据与口径",item["evidence"])}{H.detail("成本与限制",item["cost"])}{H.sources(item)}</article>'
  trial="""<article class="summary-card supplement-trial"><p class="section-kicker">独立开发与接单 · 待验证，不是市场报价</p><h3>要较快验证回款，先卖一份交付，不先做订阅平台</h3><p><strong>首选：小活动内容包。</strong>用虚构素材做一个样张：同一主题的手机互动页＋一张海报＋一份可编辑活动文案。先找已有活动日程的小机构、独立教研团队或社群运营者。假设试报价 ¥399／套，约定两天内交付、一轮修改。直接成本上限 ¥50、工时上限 3 小时；报价用于验证，非市场均价。先用现有工具，不为样单买订阅或投广告。</p><p><strong>7 天验证：</strong>联系 5 位已认识、愿意聊的潜在买家，问最近一次做类似交付花多久、有无下次使用日期；只把愿意按明确范围付款算作有效信号。0 单就换人群或交付件，不先开发。做过 2 单后，若同一客户愿订下下一次活动，再试按月包。</p><p><strong>两个可比较的方向：</strong>有稳定内容来源的团队可试「一段原始录音→三条短片＋一段简介」，先确认素材授权；已有固定文档再试「定期材料→可编辑模板与填报清单」。服务短期可能更快收款，但需要主动获客；真正的复购，要用下一笔付款验证。</p></article>"""
+ if issue['id']=='013':
+  trial='<article class="summary-card supplement-trial"><p class="section-kicker">首单验证 · 未验证，不是市场报价</p><h3>让一位陌生教师独立开课，比再造一个工具更有价值</h3><p>选现有候鸟绘本中的一次小活动，用成人虚构样张。付费范围拟为一张可编辑双面 A4（儿童任务页／教师时间安排、一句口头提醒、离线备用），一次场地文字替换、一次合并修改。儿童自有作品保留，不收费扣留。</p><p>验收：未参与制作的带课老师能打印后独立走完开场和分享，不求助作者。先确认真实场次、数量、验收人、固定费用与付款日，再定制；周末最多2小时准备一份样张。7天无人愿为具体交付付款，先缩小或换对象，不做平台或买订阅。咨询、报价、实收、复购分别记。</p></article>'
+  return section('BUSINESS CASE NOTES','AI 创业与创收案例','<div class="three-grid">'+cards+'</div>'+trial,'5 个不同市场的订阅、数字产品、采购、作者自报及平台规则对照；顾客与利润均需单独验证。','business-cases')
  if issue['id']=='012':
   trial='<article class="summary-card supplement-trial"><p class="section-kicker">本周首单验证 · 编辑假设</p><h3>一个现成互动课，卖一页验收而非平台</h3><p>给已有模块、明确上线日的教研或课程团队看样张。测一模块、两种浏览器或设备，一页按优先级列问题，含一次修后复测。旧作品可以证明排查方法，但未实测不编缺陷。开始前明确谁验收、回款日、测试资料范围和报价。周末仅花 2 小时备一个样张，七天若没人愿为明确范围付款，先缩交付或换对象，不做平台。咨询、报价、实际到账和复购分开记。</p><p><a href="https://www.upwork.com/freelance-jobs/apply/Hiring-Learning-Digital-Learning-Specialists-Multiple-Positions_~022132428954529094965/">需求出处</a>：线上课程第 4 项为 QA；整帖 US$15–40/小时不是 QA 实付率，岗位不保证仍招。</p></article>'
   return section('BUSINESS CASE NOTES','AI 创业与创收案例','<div class="three-grid">'+cards+'</div>'+trial,'4 个对照：联网支付数据、展商自报和未验证定制方案分开。','business-cases')
@@ -160,6 +163,8 @@ def business_supplement(issue,root):
 
 
 def vibe_pick(current='008'):
+ if current=='013':
+  return '<div class="summary-card supplement-trial"><p class="section-kicker">本周个人作品候选 · 原创方案，未制作</p><h3>黑布林配色：三次猜出一张颜色明信片</h3><p>机制参考 Color Match Game，使用三个自画圆形果子（李子、青梨、橙子），只留色相、饱和度、明度三个滑条和三次提交。首次不显示分数，第二次只提示一个参数。用 Work/Codex＋Canvas 或 CSS，免登录、无后台，约 2–3 小时，中等。手机普通浏览器和微信内核对滑杆不误滚、提示可读、重试与保存；15–20秒先拍猜测、再拍揭晓和原创明信片。原作素材或代码不复制。接单验证：是否有实际活动方提供确切主题、日期、验收人并为可替换主题的小游戏付费；没有就停止，不先造订阅。</p><p><a href="https://colormatchgame.net/zh/">机制参考原作品</a></p></div>'
  if current=='012':
   return '<div class="summary-card supplement-trial"><p class="section-kicker">本周可动手 · 尚未制作</p><h3>留一笔给下一只：让一次帮助变成下一关</h3><p>用 Work/Codex 和 Canvas 做一屏：在两点间画一笔，让下一只候鸟接着上一笔过桥。只留画、撤销、下一轮，不加账号、AI 接口或地图；约 2–3 小时，中等。手机普通浏览器和微信内检查拖画不滚屏、旧线可辨、撤销仅作用于当前笔。15–20 秒先拍当前画法，再拍下一关继承上一笔。接单信号不是点赞，是主办方能提出真实活动日、验收人，并愿为可替换主题的一屏交付付费。<a href="https://light4gamer.itch.io/firework-letters">机制参考：Firework Letters</a>。</p></div>'
  if current=='011':
@@ -179,6 +184,8 @@ def snapshot(issue,requirements,profiles,editorial,root=ROOT):
   page=s.get("page","education")
   sums+=f'<article class="summary-card"><span class="summary-number">{i:02d}</span><h3>{E(H.v(s,"title","headline"))}</h3><p>{E(H.v(s,"summary","body","text"))}</p><a href="#issue={E(issue["id"])}&amp;page={E(page)}&amp;focus={E(target.lstrip("#"))}" data-page="{E(page)}" data-focus="{E(target.lstrip("#"))}">阅读全文 →</a></article>'
  preview=f'<section class="summary-section" id="digest"><div class="section-head"><div><p class="section-kicker">THE SHORT READ / 第 {E(issue["id"])} 期</p><h2>本期重点速览</h2></div><p class="section-note">{E(issue["date"])} · {len(education["items"])} 条教育观察 · {len(people)} 位公众人物</p></div><div class="three-grid">{sums}</div><p class="scope-note">观察窗口 {E(issue["window"]["start"])} 至 {E(issue["window"]["end"])}。窗口外的资料标为背景；收录时间不等于原作发布时间。</p></section>'+distribution_table(issue)+experiments_section(issue,editorial)+changes_section(issue,editorial)
+ if issue['id']=='013':
+  preview='<section class="summary-card supplement-trial"><p class="section-kicker">第 013 期 · 公开版</p><h2>12 个 Vibe Coding 候选成品，10 个常规创意</h2><p>创意新增22条，累计218条。常规案例是已完成的历史灵感补收，不计作当周首发；原作入口见各条，配图为原创机制图卡，非截图；未独立试玩及移动端验收，人物缺真实头像明确标注。</p><div class="sources"><a href="#issue=013&amp;page=preview&amp;view=library&amp;scope=issue&amp;categories=Vibe%20Coding%20%E5%B0%8F%E4%BD%9C%E5%93%81" data-library-deep-link>本期 Vibe Coding ↗</a><a href="#issue=013&amp;page=industry&amp;focus=business-cases" data-page="industry" data-focus="business-cases">AI 创业与创收 ↗</a></div></section>'+preview
  if issue['id']=='012':
   preview='<section class="summary-card supplement-trial"><p class="section-kicker">第 012 期 · 公开版</p><h2>10 个 Vibe Coding 作品，10 个常规创意</h2><p>原作或演示见各条来源；本刊图卡不是截图。未独立试玩，不冒充原作素材；缺失真头像逐条明示。</p><div class="sources"><a href="#issue=012&amp;page=preview&amp;view=library&amp;scope=issue&amp;categories=Vibe%20Coding%20%E5%B0%8F%E4%BD%9C%E5%93%81" data-library-deep-link>本期 Vibe Coding ↗</a><a href="#issue=012&amp;page=industry&amp;focus=business-cases" data-page="industry" data-focus="business-cases">AI 创业与创收 ↗</a></div></section>'+preview
  if issue['id']=='011':
@@ -191,7 +198,7 @@ def snapshot(issue,requirements,profiles,editorial,root=ROOT):
   preview=('<section class="summary-card supplement-trial" aria-label="补充内容入口"><p class="section-kicker">11 月 25 日 · 第 008 期公开增补</p><h2>新增 10 个 Vibe Coding 作品与创收专题</h2><div class="sources"><a href="#issue=008&amp;page=preview&amp;view=library&amp;categories=Vibe%20Coding%20%E5%B0%8F%E4%BD%9C%E5%93%81">Vibe Coding 小作品 ↗</a><a href="#issue=008&amp;page=industry&amp;focus=business-cases" data-page="industry" data-focus="business-cases">AI 创业与创收案例 ↗</a></div></section>')+preview
  frontier=render_frontier(issue)
  figures=section('PEOPLE & SIGNALS','公众人物言论','<div class="x-grid">'+''.join(person(x,profiles[x['id']],editorial.get('evidenceUpdates',[])) for x in people)+'</div>',f'{len(people)} 位人物的背景、代表成果与具体公开动态。人物资料与本期动态分别标注日期；代表成果可展开查看，不把简介计作动态，不作无证据热度排名。','people')
- notes=section('HOW THIS WEEKLY WORKS','更新须知',requirements+('<p class="scope-note">Vibe Coding 小作品每期至少 10 个，和常规创意分别收录；AI 创业与创收覆盖国内外，不限行业，优先独立开发、个人或小团队。历史经营披露和待验证方案分开。</p>' if issue['id'] in ['008','009','010','011','012'] else ''),'内容范围、保存方式与每周更新标准','updates')
+ notes=section('HOW THIS WEEKLY WORKS','更新须知',requirements+('<p class="scope-note">Vibe Coding 小作品每期至少 10 个，和常规创意分别收录；AI 创业与创收覆盖国内外，不限行业，优先独立开发、个人或小团队。历史经营披露和待验证方案分开。</p>' if issue['id'] in ['008','009','010','011','012','013'] else ''),'内容范围、保存方式与每周更新标准','updates')
  notes+=editorial_record(issue,editorial)
  return ''.join(f'<div class="weekly-page" id="page-{key}" data-weekly-page="{key}"'+('' if key=='preview' else ' hidden')+f'>{body}</div>' for key,body in [('preview',preview),('education',frontier),('people',figures),('shenzhen',render_shenzhen(issue,root)),('industry',business_supplement(issue,root)+render_industry(issue,root)),('updates',notes)])
 

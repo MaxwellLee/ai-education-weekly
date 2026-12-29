@@ -1,0 +1,558 @@
+{
+  "schemaVersion": 1,
+  "id": "013",
+  "number": 13,
+  "date": "2026-12-28",
+  "title": "把 AI 的答案变成可验证的证据",
+  "window": {
+    "start": "2026-12-21",
+    "end": "2026-12-27"
+  },
+  "cutoff": "2026-12-28T09:00:00+08:00",
+  "revisionNote": "第013期公开版，2026-12-29经作者授权发布；保留资料截止日期及未实测边界。",
+  "education": {
+    "items": [
+      {
+        "id": "e013-pisa",
+        "title": "15 岁学生的 AI 使用频率与阅读成绩",
+        "frontierCategory": "技术与研究",
+        "category": "技术与研究",
+        "date": "2026-12-22",
+        "eventDate": "",
+        "region": "英国",
+        "educationLevels": [
+          "初中教育",
+          "高中阶段教育"
+        ],
+        "stages": [
+          "初中教育",
+          "高中阶段教育"
+        ],
+        "scopeTags": [
+          "跨学段"
+        ],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "PISA 2025 英格兰、威尔士、北爱尔兰共 12,470 名学生、400 所中学问卷。较少使用 AI 做阅读任务的学生平均成绩更高，尤其体现在让 AI 总结文本的使用方式。",
+        "limits": "这是问卷与成绩关联，不能说 AI 导致低分；年龄为15岁，不外推至低幼。",
+        "application": "让学生先自己写一句概括，再比较 AI 摘要；保留原句与独立复述。",
+        "sources": [
+          {
+            "url": "https://www.ucl.ac.uk/news/2026/dec/less-frequent-use-ai-schoolwork-linked-higher-reading-scores",
+            "label": "原始来源"
+          }
+        ],
+        "freshness": "本期动态",
+        "evidenceLevel": "研究／报道／机构公告；见具体边界"
+      },
+      {
+        "id": "e013-tpack",
+        "title": "49 篇综述证据：工具采用不同于学习效果",
+        "frontierCategory": "技术与研究",
+        "category": "技术与研究",
+        "date": "2026-12-24",
+        "eventDate": "",
+        "region": "多地区",
+        "educationLevels": [
+          "高等教育"
+        ],
+        "stages": [
+          "高等教育"
+        ],
+        "scopeTags": [],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "TPACK 视角系统综述纳入 43 项原始研究与 6 项综述；原始研究中仅 3 项用计分测验或量规测学生表现，未有能隔离生成式 AI 对学习影响的设计。",
+        "limits": "主要为教师自述、横断面调查；不是效应量汇总或 K–12 结论。",
+        "application": "教师培训留出一次课后独立作品评分，记录实际实施而非满意度。",
+        "sources": [
+          {
+            "url": "https://www.mdpi.com/2076-3417/17/1/115",
+            "label": "原始来源"
+          }
+        ],
+        "freshness": "本期动态",
+        "evidenceLevel": "研究／报道／机构公告；见具体边界"
+      },
+      {
+        "id": "e013-lan",
+        "title": "400 万美元数学助教研发，先用真实学习结果",
+        "frontierCategory": "技术与研究",
+        "category": "技术与研究",
+        "date": "2026-12-23",
+        "eventDate": "",
+        "region": "美国",
+        "educationLevels": [
+          "小学教育",
+          "初中教育",
+          "高中阶段教育"
+        ],
+        "stages": [
+          "小学教育",
+          "初中教育",
+          "高中阶段教育"
+        ],
+        "scopeTags": [
+          "跨学段"
+        ],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "UMass 12月16日公告获 Gates Foundation 两年半、400万美元资助；12月23日公共媒体访谈继续讨论以真实学生学习数据设计开源数学助教。",
+        "limits": "为项目资助而非收入，尚未训练完或证明效果；合作平台合计覆盖超过百万学生，不是试验样本。",
+        "application": "检查每次提示之后学生能完成哪一步；把模拟学生与实际试验分开。",
+        "sources": [
+          {
+            "url": "https://www.vermontpublic.org/2026-12-23/can-ai-help-children-learn-math-better-umass-scientists-got-4-million-to-find-out",
+            "label": "原始来源"
+          },
+          {
+            "url": "https://www.umass.edu/news/article/umass-amherst-researchers-garner-4m-grant-toward-ai-math-tutor-based-real-student",
+            "label": "补充依据"
+          }
+        ],
+        "freshness": "本期动态",
+        "evidenceLevel": "研究／报道／机构公告；见具体边界"
+      },
+      {
+        "id": "e013-debate",
+        "title": "七年级用 AI 辅助组织辩论",
+        "frontierCategory": "教学实践",
+        "category": "教学实践",
+        "date": "2026-12-24",
+        "eventDate": "2026-12-14",
+        "region": "中国 安徽",
+        "educationLevels": [
+          "初中教育"
+        ],
+        "stages": [
+          "初中教育"
+        ],
+        "scopeTags": [],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "讯飞小镇学校学生打印初版组织方案，向教师汇报、反复修改，再发布通知并组织评委。",
+        "limits": "报道日期与事件12月14日分开；原文正文是讯飞小镇学校，非头部摘要误指的宿州教师；未核最终辩论结果。",
+        "application": "用一条时间限制测试方案：三环节加转场超时就让学生改一处并解释。",
+        "sources": [
+          {
+            "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfffvw1202624.shtml",
+            "label": "原始来源"
+          }
+        ],
+        "freshness": "本期动态",
+        "evidenceLevel": "研究／报道／机构公告；见具体边界"
+      },
+      {
+        "id": "e013-india",
+        "title": "印度议会回应：计算思维可不依赖电脑",
+        "frontierCategory": "政策与评价",
+        "category": "政策与评价",
+        "date": "2026-12-23",
+        "eventDate": "",
+        "region": "印度",
+        "educationLevels": [
+          "小学教育",
+          "初中教育",
+          "高中阶段教育"
+        ],
+        "stages": [
+          "小学教育",
+          "初中教育",
+          "高中阶段教育"
+        ],
+        "scopeTags": [
+          "跨学段"
+        ],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "官方答复：CBSE 2026–27 三至八年级计算思维与 AI 框架；三至五年级基础计算思维，六至八年级核心 AI 概念；DIKSHA 有24门AI课程，合作新教师课程约1.75万人受训。",
+        "limits": "框架为当学年，答复是本周；人数非学习成效，课程未实测。",
+        "application": "一台教师电脑或纸质分类任务也能演示规则和反例。",
+        "sources": [
+          {
+            "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353944&lang=2&reg=48",
+            "label": "原始来源"
+          }
+        ],
+        "freshness": "本期动态",
+        "evidenceLevel": "研究／报道／机构公告；见具体边界"
+      },
+      {
+        "id": "e013-ftc",
+        "title": "儿童账户的 AI 默认开放不是同意",
+        "frontierCategory": "政策与评价",
+        "category": "政策与评价",
+        "date": "2026-12-24",
+        "eventDate": "",
+        "region": "美国",
+        "educationLevels": [],
+        "stages": [],
+        "scopeTags": [
+          "未限定"
+        ],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "FTC 宣布 Google 同意以10亿美元解决儿童隐私相关指控，并提交拟议命令，要求提供无 Gemini 聊天模式的搜索选项和控制。",
+        "limits": "指控和拟议命令不等于终局裁判；需法院批准签署，未核实际到账或学区功能上线。",
+        "application": "检查儿童工具是否能由家长或学校关闭，尤其资料与语音上传；不使用真实儿童数据做试验。",
+        "sources": [
+          {
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+            "label": "原始来源"
+          }
+        ],
+        "freshness": "本期动态",
+        "evidenceLevel": "研究／报道／机构公告；见具体边界"
+      },
+      {
+        "id": "e013-nyc",
+        "title": "45 分钟 AI 模块与 41 分钟课堂",
+        "frontierCategory": "政策与评价",
+        "category": "政策与评价",
+        "date": "2026-12-21",
+        "eventDate": "",
+        "region": "美国 纽约",
+        "educationLevels": [
+          "高中阶段教育"
+        ],
+        "stages": [
+          "高中阶段教育"
+        ],
+        "scopeTags": [],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "Chalkbeat 记录高中实施 AI 政策的现实反馈，Stuyvesant 教师 Eric Grossman 提及培训模块与课时不匹配。",
+        "limits": "个人学校经验，不是全市效果；此前 K–8 暂停与高中试点分开。",
+        "application": "任何课程先用实际课时测试独立完成及收尾。",
+        "sources": [
+          {
+            "url": "https://www.chalkbeat.org/newyork/2026/12/21/high-school-students-respond-to-nyc-ai-policy/",
+            "label": "原始来源"
+          }
+        ],
+        "freshness": "本期动态",
+        "evidenceLevel": "研究／报道／机构公告；见具体边界"
+      },
+      {
+        "id": "e013-park",
+        "title": "会做练过的题，不等于会新题",
+        "frontierCategory": "技术与研究",
+        "category": "技术与研究",
+        "date": "2026-12-18",
+        "eventDate": "",
+        "region": "韩国",
+        "educationLevels": [
+          "高中阶段教育"
+        ],
+        "stages": [
+          "高中阶段教育"
+        ],
+        "scopeTags": [],
+        "audienceTypes": [
+          "教育工作者"
+        ],
+        "summary": "53名高中生六课研究，报告已练勾股题表现改善但未练三角函数未迁移；38人配对日志中被动接受比例增加。",
+        "limits": "窗口外研究背景；无对照、延迟复测与固定顺序，不能因果外推。",
+        "application": "把新情境的独立作答单列，保留理由。",
+        "sources": [
+          {
+            "url": "https://link.springer.com/article/10.1007/s44217-026-02597-1",
+            "label": "原始来源"
+          }
+        ],
+        "freshness": "窗口外背景",
+        "evidenceLevel": "研究／报道／机构公告；见具体边界"
+      }
+    ],
+    "summaries": [
+      {
+        "title": "阅读与独立判断：会用不代表会学",
+        "summary": "PISA 15岁样本与高校综述提醒区分工具采用、相关性和真实测验。",
+        "target": "e013-pisa"
+      },
+      {
+        "title": "教育技术的边界：先问怎样关闭",
+        "summary": "FTC 拟议和解与儿童账户隐私告知，印度计算思维可在低资源环境实施。",
+        "target": "e013-ftc"
+      },
+      {
+        "title": "深圳作文赛：当 AI 和教师意见相左",
+        "summary": "同乐学校保留教师校准，先看一处误识别而不是光看分数。",
+        "target": "sz013-tong",
+        "page": "shenzhen"
+      },
+      {
+        "title": "创收验证：先交付一项服务再做产品",
+        "summary": "支付平台订阅、公开采购、作者自报与报价分开；重点验证现有课程的教师交接包。",
+        "target": "business-cases",
+        "page": "industry"
+      }
+    ]
+  },
+  "publicFigures": [
+    {
+      "id": "p013-lan",
+      "name": "Andrew S. Lan",
+      "role": "UMass Amherst 计算机科学研究者",
+      "platform": "Vermont Public 访谈",
+      "date": "2026-12-23",
+      "event_date": "",
+      "title": "用真实学生结果优化数学助教",
+      "summary": "访谈介绍数学辅导模型的研发目标；校方确认姓名为 Lan。",
+      "why": "关注 AI 提示与真实学习表现的验证。",
+      "fact_vs_opinion": "来源报道或论文/公告署名；观点与结果分开。",
+      "caveat": "不把机构成效、资助、受训人数或评价意见等同于本人独立效果。",
+      "freshness": "第013期公开动态核验",
+      "verification": "署名、原文或机构明确归属",
+      "source_url": "https://www.vermontpublic.org/2026-12-23/can-ai-help-children-learn-math-better-umass-scientists-got-4-million-to-find-out",
+      "sources": [
+        {
+          "url": "https://www.vermontpublic.org/2026-12-23/can-ai-help-children-learn-math-better-umass-scientists-got-4-million-to-find-out",
+          "label": "原始来源"
+        },
+        {
+          "url": "https://www.umass.edu/news/article/umass-amherst-researchers-garner-4m-grant-toward-ai-math-tutor-based-real-student",
+          "label": "补充依据"
+        }
+      ]
+    },
+    {
+      "id": "p013-mary",
+      "name": "Mary Richardson",
+      "role": "伦敦大学学院教育研究院教授",
+      "platform": "UCL 研究发布",
+      "date": "2026-12-22",
+      "event_date": "",
+      "title": "成绩只是课程改革的一部分",
+      "summary": "参与三地 PISA 2025 问卷及成绩分析，报道强调学业表现以外的问题。",
+      "why": "追踪测评如何涵盖动机、安全和归属。",
+      "fact_vs_opinion": "来源报道或论文/公告署名；观点与结果分开。",
+      "caveat": "不把机构成效、资助、受训人数或评价意见等同于本人独立效果。",
+      "freshness": "第013期公开动态核验",
+      "verification": "署名、原文或机构明确归属",
+      "source_url": "https://www.ucl.ac.uk/news/2026/dec/less-frequent-use-ai-schoolwork-linked-higher-reading-scores",
+      "sources": [
+        {
+          "url": "https://www.ucl.ac.uk/news/2026/dec/less-frequent-use-ai-schoolwork-linked-higher-reading-scores",
+          "label": "原始来源"
+        }
+      ]
+    },
+    {
+      "id": "p013-judith",
+      "name": "Judith Hillier",
+      "role": "牛津大学教育研究者，英格兰 PISA 报告首席作者",
+      "platform": "UCL 研究发布",
+      "date": "2026-12-22",
+      "event_date": "",
+      "title": "熟练、投入、安全和公平要一起看",
+      "summary": "评述英格兰成绩之余，强调学生投入与安全公平环境。",
+      "why": "把课堂评价扩展到学习体验而非单一分数。",
+      "fact_vs_opinion": "来源报道或论文/公告署名；观点与结果分开。",
+      "caveat": "不把机构成效、资助、受训人数或评价意见等同于本人独立效果。",
+      "freshness": "第013期公开动态核验",
+      "verification": "署名、原文或机构明确归属",
+      "source_url": "https://www.ucl.ac.uk/news/2026/dec/less-frequent-use-ai-schoolwork-linked-higher-reading-scores",
+      "sources": [
+        {
+          "url": "https://www.ucl.ac.uk/news/2026/dec/less-frequent-use-ai-schoolwork-linked-higher-reading-scores",
+          "label": "原始来源"
+        }
+      ]
+    },
+    {
+      "id": "p013-puentes",
+      "name": "Ángel Puentes-Puente",
+      "role": "Universidad Dominico Americano 研究生与继续教育部门，综述第一作者",
+      "platform": "Applied Sciences 论文",
+      "date": "2026-12-24",
+      "event_date": "",
+      "title": "采用证据不是成效证据",
+      "summary": "与合作者用 TPACK 框架整理高校生成式AI实践；49项研究/综述，只有3项原始研究测学生计分表现。",
+      "why": "追踪如何设计教师专业发展与实际课堂证据。",
+      "fact_vs_opinion": "来源报道或论文/公告署名；观点与结果分开。",
+      "caveat": "不把机构成效、资助、受训人数或评价意见等同于本人独立效果。",
+      "freshness": "第013期公开动态核验",
+      "verification": "署名、原文或机构明确归属",
+      "source_url": "https://www.mdpi.com/2076-3417/17/1/115",
+      "sources": [
+        {
+          "url": "https://www.mdpi.com/2076-3417/17/1/115",
+          "label": "原始来源"
+        }
+      ]
+    },
+    {
+      "id": "p013-xu",
+      "name": "徐伊琳",
+      "role": "深圳同乐实验学校校长",
+      "platform": "中国新闻周刊采访",
+      "date": "2026-12-24",
+      "event_date": "",
+      "title": "教师必须为每份作文把关",
+      "summary": "将辅助阅卷用于释放教师时间，学校以人工作最终校准。",
+      "why": "留意本地学校怎样将课堂证据与评价结合。",
+      "fact_vs_opinion": "来源报道或论文/公告署名；观点与结果分开。",
+      "caveat": "不把机构成效、资助、受训人数或评价意见等同于本人独立效果。",
+      "freshness": "第013期公开动态核验",
+      "verification": "署名、原文或机构明确归属",
+      "source_url": "https://news.inewsweek.cn/observe/2026-12-24/33804.shtml",
+      "sources": [
+        {
+          "url": "https://news.inewsweek.cn/observe/2026-12-24/33804.shtml",
+          "label": "原始来源"
+        },
+        {
+          "url": "https://www.sz.gov.cn/school/ns/jnygz/content/post_9468201.html",
+          "label": "补充依据"
+        }
+      ]
+    },
+    {
+      "id": "p013-zhang",
+      "name": "张玥",
+      "role": "深圳同乐实验学校初中教学处主任",
+      "platform": "中国新闻周刊采访",
+      "date": "2026-12-24",
+      "event_date": "",
+      "title": "约四成 AI、六成教师评分",
+      "summary": "介绍校内作文比赛决赛综合评分及学生仍认可教师权威。",
+      "why": "关注评分分歧和学生质疑的处理。",
+      "fact_vs_opinion": "来源报道或论文/公告署名；观点与结果分开。",
+      "caveat": "不把机构成效、资助、受训人数或评价意见等同于本人独立效果。",
+      "freshness": "第013期公开动态核验",
+      "verification": "署名、原文或机构明确归属",
+      "source_url": "https://news.inewsweek.cn/observe/2026-12-24/33804.shtml",
+      "sources": [
+        {
+          "url": "https://news.inewsweek.cn/observe/2026-12-24/33804.shtml",
+          "label": "原始来源"
+        }
+      ]
+    },
+    {
+      "id": "p013-liu",
+      "name": "刘春晖",
+      "role": "深圳同乐实验学校数学教师",
+      "platform": "中国新闻周刊采访",
+      "date": "2026-12-24",
+      "event_date": "",
+      "title": "同一类错题之后给针对性任务",
+      "summary": "报道以48人班10人卡在同类题举例，描述AI反馈之后教师个性化辅导。",
+      "why": "实际节省时间与独立复测是否一致，值得观察。",
+      "fact_vs_opinion": "来源报道或论文/公告署名；观点与结果分开。",
+      "caveat": "不把机构成效、资助、受训人数或评价意见等同于本人独立效果。",
+      "freshness": "第013期公开动态核验",
+      "verification": "署名、原文或机构明确归属",
+      "source_url": "https://news.inewsweek.cn/observe/2026-12-24/33804.shtml",
+      "sources": [
+        {
+          "url": "https://news.inewsweek.cn/observe/2026-12-24/33804.shtml",
+          "label": "原始来源"
+        }
+      ]
+    },
+    {
+      "id": "p013-zhao",
+      "name": "赵飞",
+      "role": "中科大附中讯飞小镇学校副校长",
+      "platform": "大皖+报道转载",
+      "date": "2026-12-24",
+      "event_date": "",
+      "title": "AI不应成为孤立特色项目",
+      "summary": "介绍将AI放入整体培养方案的设计；与七年级组织辩论案例同校。",
+      "why": "跟踪学校层面的课程/课堂/评价整合。",
+      "fact_vs_opinion": "来源报道或论文/公告署名；观点与结果分开。",
+      "caveat": "不把机构成效、资助、受训人数或评价意见等同于本人独立效果。",
+      "freshness": "第013期公开动态核验",
+      "verification": "署名、原文或机构明确归属",
+      "source_url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfffvw1202624.shtml",
+      "sources": [
+        {
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfffvw1202624.shtml",
+          "label": "原始来源"
+        }
+      ]
+    },
+    {
+      "id": "p013-xiang",
+      "name": "刘向",
+      "role": "深圳市人工智能产业协会签约导师、蓝旗鱼AI CEO（机构自述）",
+      "platform": "协会结业 recap",
+      "date": "2026-12-22",
+      "event_date": "",
+      "title": "实际岗位把任务、材料、规则和验收讲清",
+      "summary": "协会报告首期 WorkBuddy 营二十余人参与，刘向主讲。",
+      "why": "观察工作流培训怎样交付可复用成果，而非只展示工具。",
+      "fact_vs_opinion": "来源报道或论文/公告署名；观点与结果分开。",
+      "caveat": "不把机构成效、资助、受训人数或评价意见等同于本人独立效果。",
+      "freshness": "第013期公开动态核验",
+      "verification": "署名、原文或机构明确归属",
+      "source_url": "https://www.szaicx.com/zsjz/28025.html",
+      "sources": [
+        {
+          "url": "https://www.szaicx.com/zsjz/28025.html",
+          "label": "原始来源"
+        },
+        {
+          "url": "https://www.szaicx.com/pxdt/27884.html",
+          "label": "补充依据"
+        }
+      ]
+    },
+    {
+      "id": "p013-muf",
+      "name": "Christopher Mufarrige",
+      "role": "美国 FTC 消费者保护局局长（公告署名）",
+      "platform": "FTC 公告",
+      "date": "2026-12-24",
+      "event_date": "",
+      "title": "家长决定儿童如何使用 AI",
+      "summary": "在 Google 拟议和解公告阐明儿童及家长控制权，相关命令需要法院批准。",
+      "why": "追踪儿童默认开放、告知、同意和关闭选项。",
+      "fact_vs_opinion": "来源报道或论文/公告署名；观点与结果分开。",
+      "caveat": "不把机构成效、资助、受训人数或评价意见等同于本人独立效果。",
+      "freshness": "第013期公开动态核验",
+      "verification": "署名、原文或机构明确归属",
+      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+      "sources": [
+        {
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+          "label": "原始来源"
+        }
+      ]
+    }
+  ],
+  "newIdeaIds": [
+    "vibe-013-color",
+    "vibe-013-starloom",
+    "vibe-013-four",
+    "vibe-013-hold",
+    "vibe-013-cut",
+    "vibe-013-tangle",
+    "vibe-013-card",
+    "vibe-013-hidden",
+    "vibe-013-port",
+    "vibe-013-snow",
+    "vibe-013-nine",
+    "vibe-013-pulse",
+    "idea-013-reben",
+    "idea-013-drifter",
+    "idea-013-exit",
+    "idea-013-clay",
+    "idea-013-seed",
+    "idea-013-threads",
+    "idea-013-super",
+    "idea-013-make",
+    "idea-013-finding",
+    "idea-013-mulan"
+  ],
+  "creativeSnapshots": []
+}

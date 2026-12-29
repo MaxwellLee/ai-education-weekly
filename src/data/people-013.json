@@ -1,0 +1,381 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-28",
+  "publicationStatus": "public-edition",
+  "items": [
+    {
+      "id": "p013-lan",
+      "name": "Andrew S. Lan",
+      "identity": "UMass Amherst 计算机科学研究者",
+      "bio": [
+        "UMass Amherst 计算机科学研究者。"
+      ],
+      "contributions": [
+        {
+          "title": "可追溯代表工作",
+          "text": "与合作者推动两年半开源数学助教研发；其教育研究部分被整合进 OpenStax Tutor。",
+          "source": {
+            "title": "出处",
+            "url": "https://www.cics.umass.edu/about/directory/andrew-lan"
+          }
+        }
+      ],
+      "followReason": "关注 AI 提示与真实学习表现的验证。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-28",
+      "profileSources": [
+        {
+          "title": "身份与动态依据",
+          "url": "https://www.umass.edu/news/article/umass-amherst-researchers-garner-4m-grant-toward-ai-math-tutor-based-real-student"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://www.umass.edu/news/article/umass-amherst-researchers-garner-4m-grant-toward-ai-math-tutor-based-real-student",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Andrew S. Lan：暂缺头像",
+        "rightsStatus": "未取得可嵌入的核验头像；不使用热链、合成脸或不明人物截图。",
+        "missingReason": "未取得可嵌入的核验头像；不使用热链、合成脸或不明人物截图。",
+        "publicReuseCleared": false
+      }
+    },
+    {
+      "id": "p013-mary",
+      "name": "Mary Richardson",
+      "identity": "伦敦大学学院教育研究院教授",
+      "bio": [
+        "伦敦大学学院教育研究院教授。"
+      ],
+      "contributions": [
+        {
+          "title": "可追溯代表工作",
+          "text": "参与英格兰、威尔士与北爱尔兰 PISA 2025 数据分析。",
+          "source": {
+            "title": "出处",
+            "url": "https://www.ucl.ac.uk/news/2026/dec/less-frequent-use-ai-schoolwork-linked-higher-reading-scores"
+          }
+        }
+      ],
+      "followReason": "追踪测评如何涵盖动机、安全和归属。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-28",
+      "profileSources": [
+        {
+          "title": "身份与动态依据",
+          "url": "https://www.ucl.ac.uk/news/2026/dec/less-frequent-use-ai-schoolwork-linked-higher-reading-scores"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://www.ucl.ac.uk/news/2026/dec/less-frequent-use-ai-schoolwork-linked-higher-reading-scores",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Mary Richardson：暂缺头像",
+        "rightsStatus": "未取得可嵌入的核验头像；不使用热链、合成脸或不明人物截图。",
+        "missingReason": "未取得可嵌入的核验头像；不使用热链、合成脸或不明人物截图。",
+        "publicReuseCleared": false
+      }
+    },
+    {
+      "id": "p013-judith",
+      "name": "Judith Hillier",
+      "identity": "牛津大学教育研究者，英格兰 PISA 报告首席作者",
+      "bio": [
+        "牛津大学教育研究者，英格兰 PISA 报告首席作者。"
+      ],
+      "contributions": [
+        {
+          "title": "可追溯代表工作",
+          "text": "牵头英格兰 PISA 2025 报告。",
+          "source": {
+            "title": "出处",
+            "url": "https://www.ucl.ac.uk/news/2026/dec/less-frequent-use-ai-schoolwork-linked-higher-reading-scores"
+          }
+        }
+      ],
+      "followReason": "把课堂评价扩展到学习体验而非单一分数。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-28",
+      "profileSources": [
+        {
+          "title": "身份与动态依据",
+          "url": "https://www.ucl.ac.uk/news/2026/dec/less-frequent-use-ai-schoolwork-linked-higher-reading-scores"
+        },
+        {
+          "title": "真实头像来源及许可（未取得图片）",
+          "url": "https://commons.wikimedia.org/wiki/File:Judith_Hillier_on_Institute_of_Physics.jpg"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Judith_Hillier_on_Institute_of_Physics.jpg",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Judith Hillier：暂缺头像",
+        "rightsStatus": "已核 Institute of Physics 视频截图 CC BY 3.0、2022-02-08 许可复核；原图下载及来源页浏览均返回 HTTP 403，暂缺头像。",
+        "missingReason": "已核 Institute of Physics 视频截图 CC BY 3.0、2022-02-08 许可复核；原图下载及来源页浏览均返回 HTTP 403，暂缺头像。",
+        "publicReuseCleared": false
+      }
+    },
+    {
+      "id": "p013-puentes",
+      "name": "Ángel Puentes-Puente",
+      "identity": "Universidad Dominico Americano 研究生与继续教育部门，综述第一作者",
+      "bio": [
+        "Universidad Dominico Americano 研究生与继续教育部门，综述第一作者。"
+      ],
+      "contributions": [
+        {
+          "title": "可追溯代表工作",
+          "text": "共同完成跨数据库筛选并评估研究方法的系统综述。",
+          "source": {
+            "title": "出处",
+            "url": "https://www.mdpi.com/2076-3417/17/1/115"
+          }
+        }
+      ],
+      "followReason": "追踪如何设计教师专业发展与实际课堂证据。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-28",
+      "profileSources": [
+        {
+          "title": "身份与动态依据",
+          "url": "https://www.mdpi.com/2076-3417/17/1/115"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://www.mdpi.com/2076-3417/17/1/115",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Ángel Puentes-Puente：暂缺头像",
+        "rightsStatus": "未取得可嵌入的核验头像；不使用热链、合成脸或不明人物截图。",
+        "missingReason": "未取得可嵌入的核验头像；不使用热链、合成脸或不明人物截图。",
+        "publicReuseCleared": false
+      }
+    },
+    {
+      "id": "p013-xu",
+      "name": "徐伊琳",
+      "identity": "深圳同乐实验学校校长",
+      "bio": [
+        "深圳同乐实验学校校长。"
+      ],
+      "contributions": [
+        {
+          "title": "可追溯代表工作",
+          "text": "报道介绍学校在秋拾杯等场景探索AI辅助评价；不把全校成绩归功个人。",
+          "source": {
+            "title": "出处",
+            "url": "https://news.inewsweek.cn/observe/2026-12-24/33804.shtml"
+          }
+        }
+      ],
+      "followReason": "留意本地学校怎样将课堂证据与评价结合。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-28",
+      "profileSources": [
+        {
+          "title": "身份与动态依据",
+          "url": "https://www.sz.gov.cn/school/ns/jnygz/content/post_9468201.html"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://www.sz.gov.cn/school/ns/jnygz/content/post_9468201.html",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "徐伊琳：暂缺头像",
+        "rightsStatus": "未取得可嵌入的核验头像；不使用热链、合成脸或不明人物截图。",
+        "missingReason": "未取得可嵌入的核验头像；不使用热链、合成脸或不明人物截图。",
+        "publicReuseCleared": false
+      }
+    },
+    {
+      "id": "p013-zhang",
+      "name": "张玥",
+      "identity": "深圳同乐实验学校初中教学处主任",
+      "bio": [
+        "深圳同乐实验学校初中教学处主任。"
+      ],
+      "contributions": [
+        {
+          "title": "可追溯代表工作",
+          "text": "参与介绍初中作文选拔具体流程；无独立公平性或准确率验证。",
+          "source": {
+            "title": "出处",
+            "url": "https://news.inewsweek.cn/observe/2026-12-24/33804.shtml"
+          }
+        }
+      ],
+      "followReason": "关注评分分歧和学生质疑的处理。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-28",
+      "profileSources": [
+        {
+          "title": "身份与动态依据",
+          "url": "https://news.inewsweek.cn/observe/2026-12-24/33804.shtml"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://news.inewsweek.cn/observe/2026-12-24/33804.shtml",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "张玥：暂缺头像",
+        "rightsStatus": "未取得可嵌入的核验头像；不使用热链、合成脸或不明人物截图。",
+        "missingReason": "未取得可嵌入的核验头像；不使用热链、合成脸或不明人物截图。",
+        "publicReuseCleared": false
+      }
+    },
+    {
+      "id": "p013-liu",
+      "name": "刘春晖",
+      "identity": "深圳同乐实验学校数学教师",
+      "bio": [
+        "深圳同乐实验学校数学教师。"
+      ],
+      "contributions": [
+        {
+          "title": "可追溯代表工作",
+          "text": "报告其数学课堂作业反馈与针对性练习实践，自述未独立测时。",
+          "source": {
+            "title": "出处",
+            "url": "https://news.inewsweek.cn/observe/2026-12-24/33804.shtml"
+          }
+        }
+      ],
+      "followReason": "实际节省时间与独立复测是否一致，值得观察。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-28",
+      "profileSources": [
+        {
+          "title": "身份与动态依据",
+          "url": "https://news.inewsweek.cn/observe/2026-12-24/33804.shtml"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://news.inewsweek.cn/observe/2026-12-24/33804.shtml",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "刘春晖：暂缺头像",
+        "rightsStatus": "未取得可嵌入的核验头像；不使用热链、合成脸或不明人物截图。",
+        "missingReason": "未取得可嵌入的核验头像；不使用热链、合成脸或不明人物截图。",
+        "publicReuseCleared": false
+      }
+    },
+    {
+      "id": "p013-zhao",
+      "name": "赵飞",
+      "identity": "中科大附中讯飞小镇学校副校长",
+      "bio": [
+        "中科大附中讯飞小镇学校副校长。"
+      ],
+      "contributions": [
+        {
+          "title": "可追溯代表工作",
+          "text": "学校挂牌合肥高新未来学校后的育人框架；非学校成效验证。",
+          "source": {
+            "title": "出处",
+            "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfffvw1202624.shtml"
+          }
+        }
+      ],
+      "followReason": "跟踪学校层面的课程/课堂/评价整合。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-28",
+      "profileSources": [
+        {
+          "title": "身份与动态依据",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfffvw1202624.shtml"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfffvw1202624.shtml",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "赵飞：暂缺头像",
+        "rightsStatus": "未取得可嵌入的核验头像；不使用热链、合成脸或不明人物截图。",
+        "missingReason": "未取得可嵌入的核验头像；不使用热链、合成脸或不明人物截图。",
+        "publicReuseCleared": false
+      }
+    },
+    {
+      "id": "p013-xiang",
+      "name": "刘向",
+      "identity": "深圳市人工智能产业协会签约导师、蓝旗鱼AI CEO（机构自述）",
+      "bio": [
+        "深圳市人工智能产业协会签约导师、蓝旗鱼AI CEO（机构自述）。"
+      ],
+      "contributions": [
+        {
+          "title": "可追溯代表工作",
+          "text": "组织实际岗位五模块培训；历史20余期500余名学员为招生自述，不是审计证据。",
+          "source": {
+            "title": "出处",
+            "url": "https://www.szaicx.com/pxdt/27884.html"
+          }
+        }
+      ],
+      "followReason": "观察工作流培训怎样交付可复用成果，而非只展示工具。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-28",
+      "profileSources": [
+        {
+          "title": "身份与动态依据",
+          "url": "https://www.szaicx.com/pxdt/27884.html"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://www.szaicx.com/pxdt/27884.html",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "刘向：暂缺头像",
+        "rightsStatus": "未取得可嵌入的核验头像；不使用热链、合成脸或不明人物截图。",
+        "missingReason": "未取得可嵌入的核验头像；不使用热链、合成脸或不明人物截图。",
+        "publicReuseCleared": false
+      }
+    },
+    {
+      "id": "p013-muf",
+      "name": "Christopher Mufarrige",
+      "identity": "美国 FTC 消费者保护局局长（公告署名）",
+      "bio": [
+        "美国 FTC 消费者保护局局长（公告署名）。"
+      ],
+      "contributions": [
+        {
+          "title": "可追溯代表工作",
+          "text": "参与 FTC 儿童隐私执法公告；机构行动，不将全部执法成果归个人。",
+          "source": {
+            "title": "出处",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+          }
+        }
+      ],
+      "followReason": "追踪儿童默认开放、告知、同意和关闭选项。",
+      "followReasonIsEditorial": true,
+      "profileUpdatedAt": "2026-12-28",
+      "profileSources": [
+        {
+          "title": "身份与动态依据",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+        }
+      ],
+      "portrait": {
+        "path": null,
+        "sourcePage": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+        "imageUrl": null,
+        "credit": "",
+        "alt": "Christopher Mufarrige：暂缺头像",
+        "rightsStatus": "未取得可嵌入的核验头像；不使用热链、合成脸或不明人物截图。",
+        "missingReason": "未取得可嵌入的核验头像；不使用热链、合成脸或不明人物截图。",
+        "publicReuseCleared": false
+      }
+    }
+  ]
+}

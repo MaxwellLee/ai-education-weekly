@@ -111,7 +111,14 @@ for iid,e in editorials.items():
   assert all(people[u['itemId']][k]==v for k,v in u['before'].items())
   assert u['sources'] and all(s['url'].startswith('https://') and s.get('title') for s in u['sources'])
 for p in profiles['items']:
- if p['portrait'].get('path') and not p['id'].startswith('p009-'):
+ if p['id'].startswith('p013-'):
+  im=p['portrait']
+  if im.get('path'):
+   assert im.get('publicReuseCleared') is True
+   assert im.get('licenseUrl','').startswith('https://') and im.get('credit','').strip() and im.get('sourcePage','').startswith('https://')
+   assert im.get('licenseName','').strip()
+  else:assert not im.get('publicReuseCleared')
+ elif p['portrait'].get('path') and not p['id'].startswith('p009-'):
   assert p['portrait'].get('publicReuseCleared') is False
   assert any(word in p['portrait']['rightsStatus'] for word in ['未确认','未独立确认','未核实'])
 print('PASS: evidence supplements retain exact prior values; all portrait sources and unconfirmed reuse-permission status are explicit.')

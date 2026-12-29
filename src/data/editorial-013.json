@@ -1,0 +1,87 @@
+{
+  "issues": {
+    "013": {
+      "experiments": [
+        {
+          "id": "t013-reading",
+          "title": "先自己概括，再看AI摘要",
+          "audience": "初中教师",
+          "estimatedMinutes": "6 分钟（编辑估计）",
+          "steps": "两段原创短文，学生先写一句；读AI建议后改一句，再独立概括不同段落。",
+          "verificationGoal": "区分有提示与独立状态，并解释为何改。",
+          "sourceIds": [
+            "e013-pisa"
+          ],
+          "status": "编辑建议，未实测"
+        },
+        {
+          "id": "t013-route",
+          "title": "算一算辩论方案可否按时",
+          "audience": "初中教师",
+          "estimatedMinutes": "8 分钟（编辑估计）",
+          "steps": "三组各5分钟，转场2次各2分钟；16分钟房间。学生拒绝缩短到4分钟的违规方案，提出替代。",
+          "verificationGoal": "总时间满足限制并说明哪项必须保留。",
+          "sourceIds": [
+            "e013-debate"
+          ],
+          "status": "编辑建议，未实测"
+        },
+        {
+          "id": "t013-privacy",
+          "title": "关掉工具仍能做完",
+          "audience": "低幼、小学教研与教师",
+          "estimatedMinutes": "5 分钟（编辑估计）",
+          "steps": "用虚构样张，关闭生成器/麦克风，教师读原句并带领孩子用纸面完成。",
+          "verificationGoal": "新老师只凭样张能重述儿童选择，不上传真实语音。",
+          "sourceIds": [
+            "e013-ftc"
+          ],
+          "status": "编辑建议，未实测"
+        }
+      ],
+      "changes": {
+        "baselineIssue": "012",
+        "baselineDate": "2026-12-21",
+        "status": "compared",
+        "items": [
+          {
+            "title": "继续追问撤掉AI后的独立表现",
+            "previous": "第012期研究生对照与儿童范围综述讨论迁移评价。",
+            "current": "本期PISA关联与高校综述进一步区分实际学习表现和采用证据，并非对相同项目重测。",
+            "changeType": "补充证据 · 非同一研究更新",
+            "sourceDate": "2026-12-22",
+            "sources": [
+              {
+                "url": "https://www.ucl.ac.uk/news/2026/dec/less-frequent-use-ai-schoolwork-linked-higher-reading-scores",
+                "label": "原始来源"
+              },
+              {
+                "url": "https://www.mdpi.com/2076-3417/17/1/115",
+                "label": "补充依据"
+              }
+            ],
+            "firstIssue": "012",
+            "firstItemId": "e012-lyu",
+            "previousIssue": "012",
+            "previousItemId": "e012-lyu"
+          }
+        ]
+      },
+      "revisionLog": [
+        {
+          "date": "2026-12-28",
+          "version": "013-private-1",
+          "type": "一期新增／私人预览",
+          "summary": "保留公开012历史，新增创意和行业档案；图卡为原创示意；暂缺真实头像明示，未经许可不公开。"
+        },
+        {
+          "date": "2026-12-29",
+          "version": "013-public-1",
+          "type": "公开发布",
+          "summary": "经本期明确授权发布；保留往期历史，新增图卡均为原创机制示意而非截图；未取得真实头像不嵌入。"
+        }
+      ],
+      "factCorrections": []
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "issueId": "013",
+  "verifiedAt": "2026-12-28",
+  "coverageNote": "区属实践、高校展映、采购与展览分开；同一项目跨栏目仅关联。",
+  "items": [
+    {
+      "id": "sz013-tong",
+      "districts": [
+        "南山区"
+      ],
+      "publishedDate": "2026-12-24",
+      "eventDate": "比赛具体日未核",
+      "stage": "初中",
+      "type": "校方实践采访",
+      "organizations": "同乐实验学校",
+      "peopleCompanies": "徐伊琳、张玥、刘春晖",
+      "title": "AI十佳与教师评分并列",
+      "summary": "初中500余篇作文，按年级独立选出10篇，教师另选；决赛约4:6，学生发现一处AI错读字。",
+      "relevance": "用一段成人虚构文本核一处误读，保留修改理由。",
+      "limits": "未核模型、评分量规、公平性及真实教学增益。",
+      "sources": [
+        {
+          "url": "https://news.inewsweek.cn/observe/2026-12-24/33804.shtml",
+          "label": "原始来源"
+        }
+      ],
+      "freshness": "current",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "sz013-cuizhu",
+      "districts": [
+        "罗湖区"
+      ],
+      "publishedDate": "2026-12-21",
+      "eventDate": "2026-12-18",
+      "stage": "小学（具体年级未核）",
+      "type": "教研活动报道",
+      "organizations": "翠竹外国语实验学校",
+      "peopleCompanies": "牛姗姗（课例教师）",
+      "title": "线上美术馆让英语阅读和表达相连",
+      "summary": "同一节英语教研用交互网页和 ClassIn 完成读写反馈，老师根据任务完成情况调整。",
+      "relevance": "比较作品时请学生先说明证据再写介绍卡。",
+      "limits": "两篇报道同一课，不重复计；未核学生成绩、年级及独立结果。",
+      "sources": [
+        {
+          "url": "https://szlh.edu.cn/news/128987-128-1096705",
+          "label": "原始来源"
+        },
+        {
+          "url": "https://szlh.edu.cn/news/128980-128-918002",
+          "label": "补充依据"
+        }
+      ],
+      "freshness": "current",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "sz013-teacher",
+      "districts": [
+        "市级"
+      ],
+      "publishedDate": "2026-12-23",
+      "eventDate": "中标公告",
+      "stage": "教育工作者（含幼儿园）",
+      "type": "采购结果",
+      "organizations": "深圳市教育局",
+      "peopleCompanies": "华中师范大学",
+      "title": "教师AI课程采购已出结果",
+      "summary": "预算19.8万元，华中师范大学中标19.2万元含税；≥30门课、99×45分钟，视频、课件、测试及权利文件，永久使用。",
+      "relevance": "对比课程交付质量，不当作个人可接项目。",
+      "limits": "合同、交付、验收、回款未核；不允许转分包，非开放机会。",
+      "sources": [
+        {
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/tzgg/content/post_13126007.html",
+          "label": "原始来源"
+        }
+      ],
+      "freshness": "current",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "sz013-longhua",
+      "districts": [
+        "龙华区"
+      ],
+      "publishedDate": "2026-12-25",
+      "eventDate": "近日（原文未标日）",
+      "stage": "青少年，具体年龄未报",
+      "type": "研学实践",
+      "organizations": "美中AI产学研基地",
+      "peopleCompanies": "香港青少年",
+      "title": "轮式机器人代码反复测试",
+      "summary": "区教育局报道半日研学，包含参观和编程测试。",
+      "relevance": "关注学生自己改动代码后如何验收，而非开场展示。",
+      "limits": "具体作品、学段、班额、费用、效果未报。",
+      "sources": [
+        {
+          "url": "https://www.szlhq.gov.cn/lhjyj/gkmlpt/content/13/13128/post_13128715.html",
+          "label": "原始来源"
+        }
+      ],
+      "freshness": "current",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "sz013-szu",
+      "districts": [
+        "南山区"
+      ],
+      "publishedDate": "2026-12-25",
+      "eventDate": "2026-12-25",
+      "stage": "高等教育",
+      "type": "影像节颁奖",
+      "organizations": "深圳大学传播学院、香港学院",
+      "peopleCompanies": "陈一鸣、何天平等",
+      "title": "大学生AI影像作品展",
+      "summary": "围绕人、城、海，33部作品分四档获奖，另设人气奖。",
+      "relevance": "可参考创作题目和评审维度，不把赛事当幼小成效。",
+      "limits": "未查到可播放原片及个人制作分工。",
+      "sources": [
+        {
+          "url": "https://news.szu.edu.cn/info/1004/15700.htm",
+          "label": "原始来源"
+        },
+        {
+          "url": "https://www.chinanews.com.cn/cul/2026/12-25/10754993.shtml",
+          "label": "补充依据"
+        }
+      ],
+      "freshness": "current",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "sz013-aict",
+      "districts": [
+        "南山区"
+      ],
+      "publishedDate": "2026-12-26",
+      "eventDate": "12月26–28日",
+      "stage": "未限定",
+      "type": "公开展览",
+      "organizations": "欢乐海岸 O’PLAZA",
+      "peopleCompanies": "AICT/文博会",
+      "title": "创意成果矩阵开幕",
+      "summary": "报道12月26日开幕，展期至28日，公众免费；二楼计划呈现黑客松和AI视频。",
+      "relevance": "关注创作者展示作品和交互如何讲清，不把计划展位等于实测。",
+      "limits": "具体展位和当日时段未核；截止日前的安排可能变化。",
+      "sources": [
+        {
+          "url": "https://www.thepaper.cn/newsDetail_forward_34793889",
+          "label": "原始来源"
+        },
+        {
+          "url": "https://www.hkcd.com.hk/hkcdweb/content/2026/12/18/content_8791186.html",
+          "label": "补充依据"
+        }
+      ],
+      "freshness": "current",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "sz013-dragon",
+      "districts": [
+        "南山区"
+      ],
+      "publishedDate": "2026-12-25",
+      "eventDate": "已出中标公告",
+      "stage": "未限定",
+      "type": "采购结果",
+      "organizations": "龙珠学校",
+      "peopleCompanies": "荟课教育",
+      "title": "课后服务艺科类采购已中标",
+      "summary": "中标59.3万元，最高报价而综合81.39分；最低报价50.106万元，综合47分。2025同校同名项目同一供应商。",
+      "relevance": "招标技术40、商务50、价格10，比较准入和交付，不把最高预算视作个人收入。",
+      "limits": "无AI单项、签约、验收和回款证据；已截标。",
+      "sources": [
+        {
+          "url": "https://www.szns.gov.cn/xxgk/bmxxgk/qjyj/qtgk_157913/jypx/tzgg/zbzbgg/content/post_13128721.html",
+          "label": "原始来源"
+        },
+        {
+          "url": "https://www.szns.gov.cn/bsfw/ztfw/jypx/tzgg28/zbzbgg/content/post_12533550.html",
+          "label": "补充依据"
+        }
+      ],
+      "freshness": "current",
+      "lastVerified": "2026-12-28"
+    }
+  ]
+}

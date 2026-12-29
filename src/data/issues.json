@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "latestIssueId": "012",
-  "libraryAsOf": "2026-12-21",
+  "latestIssueId": "013",
+  "libraryAsOf": "2026-12-28",
   "issues": [
     {
       "id": "001",
@@ -86,6 +86,13 @@
       "date": "2026-12-21",
       "title": "AI 帮忙之后，学生能不能自己做？",
       "file": "issues/012.json"
+    },
+    {
+      "id": "013",
+      "number": 13,
+      "date": "2026-12-28",
+      "title": "把 AI 的答案变成可验证的证据",
+      "file": "issues/013.json"
     }
   ]
 }

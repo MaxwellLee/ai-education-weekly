@@ -1,5 +1,5 @@
 {
-  "cutoff": "2026-12-21T09:00:00+08:00",
+  "cutoff": "2026-12-28T09:00:00+08:00",
   "title": "有趣实用AI创意精选",
   "editorialNote": "独立维护课堂创意与 Vibe Coding 创意；本期与旧库去重。",
   "imageRightsNote": "每项图片保留来源、署名及权利状态；未确认公开复用许可不表示已获转载授权。",
@@ -15457,10 +15457,1412 @@
       "reproductionStatus": "编辑整理，未实测。",
       "evidenceType": "机构或作者展示的已完成作品",
       "tested": false
+    },
+    {
+      "id": "vibe-013-color",
+      "title": "Color Match Game：李子也能用三次盲猜调色",
+      "author": "chatbase",
+      "firstIssue": "013",
+      "relatedIssues": [
+        "013"
+      ],
+      "date": "2026-12-26–27 · 作者近期展示",
+      "originalDate": "2026-12-26–27 · 作者近期展示",
+      "dateNote": "按作者发布/展示或历史来源日期，不把首次收录当首发。",
+      "firstSeen": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "HSL三滑杆，底色圆点排除光影；经典五种水果，三次盲猜提交后才显示分数。",
+      "play": "HSL三滑杆，底色圆点排除光影；经典五种水果，三次盲猜提交后才显示分数。",
+      "reproduce": "做三块原创色卡，先调一个参数再看反馈，预留视觉无障碍文字。",
+      "education": "原创机制迁移建议。年龄不明，不宣称教学效果。教师先核内容、工具适龄与数据边界。",
+      "tools": [
+        "Codex参与游戏开发与介绍；网页实现细节未核。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是原作年龄承诺。",
+      "difficulty": "入门至进阶：复现一个机制，不复刻素材",
+      "difficultyGroup": "分层",
+      "sources": [
+        {
+          "url": "https://colormatchgame.net/zh/",
+          "label": "原始来源"
+        },
+        {
+          "url": "https://v2ex.com/t/1267882",
+          "label": "补充依据"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue013/vibe-013-color.svg",
+        "sourceUrl": "https://colormatchgame.net/zh/",
+        "sourcePage": "https://colormatchgame.net/zh/",
+        "credit": "本刊原创机制示意；非原作截图，原作见链接",
+        "alt": "Color Match Game：李子也能用三次盲猜调色 机制示意",
+        "rightsStatus": "不复制原作；公开复用权未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立试玩、播放、实测 AI 或手机；原作复用未核。成品页面或作者来源可核，部分仅平台索引。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录 · 作者展示/发布",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品及AI开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-013-starloom",
+      "title": "Starloom：旋转方片覆盖星星",
+      "author": "yaohongli3690-web",
+      "firstIssue": "013",
+      "relatedIssues": [
+        "013"
+      ],
+      "date": "2026-12-21",
+      "originalDate": "2026-12-21",
+      "dateNote": "按作者发布/展示或历史来源日期，不把首次收录当首发。",
+      "firstSeen": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "选择、旋转、摆放带圆环的方片；覆盖星星不重叠，作者展示撤销、提示、双语。",
+      "play": "选择、旋转、摆放带圆环的方片；覆盖星星不重叠，作者展示撤销、提示、双语。",
+      "reproduce": "用三枚纸片试摆；同伴指出冲突并移动一片。",
+      "education": "原创机制迁移建议。年龄不明，不宣称教学效果。教师先核内容、工具适龄与数据边界。",
+      "tools": [
+        "AI代码、布局、文案、程序绘图和声效（作者披露）；不推断运行时AI。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是原作年龄承诺。",
+      "difficulty": "入门至进阶：复现一个机制，不复刻素材",
+      "difficultyGroup": "分层",
+      "sources": [
+        {
+          "url": "https://yaohongli3690-web.itch.io/starloom",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue013/vibe-013-starloom.svg",
+        "sourceUrl": "https://yaohongli3690-web.itch.io/starloom",
+        "sourcePage": "https://yaohongli3690-web.itch.io/starloom",
+        "credit": "本刊原创机制示意；非原作截图，原作见链接",
+        "alt": "Starloom：旋转方片覆盖星星 机制示意",
+        "rightsStatus": "不复制原作；公开复用权未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立试玩、播放、实测 AI 或手机；原作复用未核。成品页面或作者来源可核，部分仅平台索引。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录 · 作者展示/发布",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品及AI开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-013-four",
+      "title": "Four Hands：让另一个人也能领着做",
+      "author": "markli007",
+      "firstIssue": "013",
+      "relatedIssues": [
+        "013"
+      ],
+      "date": "2026-12-22",
+      "originalDate": "2026-12-22",
+      "dateNote": "按作者发布/展示或历史来源日期，不把首次收录当首发。",
+      "firstSeen": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "陶艺内外手配合，角色从长辈示范转为学习者引领；作者列出单人、同屏和在线配对。",
+      "play": "陶艺内外手配合，角色从长辈示范转为学习者引领；作者列出单人、同屏和在线配对。",
+      "reproduce": "用两人纸模各负责一处；交换领导权，不让儿童进入陌生人房间。",
+      "education": "原创机制迁移建议。年龄不明，不宣称教学效果。教师先核内容、工具适龄与数据边界。",
+      "tools": [
+        "Claude故事设计、Codex代码/声音、Hyper3D Rodin人物、ACE Music（作者披露，不复制原曲）。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是原作年龄承诺。",
+      "difficulty": "入门至进阶：复现一个机制，不复刻素材",
+      "difficultyGroup": "分层",
+      "sources": [
+        {
+          "url": "https://markli007.itch.io/four-hands",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue013/vibe-013-four.svg",
+        "sourceUrl": "https://markli007.itch.io/four-hands",
+        "sourcePage": "https://markli007.itch.io/four-hands",
+        "credit": "本刊原创机制示意；非原作截图，原作见链接",
+        "alt": "Four Hands：让另一个人也能领着做 机制示意",
+        "rightsStatus": "不复制原作；公开复用权未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立试玩、播放、实测 AI 或手机；原作复用未核。成品页面或作者来源可核，部分仅平台索引。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录 · 作者展示/发布",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品及AI开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-013-hold",
+      "title": "Hold My Shape：在合作中变形",
+      "author": "eumyuki",
+      "firstIssue": "013",
+      "relatedIssues": [
+        "013"
+      ],
+      "date": "2026-12-22",
+      "originalDate": "2026-12-22",
+      "dateNote": "按作者发布/展示或历史来源日期，不把首次收录当首发。",
+      "firstSeen": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "单人控制，与游戏内伙伴合并、拆分形状。",
+      "play": "单人控制，与游戏内伙伴合并、拆分形状。",
+      "reproduce": "限定一个伙伴、两种形状、一个障碍，先画设计流程。",
+      "education": "原创机制迁移建议。年龄不明，不宣称教学效果。教师先核内容、工具适龄与数据边界。",
+      "tools": [
+        "作者披露AI协助设计、代码、视觉、声音及测试；游戏中伙伴不等于运行时大模型。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是原作年龄承诺。",
+      "difficulty": "入门至进阶：复现一个机制，不复刻素材",
+      "difficultyGroup": "分层",
+      "sources": [
+        {
+          "url": "https://eumyuki.itch.io/hold-my-shape",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue013/vibe-013-hold.svg",
+        "sourceUrl": "https://eumyuki.itch.io/hold-my-shape",
+        "sourcePage": "https://eumyuki.itch.io/hold-my-shape",
+        "credit": "本刊原创机制示意；非原作截图，原作见链接",
+        "alt": "Hold My Shape：在合作中变形 机制示意",
+        "rightsStatus": "不复制原作；公开复用权未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立试玩、播放、实测 AI 或手机；原作复用未核。成品页面或作者来源可核，部分仅平台索引。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录 · 作者展示/发布",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品及AI开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-013-cut",
+      "title": "Cut to Bloom：折叠剪纸的对称花",
+      "author": "FENGJIA666",
+      "firstIssue": "013",
+      "relatedIssues": [
+        "013"
+      ],
+      "date": "2026-12-21",
+      "originalDate": "2026-12-21",
+      "dateNote": "按作者发布/展示或历史来源日期，不把首次收录当首发。",
+      "firstSeen": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "折叠、裁剪、展开，十道花形谜题，作者列出 Studio PNG。",
+      "play": "折叠、裁剪、展开，十道花形谜题，作者列出 Studio PNG。",
+      "reproduce": "用原创几何花瓣做一次折剪预判，展开后比对。",
+      "education": "原创机制迁移建议。年龄不明，不宣称教学效果。教师先核内容、工具适龄与数据边界。",
+      "tools": [
+        "Codex设计、代码、图形、声音、文字和测试；作者披露。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是原作年龄承诺。",
+      "difficulty": "入门至进阶：复现一个机制，不复刻素材",
+      "difficultyGroup": "分层",
+      "sources": [
+        {
+          "url": "https://fengjia666.itch.io/cut-to-bloom",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue013/vibe-013-cut.svg",
+        "sourceUrl": "https://fengjia666.itch.io/cut-to-bloom",
+        "sourcePage": "https://fengjia666.itch.io/cut-to-bloom",
+        "credit": "本刊原创机制示意；非原作截图，原作见链接",
+        "alt": "Cut to Bloom：折叠剪纸的对称花 机制示意",
+        "rightsStatus": "不复制原作；公开复用权未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立试玩、播放、实测 AI 或手机；原作复用未核。成品页面或作者来源可核，部分仅平台索引。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录 · 作者展示/发布",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品及AI开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-013-tangle",
+      "title": "Tangle Flow：线会交叉但球会挡路",
+      "author": "alimithademre",
+      "firstIssue": "013",
+      "relatedIssues": [
+        "013"
+      ],
+      "date": "2026-12-21",
+      "originalDate": "2026-12-21",
+      "dateNote": "按作者发布/展示或历史来源日期，不把首次收录当首发。",
+      "firstSeen": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "50关原型，球体阻挡路线而非线条交叉；作者声称做过可解性验证。",
+      "play": "50关原型，球体阻挡路线而非线条交叉；作者声称做过可解性验证。",
+      "reproduce": "先做3球2路径静态局，写出可解性测试。",
+      "education": "原创机制迁移建议。年龄不明，不宣称教学效果。教师先核内容、工具适龄与数据边界。",
+      "tools": [
+        "人工设计、Claude Code编程、ChatGPT美术。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是原作年龄承诺。",
+      "difficulty": "入门至进阶：复现一个机制，不复刻素材",
+      "difficultyGroup": "分层",
+      "sources": [
+        {
+          "url": "https://alimithademre.itch.io/tangle-flow",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue013/vibe-013-tangle.svg",
+        "sourceUrl": "https://alimithademre.itch.io/tangle-flow",
+        "sourcePage": "https://alimithademre.itch.io/tangle-flow",
+        "credit": "本刊原创机制示意；非原作截图，原作见链接",
+        "alt": "Tangle Flow：线会交叉但球会挡路 机制示意",
+        "rightsStatus": "不复制原作；公开复用权未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立试玩、播放、实测 AI 或手机；原作复用未核。成品页面或作者来源可核，部分仅平台索引。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录 · 作者展示/发布",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品及AI开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-013-card",
+      "title": "Cardbound：可玩的两英雄免费卡牌 DEMO",
+      "author": "ianservie",
+      "firstIssue": "013",
+      "relatedIssues": [
+        "013"
+      ],
+      "date": "2026-12-21",
+      "originalDate": "2026-12-21",
+      "dateNote": "按作者发布/展示或历史来源日期，不把首次收录当首发。",
+      "firstSeen": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "免费浏览器演示，两个英雄、三个领域；有简体中文等语言，挑战到第三首领。",
+      "play": "免费浏览器演示，两个英雄、三个领域；有简体中文等语言，挑战到第三首领。",
+      "reproduce": "一屏、三张原创规则卡，测试首次体验者是否明白每张牌。",
+      "education": "原创机制迁移建议。年龄不明，不宣称教学效果。教师先核内容、工具适龄与数据边界。",
+      "tools": [
+        "Claude代码/文本/翻译/程序图，ElevenLabs配音；作者称音乐人工授权。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是原作年龄承诺。",
+      "difficulty": "入门至进阶：复现一个机制，不复刻素材",
+      "difficultyGroup": "分层",
+      "sources": [
+        {
+          "url": "https://ianservie.itch.io/cardbound",
+          "label": "原始来源"
+        },
+        {
+          "url": "https://ianservie.itch.io/cardbound/devlog/1888101/the-cardbound-demo-is-out",
+          "label": "补充依据"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue013/vibe-013-card.svg",
+        "sourceUrl": "https://ianservie.itch.io/cardbound",
+        "sourcePage": "https://ianservie.itch.io/cardbound",
+        "credit": "本刊原创机制示意；非原作截图，原作见链接",
+        "alt": "Cardbound：可玩的两英雄免费卡牌 DEMO 机制示意",
+        "rightsStatus": "不复制原作；公开复用权未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立试玩、播放、实测 AI 或手机；原作复用未核。成品页面或作者来源可核，部分仅平台索引。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录 · 作者展示/发布",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品及AI开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-013-hidden",
+      "title": "Hidden States：找出一句话里多余的第二个答案",
+      "author": "Spareround Studio",
+      "firstIssue": "013",
+      "relatedIssues": [
+        "013"
+      ],
+      "date": "2026-12-21 / 22 更新",
+      "originalDate": "2026-12-21 / 22 更新",
+      "dateNote": "按作者发布/展示或历史来源日期，不把首次收录当首发。",
+      "firstSeen": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "108句覆盖18州；开发日志展示 Utah/Maine 双答案漏洞，以及局部改词后消除歧义。",
+      "play": "108句覆盖18州；开发日志展示 Utah/Maine 双答案漏洞，以及局部改词后消除歧义。",
+      "reproduce": "儿童可用原创图形符号串，改最后一个符号并让同伴查所有相邻三格。",
+      "education": "原创机制迁移建议。年龄不明，不宣称教学效果。教师先核内容、工具适龄与数据边界。",
+      "tools": [
+        "作者披露 AI 代码、文本、图和验证器。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是原作年龄承诺。",
+      "difficulty": "入门至进阶：复现一个机制，不复刻素材",
+      "difficultyGroup": "分层",
+      "sources": [
+        {
+          "url": "https://spareroundstudio.itch.io/hidden-states",
+          "label": "原始来源"
+        },
+        {
+          "url": "https://spareroundstudio.itch.io/hidden-states/devlog/1890631/can-you-spot-two-us-states-in-one-sentence-a-hidden-states-clue-workshop",
+          "label": "补充依据"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue013/vibe-013-hidden.svg",
+        "sourceUrl": "https://spareroundstudio.itch.io/hidden-states",
+        "sourcePage": "https://spareroundstudio.itch.io/hidden-states",
+        "credit": "本刊原创机制示意；非原作截图，原作见链接",
+        "alt": "Hidden States：找出一句话里多余的第二个答案 机制示意",
+        "rightsStatus": "不复制原作；公开复用权未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立试玩、播放、实测 AI 或手机；原作复用未核。成品页面或作者来源可核，部分仅平台索引。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录 · 作者展示/发布",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品及AI开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-013-port",
+      "title": "PortDock：本地项目整理成卡片",
+      "author": "QingYuya",
+      "firstIssue": "013",
+      "relatedIssues": [
+        "013"
+      ],
+      "date": "2026-12-22 v0.1.0",
+      "originalDate": "2026-12-22 v0.1.0",
+      "dateNote": "按作者发布/展示或历史来源日期，不把首次收录当首发。",
+      "firstSeen": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "Agent自动化"
+      ],
+      "summary": "本地 Node / Electron 项目画廊，端口、启动停止、日志及封面，Windows x64 发布页列文件与校验。",
+      "play": "本地 Node / Electron 项目画廊，端口、启动停止、日志及封面，Windows x64 发布页列文件与校验。",
+      "reproduce": "先用三条假项目做状态卡和端口冲突提示，别把私有日志发给模型。",
+      "education": "原创机制迁移建议。年龄不明，不宣称教学效果。教师先核内容、工具适龄与数据边界。",
+      "tools": [
+        "作者披露 AI 开发；MIT repo，未安装、未核安全。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是原作年龄承诺。",
+      "difficulty": "入门至进阶：复现一个机制，不复刻素材",
+      "difficultyGroup": "分层",
+      "sources": [
+        {
+          "url": "https://github.com/QingYuya/portdock",
+          "label": "原始来源"
+        },
+        {
+          "url": "https://www.v2ex.com/t/1266701",
+          "label": "补充依据"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue013/vibe-013-port.svg",
+        "sourceUrl": "https://github.com/QingYuya/portdock",
+        "sourcePage": "https://github.com/QingYuya/portdock",
+        "credit": "本刊原创机制示意；非原作截图，原作见链接",
+        "alt": "PortDock：本地项目整理成卡片 机制示意",
+        "rightsStatus": "不复制原作；公开复用权未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立试玩、播放、实测 AI 或手机；原作复用未核。成品页面或作者来源可核，部分仅平台索引。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录 · 作者展示/发布",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品及AI开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-013-snow",
+      "title": "Snowball Crescendo：先看发射方向再弹跳",
+      "author": "reodesuxz",
+      "firstIssue": "013",
+      "relatedIssues": [
+        "013"
+      ],
+      "date": "2026-12-23",
+      "originalDate": "2026-12-23",
+      "dateNote": "按作者发布/展示或历史来源日期，不把首次收录当首发。",
+      "firstSeen": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "雪团方向预览、四种大小，反弹玩法。",
+      "play": "雪团方向预览、四种大小，反弹玩法。",
+      "reproduce": "比较发射前后路径；只做三个障碍与一次重置。",
+      "education": "原创机制迁移建议。年龄不明，不宣称教学效果。教师先核内容、工具适龄与数据边界。",
+      "tools": [
+        "Google Antigravity 代码、文本、部分艺术/声音；另列第三方制作署名。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是原作年龄承诺。",
+      "difficulty": "入门至进阶：复现一个机制，不复刻素材",
+      "difficultyGroup": "分层",
+      "sources": [
+        {
+          "url": "https://reodesuxz.itch.io/snowball-crescendo",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue013/vibe-013-snow.svg",
+        "sourceUrl": "https://reodesuxz.itch.io/snowball-crescendo",
+        "sourcePage": "https://reodesuxz.itch.io/snowball-crescendo",
+        "credit": "本刊原创机制示意；非原作截图，原作见链接",
+        "alt": "Snowball Crescendo：先看发射方向再弹跳 机制示意",
+        "rightsStatus": "不复制原作；公开复用权未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立试玩、播放、实测 AI 或手机；原作复用未核。成品页面或作者来源可核，部分仅平台索引。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录 · 作者展示/发布",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品及AI开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-013-nine",
+      "title": "Nine Little Suns：翻转一个点牵动邻居",
+      "author": "NeoUltraWork",
+      "firstIssue": "013",
+      "relatedIssues": [
+        "013"
+      ],
+      "date": "2026-12-21",
+      "originalDate": "2026-12-21",
+      "dateNote": "按作者发布/展示或历史来源日期，不把首次收录当首发。",
+      "firstSeen": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "3×3 正交邻居翻转，角3个、边4个、中心5个（含自己），有撤销与重置。",
+      "play": "3×3 正交邻居翻转，角3个、边4个、中心5个（含自己），有撤销与重置。",
+      "reproduce": "先用九枚纸圆片，记录一次动作改变几个格。",
+      "education": "原创机制迁移建议。年龄不明，不宣称教学效果。教师先核内容、工具适龄与数据边界。",
+      "tools": [
+        "Codex设计、代码、图、声音、文本；作者披露。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是原作年龄承诺。",
+      "difficulty": "入门至进阶：复现一个机制，不复刻素材",
+      "difficultyGroup": "分层",
+      "sources": [
+        {
+          "url": "https://neoultrawork.itch.io/nine-little-suns",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue013/vibe-013-nine.svg",
+        "sourceUrl": "https://neoultrawork.itch.io/nine-little-suns",
+        "sourcePage": "https://neoultrawork.itch.io/nine-little-suns",
+        "credit": "本刊原创机制示意；非原作截图，原作见链接",
+        "alt": "Nine Little Suns：翻转一个点牵动邻居 机制示意",
+        "rightsStatus": "不复制原作；公开复用权未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立试玩、播放、实测 AI 或手机；原作复用未核。成品页面或作者来源可核，部分仅平台索引。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录 · 作者展示/发布",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品及AI开发披露",
+      "tested": false
+    },
+    {
+      "id": "vibe-013-pulse",
+      "title": "Pulse Sprint：固定序列比个人前一轮",
+      "author": "jakey2k5",
+      "firstIssue": "013",
+      "relatedIssues": [
+        "013"
+      ],
+      "date": "2026-12-23",
+      "originalDate": "2026-12-23",
+      "dateNote": "按作者发布/展示或历史来源日期，不把首次收录当首发。",
+      "firstSeen": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "category": "Vibe Coding 小作品",
+      "categories": [
+        "Vibe Coding 小作品",
+        "互动游戏"
+      ],
+      "summary": "四轨道、90秒相同序列，作者据称支持触屏。",
+      "play": "四轨道、90秒相同序列，作者据称支持触屏。",
+      "reproduce": "用四个按键做20秒序列，先比较同一输入是否一致。",
+      "education": "原创机制迁移建议。年龄不明，不宣称教学效果。教师先核内容、工具适龄与数据边界。",
+      "tools": [
+        "作者自述Codex代码/文本/图形/效果，与平台 No AI 标签冲突，需保留；不推断运行时AI。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是原作年龄承诺。",
+      "difficulty": "入门至进阶：复现一个机制，不复刻素材",
+      "difficultyGroup": "分层",
+      "sources": [
+        {
+          "url": "https://jakey2k5.itch.io/pulse-sprint",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue013/vibe-013-pulse.svg",
+        "sourceUrl": "https://jakey2k5.itch.io/pulse-sprint",
+        "sourcePage": "https://jakey2k5.itch.io/pulse-sprint",
+        "credit": "本刊原创机制示意；非原作截图，原作见链接",
+        "alt": "Pulse Sprint：固定序列比个人前一轮 机制示意",
+        "rightsStatus": "不复制原作；公开复用权未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立试玩、播放、实测 AI 或手机；原作复用未核。成品页面或作者来源可核，部分仅平台索引。平台AI标签与作者说明冲突；仅作为披露冲突样本。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录 · 作者展示/发布",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "作者成品及AI开发披露",
+      "tested": false
+    },
+    {
+      "id": "idea-013-reben",
+      "title": "AI Am I?：把虚构博物馆标签变成实体作品",
+      "author": "Alexander Reben",
+      "firstIssue": "013",
+      "relatedIssues": [
+        "013"
+      ],
+      "date": "2023–2024展览；2026-12-21报道",
+      "originalDate": "2023–2024展览；2026-12-21报道",
+      "dateNote": "按作者发布/展示或历史来源日期，不把首次收录当首发。",
+      "firstSeen": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "category": "图像设计",
+      "categories": [
+        "图像设计"
+      ],
+      "summary": "虚构艺术家、评论、展签与真正制造的实体并列；作品照片可见。",
+      "play": "虚构艺术家、评论、展签与真正制造的实体并列；作品照片可见。",
+      "reproduce": "用成人虚构物件写两张标签：真实材料与想象故事，不能把虚构作者当史实。",
+      "education": "原创机制迁移建议。年龄不明，不宣称教学效果。教师先核内容、工具适龄与数据边界。",
+      "tools": [
+        "语言模型+实体制作；具体模型以作者披露为准。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是原作年龄承诺。",
+      "difficulty": "入门至进阶：复现一个机制，不复刻素材",
+      "difficultyGroup": "分层",
+      "sources": [
+        {
+          "url": "https://areben.com/series/ai-am-i/",
+          "label": "原始来源"
+        },
+        {
+          "url": "https://www.crockerart.org/press/ai-am-i-artificial-intelligence-as-generated-by-alexander-reben",
+          "label": "补充依据"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue013/idea-013-reben.svg",
+        "sourceUrl": "https://areben.com/series/ai-am-i/",
+        "sourcePage": "https://areben.com/series/ai-am-i/",
+        "credit": "本刊原创机制示意；非原作截图，原作见链接",
+        "alt": "AI Am I?：把虚构博物馆标签变成实体作品 机制示意",
+        "rightsStatus": "不复制原作；公开复用权未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立试玩、播放、实测 AI 或手机；原作复用未核。历史已完成作品或报道，非本周首发。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录 · 历史灵感补收",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实作品或机构展映报道",
+      "tested": false
+    },
+    {
+      "id": "idea-013-drifter",
+      "title": "The Song of Drifters：自己画的城市与记忆",
+      "author": "Xindi Zhang",
+      "firstIssue": "013",
+      "relatedIssues": [
+        "013"
+      ],
+      "date": "2025获奖；2026采访背景",
+      "originalDate": "2025获奖；2026采访背景",
+      "dateNote": "按作者发布/展示或历史来源日期，不把首次收录当首发。",
+      "firstSeen": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "category": "故事视频",
+      "categories": [
+        "故事视频"
+      ],
+      "summary": "本人采访解释用自己的绘画与离返家乡城市素材创作纪录动画；2025 学生奥斯卡金奖由学院确认。",
+      "play": "本人采访解释用自己的绘画与离返家乡城市素材创作纪录动画；2025 学生奥斯卡金奖由学院确认。",
+      "reproduce": "取自有的三张虚构街景，先写主人公为何离开，再选一个重复画面。",
+      "education": "原创机制迁移建议。年龄不明，不宣称教学效果。教师先核内容、工具适龄与数据边界。",
+      "tools": [
+        "ComfyUI；个人原创画与训练素材，具体影片不复制。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是原作年龄承诺。",
+      "difficulty": "入门至进阶：复现一个机制，不复刻素材",
+      "difficultyGroup": "分层",
+      "sources": [
+        {
+          "url": "https://blog.comfy.org/p/the-tool-that-expands-my-art-xindi",
+          "label": "原始来源"
+        },
+        {
+          "url": "https://press.oscars.org/news/award-placements-revealed-2025-student-academy-awards",
+          "label": "补充依据"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue013/idea-013-drifter.svg",
+        "sourceUrl": "https://blog.comfy.org/p/the-tool-that-expands-my-art-xindi",
+        "sourcePage": "https://blog.comfy.org/p/the-tool-that-expands-my-art-xindi",
+        "credit": "本刊原创机制示意；非原作截图，原作见链接",
+        "alt": "The Song of Drifters：自己画的城市与记忆 机制示意",
+        "rightsStatus": "不复制原作；公开复用权未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立试玩、播放、实测 AI 或手机；原作复用未核。历史已完成作品或报道，非本周首发。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录 · 历史灵感补收",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实作品或机构展映报道",
+      "tested": false
+    },
+    {
+      "id": "idea-013-exit",
+      "title": "Exit Point：将机器生成像素变成织线",
+      "author": "Sarah Rosalena",
+      "firstIssue": "013",
+      "relatedIssues": [
+        "013"
+      ],
+      "date": "历史作品·本期补收",
+      "originalDate": "历史作品·本期补收",
+      "dateNote": "按作者发布/展示或历史来源日期，不把首次收录当首发。",
+      "firstSeen": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "category": "图像设计",
+      "categories": [
+        "图像设计"
+      ],
+      "summary": "以地球和黑洞图训练神经网络，实际织物把像素变成线，暴露画面背后的手工与技术。",
+      "play": "以地球和黑洞图训练神经网络，实际织物把像素变成线，暴露画面背后的手工与技术。",
+      "reproduce": "自己用不同颜色方格编纸带，标清数据、模型输出和人手选择；来源图不照搬。",
+      "education": "原创机制迁移建议。年龄不明，不宣称教学效果。教师先核内容、工具适龄与数据边界。",
+      "tools": [
+        "训练神经网络、织造。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是原作年龄承诺。",
+      "difficulty": "入门至进阶：复现一个机制，不复刻素材",
+      "difficultyGroup": "分层",
+      "sources": [
+        {
+          "url": "https://sarahrosalena.com/exit-point",
+          "label": "原始来源"
+        },
+        {
+          "url": "https://www.lacma.org/nah/node/37929",
+          "label": "补充依据"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue013/idea-013-exit.svg",
+        "sourceUrl": "https://sarahrosalena.com/exit-point",
+        "sourcePage": "https://sarahrosalena.com/exit-point",
+        "credit": "本刊原创机制示意；非原作截图，原作见链接",
+        "alt": "Exit Point：将机器生成像素变成织线 机制示意",
+        "rightsStatus": "不复制原作；公开复用权未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立试玩、播放、实测 AI 或手机；原作复用未核。历史已完成作品或报道，非本周首发。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录 · 历史灵感补收",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实作品或机构展映报道",
+      "tested": false
+    },
+    {
+      "id": "idea-013-clay",
+      "title": "From Text-to-Clay：生成图之后，还要能站得住",
+      "author": "Vera van der Burg",
+      "firstIssue": "013",
+      "relatedIssues": [
+        "013"
+      ],
+      "date": "2025 Dutch Design Week 历史",
+      "originalDate": "2025 Dutch Design Week 历史",
+      "dateNote": "按作者发布/展示或历史来源日期，不把首次收录当首发。",
+      "firstSeen": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "category": "图像设计",
+      "categories": [
+        "图像设计"
+      ],
+      "summary": "在自己的陶瓷作品与情绪标注上训练AI，生成图再由人处理成真实黏土作品。",
+      "play": "在自己的陶瓷作品与情绪标注上训练AI，生成图再由人处理成真实黏土作品。",
+      "reproduce": "成人或学生用纸形状先验证底座能否立住；失败不重生成，先分析材料。",
+      "education": "原创机制迁移建议。年龄不明，不宣称教学效果。教师先核内容、工具适龄与数据边界。",
+      "tools": [
+        "作者自训练模型、陶瓷制作。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是原作年龄承诺。",
+      "difficulty": "入门至进阶：复现一个机制，不复刻素材",
+      "difficultyGroup": "分层",
+      "sources": [
+        {
+          "url": "https://veravanderburg.nl/Text-to-Clay",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue013/idea-013-clay.svg",
+        "sourceUrl": "https://veravanderburg.nl/Text-to-Clay",
+        "sourcePage": "https://veravanderburg.nl/Text-to-Clay",
+        "credit": "本刊原创机制示意；非原作截图，原作见链接",
+        "alt": "From Text-to-Clay：生成图之后，还要能站得住 机制示意",
+        "rightsStatus": "不复制原作；公开复用权未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立试玩、播放、实测 AI 或手机；原作复用未核。历史已完成作品或报道，非本周首发。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录 · 历史灵感补收",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实作品或机构展映报道",
+      "tested": false
+    },
+    {
+      "id": "idea-013-seed",
+      "title": "83 Seeds From A Vanishing Mountain：植物图像和事实分开",
+      "author": "Sofia Crespo / Anna Ridler",
+      "firstIssue": "013",
+      "relatedIssues": [
+        "013"
+      ],
+      "date": "2023作品·本期补收",
+      "originalDate": "2023作品·本期补收",
+      "dateNote": "按作者发布/展示或历史来源日期，不把首次收录当首发。",
+      "firstSeen": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "category": "图像设计",
+      "categories": [
+        "图像设计"
+      ],
+      "summary": "用代表83种植物的随机种子生成想象式花卉，人工编辑后分为25幅作品。不是濒危植物真实外观。",
+      "play": "用代表83种植物的随机种子生成想象式花卉，人工编辑后分为25幅作品。不是濒危植物真实外观。",
+      "reproduce": "把一张已核真实植物图和自己设计的想象植物分成两栏，说明变化。",
+      "education": "原创机制迁移建议。年龄不明，不宣称教学效果。教师先核内容、工具适龄与数据边界。",
+      "tools": [
+        "GAN、Photoshop及实体打印（馆方说明）。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是原作年龄承诺。",
+      "difficulty": "入门至进阶：复现一个机制，不复刻素材",
+      "difficultyGroup": "分层",
+      "sources": [
+        {
+          "url": "https://annaridler.com/works/83-seeds",
+          "label": "原始来源"
+        },
+        {
+          "url": "https://infiniteimages.toledomuseum.org/artwork/83-seeds-from-a-vanishing-mountain-7",
+          "label": "补充依据"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue013/idea-013-seed.svg",
+        "sourceUrl": "https://annaridler.com/works/83-seeds",
+        "sourcePage": "https://annaridler.com/works/83-seeds",
+        "credit": "本刊原创机制示意；非原作截图，原作见链接",
+        "alt": "83 Seeds From A Vanishing Mountain：植物图像和事实分开 机制示意",
+        "rightsStatus": "不复制原作；公开复用权未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立试玩、播放、实测 AI 或手机；原作复用未核。历史已完成作品或报道，非本周首发。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录 · 历史灵感补收",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实作品或机构展映报道",
+      "tested": false
+    },
+    {
+      "id": "idea-013-threads",
+      "title": "Unraveled in Time：从AI印花回到人工拆丝",
+      "author": "Kristian Falden",
+      "firstIssue": "013",
+      "relatedIssues": [
+        "013"
+      ],
+      "date": "2025毕业作品·窗口外",
+      "originalDate": "2025毕业作品·窗口外",
+      "dateNote": "按作者发布/展示或历史来源日期，不把首次收录当首发。",
+      "firstSeen": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "category": "图像设计",
+      "categories": [
+        "图像设计"
+      ],
+      "summary": "将蝴蝶照片与生成式图案相结合印在垂布，再逐线拆去；本人描述244小时手工。",
+      "play": "将蝴蝶照片与生成式图案相结合印在垂布，再逐线拆去；本人描述244小时手工。",
+      "reproduce": "做原创小纸拼贴，裁去一层，让留与删都有理由。",
+      "education": "原创机制迁移建议。年龄不明，不宣称教学效果。教师先核内容、工具适龄与数据边界。",
+      "tools": [
+        "Adobe Firefly、升华印刷、手工拆线。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是原作年龄承诺。",
+      "difficulty": "入门至进阶：复现一个机制，不复刻素材",
+      "difficultyGroup": "分层",
+      "sources": [
+        {
+          "url": "https://www.hb.se/en/the-swedish-school-of-textiles/international-student/graduation-projects/graduates/2025/kristian-falden/",
+          "label": "原始来源"
+        },
+        {
+          "url": "https://svenskform.se/en/kristian-falden/",
+          "label": "补充依据"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue013/idea-013-threads.svg",
+        "sourceUrl": "https://www.hb.se/en/the-swedish-school-of-textiles/international-student/graduation-projects/graduates/2025/kristian-falden/",
+        "sourcePage": "https://www.hb.se/en/the-swedish-school-of-textiles/international-student/graduation-projects/graduates/2025/kristian-falden/",
+        "credit": "本刊原创机制示意；非原作截图，原作见链接",
+        "alt": "Unraveled in Time：从AI印花回到人工拆丝 机制示意",
+        "rightsStatus": "不复制原作；公开复用权未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立试玩、播放、实测 AI 或手机；原作复用未核。历史已完成作品或报道，非本周首发。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录 · 历史灵感补收",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实作品或机构展映报道",
+      "tested": false
+    },
+    {
+      "id": "idea-013-super",
+      "title": "Superradiance：人舞动，影像与环境变形",
+      "author": "Memo Akten / Katie Hofstadter",
+      "firstIssue": "013",
+      "relatedIssues": [
+        "013"
+      ],
+      "date": "2024起；2026展演背景",
+      "originalDate": "2024起；2026展演背景",
+      "dateNote": "按作者发布/展示或历史来源日期，不把首次收录当首发。",
+      "firstSeen": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "category": "故事视频",
+      "categories": [
+        "故事视频"
+      ],
+      "summary": "舞蹈、诗歌、代码、模拟与AI视觉结合，多屏影像及沉浸演出已展示。",
+      "play": "舞蹈、诗歌、代码、模拟与AI视觉结合，多屏影像及沉浸演出已展示。",
+      "reproduce": "仅用原画与一个动作制作三格变化，标清表现手法非生态事实。",
+      "education": "原创机制迁移建议。年龄不明，不宣称教学效果。教师先核内容、工具适龄与数据边界。",
+      "tools": [
+        "艺术家记录 ComfyUI 社区等工作流程；不复制影片配乐。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是原作年龄承诺。",
+      "difficulty": "入门至进阶：复现一个机制，不复刻素材",
+      "difficultyGroup": "分层",
+      "sources": [
+        {
+          "url": "https://superradiance.net/projects/2024/superradiance/",
+          "label": "原始来源"
+        },
+        {
+          "url": "https://grayarea.org/exhibitions/superradiance-memo-akten-katie-hofstadter/",
+          "label": "补充依据"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue013/idea-013-super.svg",
+        "sourceUrl": "https://superradiance.net/projects/2024/superradiance/",
+        "sourcePage": "https://superradiance.net/projects/2024/superradiance/",
+        "credit": "本刊原创机制示意；非原作截图，原作见链接",
+        "alt": "Superradiance：人舞动，影像与环境变形 机制示意",
+        "rightsStatus": "不复制原作；公开复用权未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立试玩、播放、实测 AI 或手机；原作复用未核。历史已完成作品或报道，非本周首发。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录 · 历史灵感补收",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实作品或机构展映报道",
+      "tested": false
+    },
+    {
+      "id": "idea-013-make",
+      "title": "Make Believe：给AI电影加一个年代限制",
+      "author": "Montlouis Mane",
+      "firstIssue": "013",
+      "relatedIssues": [
+        "013"
+      ],
+      "date": "2026历史作品·本期补收",
+      "originalDate": "2026历史作品·本期补收",
+      "dateNote": "按作者发布/展示或历史来源日期，不把首次收录当首发。",
+      "firstSeen": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "category": "故事视频",
+      "categories": [
+        "故事视频"
+      ],
+      "summary": "作者用生成电影回顾儿时 VHS 体验，主动限制镜头像1990年代拍出来的样子。",
+      "play": "作者用生成电影回顾儿时 VHS 体验，主动限制镜头像1990年代拍出来的样子。",
+      "reproduce": "先写一条画面限制，再做原创3镜头故事；不要求复刻片中素材。",
+      "education": "原创机制迁移建议。年龄不明，不宣称教学效果。教师先核内容、工具适龄与数据边界。",
+      "tools": [
+        "生成式AI视频与人为剪辑，具体模型按导演说明。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是原作年龄承诺。",
+      "difficulty": "入门至进阶：复现一个机制，不复刻素材",
+      "difficultyGroup": "分层",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=_glVBsCNbMU",
+          "label": "原始来源"
+        },
+        {
+          "url": "https://montlouismane.com/",
+          "label": "补充依据"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue013/idea-013-make.svg",
+        "sourceUrl": "https://www.youtube.com/watch?v=_glVBsCNbMU",
+        "sourcePage": "https://www.youtube.com/watch?v=_glVBsCNbMU",
+        "credit": "本刊原创机制示意；非原作截图，原作见链接",
+        "alt": "Make Believe：给AI电影加一个年代限制 机制示意",
+        "rightsStatus": "不复制原作；公开复用权未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立试玩、播放、实测 AI 或手机；原作复用未核。历史已完成作品或报道，非本周首发。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录 · 历史灵感补收",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实作品或机构展映报道",
+      "tested": false
+    },
+    {
+      "id": "idea-013-finding",
+      "title": "The Finding：没有对白的物件叙事",
+      "author": "Vincenzo Lo Re",
+      "firstIssue": "013",
+      "relatedIssues": [
+        "013"
+      ],
+      "date": "2026作品；12月补充观察",
+      "originalDate": "2026作品；12月补充观察",
+      "dateNote": "按作者发布/展示或历史来源日期，不把首次收录当首发。",
+      "firstSeen": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "category": "故事视频",
+      "categories": [
+        "故事视频"
+      ],
+      "summary": "导演在项目文档解释参考图、一致性、筛选与合成；约14分钟，成熟题材非儿童片。",
+      "play": "导演在项目文档解释参考图、一致性、筛选与合成；约14分钟，成熟题材非儿童片。",
+      "reproduce": "练习只用原创书包钥匙等物件提示转折，不复制电影素材。",
+      "education": "原创机制迁移建议。年龄不明，不宣称教学效果。教师先核内容、工具适龄与数据边界。",
+      "tools": [
+        "生成图/视频/音频与常规剪辑合成；实际成本未披露。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是原作年龄承诺。",
+      "difficulty": "入门至进阶：复现一个机制，不复刻素材",
+      "difficultyGroup": "分层",
+      "sources": [
+        {
+          "url": "https://thefinding.it/ai-filmmaking",
+          "label": "原始来源"
+        },
+        {
+          "url": "https://thefinding.it/",
+          "label": "补充依据"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue013/idea-013-finding.svg",
+        "sourceUrl": "https://thefinding.it/ai-filmmaking",
+        "sourcePage": "https://thefinding.it/ai-filmmaking",
+        "credit": "本刊原创机制示意；非原作截图，原作见链接",
+        "alt": "The Finding：没有对白的物件叙事 机制示意",
+        "rightsStatus": "不复制原作；公开复用权未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立试玩、播放、实测 AI 或手机；原作复用未核。历史已完成作品或报道，非本周首发。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录 · 历史灵感补收",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实作品或机构展映报道",
+      "tested": false
+    },
+    {
+      "id": "idea-013-mulan",
+      "title": "《花木兰·战场赢敌》：先手画后分组生成",
+      "author": "武汉市大兴第一实验学校新华校区学生",
+      "firstIssue": "013",
+      "relatedIssues": [
+        "013"
+      ],
+      "date": "2026-06-18报道·历史补收",
+      "originalDate": "2026-06-18报道·历史补收",
+      "dateNote": "按作者发布/展示或历史来源日期，不把首次收录当首发。",
+      "firstSeen": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "category": "教学应用",
+      "categories": [
+        "教学应用"
+      ],
+      "summary": "7名毕业生手绘6场景，选出50张分镜并分组生成，最终毕业典礼展映。原片未取得；报道呈现成果。",
+      "play": "7名毕业生手绘6场景，选出50张分镜并分组生成，最终毕业典礼展映。原片未取得；报道呈现成果。",
+      "reproduce": "将自己的互助故事拆成三组镜头，先保留原稿再测试动作是否一致。不复制原作品或公开未成年身份。",
+      "education": "原创机制迁移建议。年龄不明，不宣称教学效果。教师先核内容、工具适龄与数据边界。",
+      "tools": [
+        "AI图像/视频工具；确切模型以报道为准。"
+      ],
+      "uses": [
+        "作品观察",
+        "个人原型／课堂迁移"
+      ],
+      "educationLevels": [],
+      "audienceTypes": [
+        "教育工作者"
+      ],
+      "scopeTags": [
+        "未限定"
+      ],
+      "stageBasis": "教学迁移为编辑建议，不是原作年龄承诺。",
+      "difficulty": "入门至进阶：复现一个机制，不复刻素材",
+      "difficultyGroup": "分层",
+      "sources": [
+        {
+          "url": "https://cjrb.cjn.cn/h5/html5/2026-06/18/content_42489_3548469.htm",
+          "label": "原始来源"
+        }
+      ],
+      "image": {
+        "localPath": "assets/issue013/idea-013-mulan.svg",
+        "sourceUrl": "https://cjrb.cjn.cn/h5/html5/2026-06/18/content_42489_3548469.htm",
+        "sourcePage": "https://cjrb.cjn.cn/h5/html5/2026-06/18/content_42489_3548469.htm",
+        "credit": "本刊原创机制示意；非原作截图，原作见链接",
+        "alt": "《花木兰·战场赢敌》：先手画后分组生成 机制示意",
+        "rightsStatus": "不复制原作；公开复用权未确认。",
+        "imageKind": "editorial-illustration"
+      },
+      "limits": "未独立试玩、播放、实测 AI 或手机；原作复用未核。历史已完成作品或报道，非本周首发。",
+      "timeLayer": "当期新增",
+      "freshness": "本期新增收录 · 历史灵感补收",
+      "reproductionStatus": "编辑整理，未实测。",
+      "evidenceType": "真实作品或机构展映报道",
+      "tested": false
     }
   ],
   "schemaVersion": 2,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "editionNote": "第 011 期公开版",
   "categoryOrder": [
     "图像设计",

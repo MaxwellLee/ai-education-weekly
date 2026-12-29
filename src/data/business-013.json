@@ -1,0 +1,92 @@
+[
+  {
+    "title": "ReelDrop：可审阅的小团队订阅指标",
+    "kind": "海外 · 支付平台连接数据 · 小团队",
+    "customer": "需要短视频内容管理或发布的创作者，替代为手工编辑及平台工具。",
+    "mechanism": "软件订阅；创始人披露自然搜索、直接/未知渠道及少量社交来源，AI差异化和调用成本待核。",
+    "evidence": "TrustMRR 12月25日快照累计4,216美元、MRR 1,074美元、91活跃订阅，近30天口径与MRR不同。创始人另报第134天1,149 MRR/94付费；不可混同不同时间或币种。",
+    "cost": "2–5人团队非一人；未披露净利润、Stripe费用与推理/售后时间。零广告不等于零成本。",
+    "sources": [
+      {
+        "url": "https://trustmrr.com/startup/reeldrop",
+        "label": "原始来源"
+      },
+      {
+        "url": "https://www.reddit.com/r/microsaas/comments/1ynt7a8/i_hit_1149_mrr_in_4_months_with_0_on_ads_and_with/",
+        "label": "补充依据"
+      }
+    ]
+  },
+  {
+    "title": "Bellweather：免费浏览器小故事+纸质谜题",
+    "kind": "独立数字产品 · 公开标价 · 销量未知",
+    "customer": "想要轻量谜题体验的玩家和组织者，替代为自行找题写故事。",
+    "mechanism": "免费浏览器作品吸引体验，另售5/9美元PDF、12美元限时组合包；作者披露AI代码/图/文本。",
+    "evidence": "12月24作品、组合包入口；仅定价，无收款、转化、续费。成熟题材不作儿童直接用。",
+    "cost": "原创题、答案、排版、复核、售后；复用和平台抽成未知。",
+    "sources": [
+      {
+        "url": "https://oddhourdesk.itch.io/after-hours-at-the-bellweather",
+        "label": "原始来源"
+      },
+      {
+        "url": "https://itch.io/s/247635/two-nights-at-the-bellweather-holiday-mystery-bundle",
+        "label": "补充依据"
+      }
+    ]
+  },
+  {
+    "title": "光明社区：AI宣传片课程的购买后公告",
+    "kind": "深圳 · 公告转载成交 · 非个人收入",
+    "customer": "成人工会会员培训组织者；需要50人活动、协调与专业跟进。",
+    "mechanism": "按项目采购，服务窗口5天；供应商深圳雨沐影视，非五天满课时。",
+    "evidence": "12月24日实施购买后公告正文转载：¥39,080，从3家供应商选出；原预算¥40,000，非当前开放采购。",
+    "cost": "人员、组织、现场交付、跟进成本未披露；原站未核、未核签约验收回款。",
+    "sources": [
+      {
+        "url": "https://www.arrbid.com/biddetail/2026-69A2B67E923E478186B27AEF497711DE.html",
+        "label": "原始来源"
+      },
+      {
+        "url": "https://guangdong.jianyu360.cn/jybx/20261225_261224118631731.html",
+        "label": "补充依据"
+      }
+    ]
+  },
+  {
+    "title": "万法突围：小游戏广告收入的低额反例",
+    "kind": "中国 · 独立开发自报 · 非审计",
+    "customer": "微信小游戏用户和广告主；替代是免费内容与休闲游戏。",
+    "mechanism": "作者称用 Codex 做像素小游戏；操控角色、自动攻击和技能组合，广告收益为作者多项目 aggregate。",
+    "evidence": "12月22作者展示；累计广告几毛钱低于30元认证费，非单游戏净利或银行回款。",
+    "cost": "开发时间、上架验证、内容维护与平台结算未核；不要把广告当稳定被动收入。",
+    "sources": [
+      {
+        "url": "https://www.v2ex.com/t/1266757",
+        "label": "原始来源"
+      }
+    ]
+  },
+  {
+    "title": "TapTap：作品集渠道与变现渠道是两回事",
+    "kind": "国内平台 · 规则对照 · 非创收证明",
+    "customer": "独立游戏创作者、平台玩家；免费试玩可以做作品集。",
+    "mechanism": "Play条款12月23更新，不支持分成、付费或广告，不得引诱站外付款/入群；IAA为另行审核渠道。",
+    "evidence": "IAA官方规则显示前月结算28日、起提100元、提现后约7个工作日；竞赛补贴报名和奖金非收入保底。",
+    "cost": "审核、开发、运营和税费用未知；未替用户申请或上传。",
+    "sources": [
+      {
+        "url": "https://play.taptap.com/terms/",
+        "label": "原始来源"
+      },
+      {
+        "url": "https://developer.taptap.cn/minigameapidoc/quick-start/monetization/IAA-game/",
+        "label": "补充依据"
+      },
+      {
+        "url": "https://www.taptap.cn/moment/885189218224046957?group_id=819278",
+        "label": "补充依据"
+      }
+    ]
+  }
+]
